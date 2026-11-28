@@ -1,5 +1,38 @@
 [
  {
+  "id": "e675bc4d7d43",
+  "url": "https://bsky.app/profile/mariepluscats.bsky.social/post/3n3eucvmfmk26",
+  "title": "I work in market research, like surveys and focus groups and things, and people are trying to sell \"synthetic respondents\" to surveys",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "OhMarie",
+   "handle": "@mariepluscats.bsky.social",
+   "url": "https://bsky.app/profile/mariepluscats.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fh2ug76ctcbmr3mdmsrluoda/bafkreibywl3gzo6c3kj5e2wnrf4wv7rewwmqkfiudbzhuyqryzornfto4a"
+  },
+  "publishedAt": "2026-11-28T13:58:20.176Z",
+  "firstSeenAt": "2026-11-28T20:05:30.818Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Directly mentions synthetic respondents in market research"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "A market researcher says people are trying to sell \"synthetic respondents\" for surveys."
+ },
+ {
   "id": "1bacdcfb3a35",
   "url": "https://bsky.app/profile/sapiensinteticos.com/post/3n3cbbvqcp524",
   "title": "MiroFish rehearses the future: upload a news story or a report, it builds a graph of who is who, spawns thousands of agents with memory and runs them on a simulated Twitter and Reddit. Inject a variable midway, interview any agent. Open source. aitag.app/tool/mirofish",
@@ -28,7 +61,7 @@
    "reason": "LLM agent social simulation prediction tool"
   },
   "metrics": {
-   "likes": 4,
+   "likes": 5,
    "reposts": 0,
    "replies": 1
   },
