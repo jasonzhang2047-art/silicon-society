@@ -25849,6 +25849,56 @@
    "at": "2026-11-28T20:05:30.818Z",
    "by": "rules",
    "title": "Dazi Usa e Brunello di Montalcino, i produttori chiedono l'esenzione: \"Noi come lo Champagne\""
+  },
+  "58c96972ff97": {
+   "at": "2026-11-29T07:29:36.932Z",
+   "by": "rules",
+   "title": "Aschenbrenner Says Power Won’t Stop AI; Capital Gets Scarce"
+  },
+  "40b8ca6e8a0b": {
+   "at": "2026-11-29T07:29:36.932Z",
+   "by": "rules",
+   "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need"
+  },
+  "04724a457b82": {
+   "at": "2026-11-29T07:29:36.932Z",
+   "by": "rules",
+   "title": "molly554/whiteboard-ai-tutor — Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare C"
+  },
+  "e47cec470a45": {
+   "at": "2026-11-29T07:29:36.932Z",
+   "by": "rules",
+   "title": "gogoymh/auto-ontology-mcp — NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Cla"
+  },
+  "490742eda7e7": {
+   "at": "2026-11-29T07:29:36.932Z",
+   "by": "rules",
+   "title": "\"AI Use Cases, Applications, and Agents: From Ideas to Real-World Solutions | Part 2\" by Vivek Kumar Choudhary #artifici"
+  },
+  "f54f62a4e59a": {
+   "at": "2026-11-29T07:29:36.932Z",
+   "by": "rules",
+   "title": "If you don't believe me @financialtimes.com, please read this durham-repository.worktribe.com/output/5863626"
+  },
+  "1f0e6cb0dbca": {
+   "at": "2026-11-29T07:29:36.932Z",
+   "by": "llm",
+   "title": "The better question to ask the pedophile billionaires and death cultist tech bros is how their product is actually worki"
+  },
+  "56281bd332e3": {
+   "at": "2026-11-29T07:29:36.932Z",
+   "by": "rules",
+   "title": "AI Visibility Audits and Automated Crawlers Expose Real Estate Platforms to Bot Spoofing, Data Poisoning, and API Abuse "
+  },
+  "e458f74b07e0": {
+   "at": "2026-11-29T07:29:36.932Z",
+   "by": "rules",
+   "title": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering Scaling robot learnin"
+  },
+  "223a86e29814": {
+   "at": "2026-11-29T07:29:36.932Z",
+   "by": "rules",
+   "title": "Original HN thread — 500+ comments debating First Amendment limits, synthetic CSAM precedent, Grok's 'spicy mode' as fea"
   }
  },
  "repos": {
@@ -25858,8 +25908,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 86982,
-   "forks": 13182,
+   "stars": 87039,
+   "forks": 13187,
    "openIssues": 254,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -26033,6 +26083,10 @@
     {
      "date": "2026-11-28",
      "stars": 86982
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 87039
     }
    ]
   },
@@ -26042,8 +26096,8 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42793,
-   "forks": 7639,
+   "stars": 42799,
+   "forks": 7640,
    "openIssues": 12,
    "pushedAt": "2026-10-16T03:33:52Z",
    "language": "Python",
@@ -26217,6 +26271,10 @@
     {
      "date": "2026-11-28",
      "stars": 42793
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 42799
     }
    ]
   },
@@ -26226,8 +26284,8 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22433,
-   "forks": 3137,
+   "stars": 22434,
+   "forks": 3138,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
    "language": null,
@@ -26395,6 +26453,10 @@
     {
      "date": "2026-11-28",
      "stars": 22433
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 22434
     }
    ]
   },
@@ -26573,6 +26635,10 @@
     {
      "date": "2026-11-28",
      "stars": 635
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 635
     }
    ]
   },
@@ -26582,7 +26648,7 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5472,
+   "stars": 5474,
    "forks": 666,
    "openIssues": 58,
    "pushedAt": "2026-11-23T09:40:56Z",
@@ -26757,6 +26823,10 @@
     {
      "date": "2026-11-28",
      "stars": 5472
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 5474
     }
    ]
   },
@@ -26766,8 +26836,8 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 1935,
-   "forks": 413,
+   "stars": 1937,
+   "forks": 414,
    "openIssues": 61,
    "pushedAt": "2026-11-27T15:11:26Z",
    "language": "Python",
@@ -26941,6 +27011,10 @@
     {
      "date": "2026-11-28",
      "stars": 1935
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 1937
     }
    ]
   },
@@ -26950,7 +27024,7 @@
    "org": "tsinghua-fib",
    "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
    "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-   "stars": 1422,
+   "stars": 1424,
    "forks": 227,
    "openIssues": 38,
    "pushedAt": "2026-11-24T04:56:07Z",
@@ -27125,6 +27199,10 @@
     {
      "date": "2026-11-28",
      "stars": 1422
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 1424
     }
    ]
   },
@@ -27134,7 +27212,7 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7718,
+   "stars": 7720,
    "forks": 694,
    "openIssues": 83,
    "pushedAt": "2026-11-06T21:51:04Z",
@@ -27309,6 +27387,10 @@
     {
      "date": "2026-11-28",
      "stars": 7718
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 7720
     }
    ]
   },
@@ -27317,8 +27399,8 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10874,
-   "forks": 1266,
+   "stars": 10879,
+   "forks": 1267,
    "openIssues": 80,
    "pushedAt": "2026-11-25T21:29:06Z",
    "language": "TypeScript",
@@ -27486,6 +27568,10 @@
     {
      "date": "2026-11-28",
      "stars": 10874
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 10879
     }
    ]
   },
@@ -27497,8 +27583,8 @@
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 523,
    "forks": 94,
-   "openIssues": 36,
-   "pushedAt": "2026-11-28T20:01:49Z",
+   "openIssues": 54,
+   "pushedAt": "2026-11-29T02:47:53Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -27669,6 +27755,10 @@
     },
     {
      "date": "2026-11-28",
+     "stars": 523
+    },
+    {
+     "date": "2026-11-29",
      "stars": 523
     }
    ]
@@ -27854,6 +27944,10 @@
     {
      "date": "2026-11-28",
      "stars": 348
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 348
     }
    ]
   },
@@ -28032,6 +28126,10 @@
     {
      "date": "2026-11-28",
      "stars": 249
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 249
     }
    ]
   },
@@ -28208,6 +28306,10 @@
     },
     {
      "date": "2026-11-28",
+     "stars": 1406
+    },
+    {
+     "date": "2026-11-29",
      "stars": 1406
     }
    ]
@@ -28392,6 +28494,10 @@
     {
      "date": "2026-11-28",
      "stars": 37
+    },
+    {
+     "date": "2026-11-29",
+     "stars": 37
     }
    ]
   },
@@ -28574,6 +28680,10 @@
     },
     {
      "date": "2026-11-28",
+     "stars": 5162
+    },
+    {
+     "date": "2026-11-29",
      "stars": 5162
     }
    ]
