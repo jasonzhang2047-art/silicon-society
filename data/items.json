@@ -68,6 +68,72 @@
   "aiSummary": "Post describes MiroFish, an open-source tool that builds an entity graph from uploaded news or reports and runs thousands of memory-equipped agents on simulated Twitter and Reddit."
  },
  {
+  "id": "68de51dc1269",
+  "url": "https://arxiv.org/abs/2611.37390",
+  "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+  "snippet": "To date, there is limited theoretical justification to show that there exists any reliable way to reason over market information to forecast asset prices. In this work, we propose a new paradigm by forecasting prices by modeling investor behavior in response to market information. RoleCast represents the market as investor archetypes, trains an LLM agent to simulate each archetype's portfolio actions from real-life 13F disclosures, and aggregates these actions into simulated market demand that can yield price forecasts through a closed-form equation. Imitating real investors poses two challenges: investor mandates are private, leaving no direct supervision for specifying agent roles, and…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Kelvin J. L. Koa",
+   "Ziling Liu",
+   "Yuncong Liu",
+   "Zhengxi Qian",
+   "Shengqiong Wu",
+   "Michael Wooldridge",
+   "Ke-Wei Huang"
+  ],
+  "publishedAt": "2026-11-27T12:55:44.000Z",
+  "firstSeenAt": "2026-11-30T08:26:08.772Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 1,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM agents simulating market investors"
+  },
+  "aiSummary": "RoleCast forecasts asset prices by training an LLM agent to simulate investor archetypes' portfolio actions from 13F disclosures and aggregating them into simulated market demand."
+ },
+ {
+  "id": "909cf98459a6",
+  "url": "https://arxiv.org/abs/2611.36776",
+  "title": "Using Language Models to Predict Group Experiment Results",
+  "snippet": "Can large language models (LLMs) predict how human groups respond to experimental treatments? We compare how people and simulated participants respond to the same treatments in Kertzer et al. (2022)'s foreign-policy experiments. Silicon subjects recover human treatment directions across three experiments spanning individual and group settings, with correspondence varying across tasks and advisory structures. Calibration suggests that silicon samples, like biased human samples, can be informative even when they misestimate the size of a treatment effect. These findings support using LLM simulations to identify treatments worth testing in human group experiments.",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Yifei Zhu",
+   "Jingtian Hu",
+   "Yinzhi Lin",
+   "Zhenhua Tu",
+   "Xun Pang"
+  ],
+  "publishedAt": "2026-11-27T01:28:09.000Z",
+  "firstSeenAt": "2026-11-30T08:26:08.772Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CY"
+  ],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Silicon sampling for experiment prediction"
+  },
+  "aiSummary": "Study compares LLM-simulated participants with humans in Kertzer et al. (2022) foreign-policy experiments, finding silicon subjects recover treatment directions though effect sizes may be misestimated."
+ },
+ {
   "id": "e49cc24f518a",
   "url": "https://bsky.app/profile/wojak7537.bsky.social/post/3n3ae3exggv2g",
   "title": "Google Research introduced a multi-agent social simulation framework for evaluating LLM social reasoning, open-sourcing it with a dataset of over 20K generated examples and applying it to 12 LLMs. https://agxsearch.ai/t/nwfx2s?utm_source=bluesky&utm_medium=social",
@@ -99,6 +165,66 @@
    "replies": 1
   },
   "aiSummary": "Google Research introduced and open-sourced a multi-agent social simulation framework for evaluating LLM social reasoning, with over 20K generated examples, applied to 12 LLMs."
+ },
+ {
+  "id": "9661adbdf38f",
+  "url": "https://arxiv.org/abs/2611.35882",
+  "title": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
+  "snippet": "Large language models have been proposed as \"silicon samples\" -- synthetic respondents that stand in for human participants in survey and psychometric research. Existing approaches mostly prompt a model with a persona description and read back answers, which we show reproduces human factor structure only weakly. Instead, we keep an instruction-tuned model frozen and train a soft prefix and low-rank adapters that inject a continuous five-dimensional Big Five latent score estimated from human data. We read each Likert response directly from the model's next-token digit logits, and we build a synthetic population by sampling latents from the empirical covariance of human factor scores. The…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Nicola Milano",
+   "Davide Marocco"
+  ],
+  "publishedAt": "2026-11-26T10:42:45.000Z",
+  "firstSeenAt": "2026-11-30T08:26:08.772Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CL"
+  ],
+  "score": 11,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic respondents / silicon samples validity"
+  },
+  "aiSummary": "Paper trains soft prefixes and low-rank adapters on a frozen LLM to inject Big Five latent scores, producing synthetic respondents that better reproduce human psychometric factor structure than persona prompting."
+ },
+ {
+  "id": "9057cd3a1f1c",
+  "url": "https://arxiv.org/abs/2611.35642",
+  "title": "Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents",
+  "snippet": "Guardrails for agents built on large language models (LLMs) are most commonly applied by the party that operates the agent: within the model, through training; or around a single agent through prompts and monitors. When agents that belong to different parties interact, no party can rely on the guardrails of the others. We show that rules can instead be enforced at the point of interaction by means of a shared record in which every action is a signed entry and a typed rule determines whether an entry is valid. We re-implemented Emergence World, a simulated society of LLM agents in which violence and societal collapse have been reported, creating CoordX World. We conducted four pre-registered…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "David Hyland-Wood",
+   "Peter Robinson",
+   "Rob Ewin"
+  ],
+  "publishedAt": "2026-11-26T06:51:20.000Z",
+  "firstSeenAt": "2026-11-30T08:26:08.772Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.MA"
+  ],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Simulated society of LLM agents"
+  },
+  "metrics": {},
+  "aiSummary": "Researchers re-implement Emergence World, a simulated society of LLM agents, as CoordX World, enforcing rules via a shared signed record, and run four pre-registered experiments."
  },
  {
   "id": "a5ad13a4003d",
