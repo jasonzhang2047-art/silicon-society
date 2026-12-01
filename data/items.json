@@ -1,5 +1,93 @@
 [
  {
+  "id": "9f6f77a84052",
+  "url": "https://bsky.app/profile/vlad61758.bsky.social/post/3n3kcke43y22j",
+  "title": "Most 'AI prediction' tools are just 1 LLM guessing. MiroFish (87k★ open-source) spawns thousands of memory-backed AI agents inside a social graph to simulate how events unfold. Full architecture teardown + free drops: https://t.me/vibenode_ai #AI #OpenSource #AIAgents #Python",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "VibeNode AI ⚡",
+   "handle": "@vlad61758.bsky.social",
+   "url": "https://bsky.app/profile/vlad61758.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gbfyk5jktwvrc63m4wy5hngx/bafkreied2vjicne2zf2mk2srjxd3g4kizylyivoemcdofypvjiytn23hu4"
+  },
+  "publishedAt": "2026-11-30T17:56:19.610Z",
+  "firstSeenAt": "2026-12-01T02:07:48.566Z",
+  "people": [],
+  "orgs": [
+   "mirofish"
+  ],
+  "tags": [],
+  "score": 7,
+  "verdict": {
+   "by": "llm",
+   "reason": "Swarm prediction engine MiroFish"
+  },
+  "metrics": {
+   "likes": 2,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post promotes MiroFish, an open-source tool that spawns thousands of memory-backed AI agents in a social graph to simulate how events unfold."
+ },
+ {
+  "id": "ad7dcffec1ef",
+  "url": "https://github.com/YSocialTwin/YSocial/releases/tag/v4.1.0",
+  "title": "YSocialTwin/YSocial v4.1.0 — Aagal Nod",
+  "snippet": "YSocial 4.1.0 decouples the web application from the platforms it runs. The core ( y_web ) no longer names any platform: platforms plug in through the versioned Platform SDK, and other plugins through the new Extension API. Update everything in one step. The core and the platform repositories are released together. A half updated installation does not break, but it does not give you the new…",
+  "category": "code",
+  "source": {
+   "kind": "github",
+   "name": "GitHub",
+   "url": "https://github.com/YSocialTwin/YSocial"
+  },
+  "publishedAt": "2026-11-30T15:47:28Z",
+  "firstSeenAt": "2026-12-01T02:07:48.566Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "release"
+  ],
+  "score": 0,
+  "verdict": {
+   "by": "trusted",
+   "reason": "Release of LLM social simulation platform"
+  },
+  "metrics": {
+   "stars": 37
+  },
+  "aiSummary": "YSocial 4.1.0 decouples the web application core from platforms, which now plug in via a versioned Platform SDK, with other plugins using a new Extension API."
+ },
+ {
+  "id": "bc9160cbcf58",
+  "url": "https://research-live.com/article/news/restaurant-chain-partners-with-electric-twin/id/5155306",
+  "title": "Restaurant chain partners with Electric Twin",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "Research Live",
+   "url": "https://www.research-live.com"
+  },
+  "publishedAt": "2026-11-30T14:09:59.000Z",
+  "firstSeenAt": "2026-12-01T02:07:48.566Z",
+  "people": [],
+  "orgs": [
+   "electric-twin"
+  ],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Electric Twin is synthetic population company"
+  },
+  "metrics": {},
+  "aiSummary": "A restaurant chain has partnered with Electric Twin."
+ },
+ {
   "id": "e675bc4d7d43",
   "url": "https://bsky.app/profile/mariepluscats.bsky.social/post/3n3eucvmfmk26",
   "title": "I work in market research, like surveys and focus groups and things, and people are trying to sell \"synthetic respondents\" to surveys",
@@ -99,7 +187,8 @@
    "by": "llm",
    "reason": "LLM agents simulating market investors"
   },
-  "aiSummary": "RoleCast forecasts asset prices by training an LLM agent to simulate investor archetypes' portfolio actions from 13F disclosures and aggregating them into simulated market demand."
+  "aiSummary": "RoleCast forecasts asset prices by training an LLM agent to simulate investor archetypes' portfolio actions from 13F disclosures and aggregating them into simulated market demand.",
+  "metrics": {}
  },
  {
   "id": "909cf98459a6",
@@ -131,7 +220,8 @@
    "by": "llm",
    "reason": "Silicon sampling for experiment prediction"
   },
-  "aiSummary": "Study compares LLM-simulated participants with humans in Kertzer et al. (2022) foreign-policy experiments, finding silicon subjects recover treatment directions though effect sizes may be misestimated."
+  "aiSummary": "Study compares LLM-simulated participants with humans in Kertzer et al. (2022) foreign-policy experiments, finding silicon subjects recover treatment directions though effect sizes may be misestimated.",
+  "metrics": {}
  },
  {
   "id": "e49cc24f518a",
@@ -193,7 +283,8 @@
    "by": "llm",
    "reason": "Synthetic respondents / silicon samples validity"
   },
-  "aiSummary": "Paper trains soft prefixes and low-rank adapters on a frozen LLM to inject Big Five latent scores, producing synthetic respondents that better reproduce human psychometric factor structure than persona prompting."
+  "aiSummary": "Paper trains soft prefixes and low-rank adapters on a frozen LLM to inject Big Five latent scores, producing synthetic respondents that better reproduce human psychometric factor structure than persona prompting.",
+  "metrics": {}
  },
  {
   "id": "9057cd3a1f1c",
