@@ -1,5 +1,45 @@
 [
  {
+  "id": "df186d34fe95",
+  "url": "https://bsky.app/profile/in-the-loop.bsky.social/post/3n3mq26nlw72v",
+  "title": "The trap with synthetic respondents is the artificial average. In London this Friday, 4 December. Two places left: https://www.eventbrite.co.uk/e/2003466244469?aff=erelpanelorg Praise for our workshops: “A welcome path through the maze… I learned a lot.” Sean Adams, CMO, Brand…",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "In The Loop",
+   "handle": "@in-the-loop.bsky.social",
+   "url": "https://bsky.app/profile/in-the-loop.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7k32w6mctxquhllpfb5f3hq/bafkreiejwp5mqbdzuws5hl2fxu5qqn5tox65ttmcd2am5wozbei5k7vyfy"
+  },
+  "publishedAt": "2026-12-01T17:02:58.970Z",
+  "firstSeenAt": "2026-12-02T10:55:40.536Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Workshop on synthetic respondents"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "event": {
+   "name": "Synthetic respondents workshop",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "location": "London",
+   "url": "https://www.eventbrite.co.uk/e/2003466244469?aff=erelpanelorg"
+  },
+  "aiSummary": "A London workshop on Friday 4 December addresses the 'artificial average' trap of synthetic respondents, with two places left."
+ },
+ {
   "id": "9f6f77a84052",
   "url": "https://bsky.app/profile/vlad61758.bsky.social/post/3n3kcke43y22j",
   "title": "Most 'AI prediction' tools are just 1 LLM guessing. MiroFish (87k★ open-source) spawns thousands of memory-backed AI agents inside a social graph to simulate how events unfold. Full architecture teardown + free drops: https://t.me/vibenode_ai #AI #OpenSource #AIAgents #Python",
@@ -28,7 +68,7 @@
    "reason": "Swarm prediction engine MiroFish"
   },
   "metrics": {
-   "likes": 2,
+   "likes": 3,
    "reposts": 0,
    "replies": 0
   },
@@ -58,7 +98,7 @@
    "reason": "Release of LLM social simulation platform"
   },
   "metrics": {
-   "stars": 37
+   "stars": 38
   },
   "aiSummary": "YSocial 4.1.0 decouples the web application core from platforms, which now plug in via a versioned Platform SDK, with other plugins using a new Extension API."
  },
@@ -149,7 +189,7 @@
    "reason": "LLM agent social simulation prediction tool"
   },
   "metrics": {
-   "likes": 5,
+   "likes": 6,
    "reposts": 0,
    "replies": 1
   },
@@ -537,6 +577,40 @@
   },
   "aiSummary": "Presents an end-to-end pipeline that builds LLM-enacted personas from a national survey report, applied to thirty Korean older adults living alone and evaluated by LLM judges and experts.",
   "metrics": {}
+ },
+ {
+  "id": "489801fe9ac5",
+  "url": "https://arxiv.org/abs/2611.34785",
+  "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+  "snippet": "Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real user-AI communication mechanics. We present PersonaFactory, an end-to-end pipeline that generates detailed user personas and uses them to augment existing user prompts from their point of view, producing a bank of over 740000 structured synthetic personas detailing their background and communication behaviors, and a corpus of roughly 1.24 million persona-styled synthetic…",
+  "category": "research",
+  "source": {
+   "kind": "huggingface",
+   "name": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2611.34785"
+  },
+  "authors": [
+   "Bich Ngoc Doan",
+   "Hanna Yukhymenko",
+   "Imanol Schlag"
+  ],
+  "publishedAt": "2026-11-25T00:00:00.000Z",
+  "firstSeenAt": "2026-12-02T10:55:40.536Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "hf-trending"
+  ],
+  "score": 4,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic personas simulating real users"
+  },
+  "metrics": {
+   "upvotes": 1,
+   "comments": 2
+  },
+  "aiSummary": "PersonaFactory is a pipeline generating over 740,000 synthetic user personas and about 1.24 million persona-styled synthetic prompts to replicate real user-AI communication."
  },
  {
   "id": "3c8e24170a0e",

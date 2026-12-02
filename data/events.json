@@ -137,6 +137,22 @@
   "upcoming": false
  },
  {
+  "name": "Synthetic respondents workshop",
+  "kind": "event",
+  "start": "2026-12-04",
+  "end": "2026-12-04",
+  "location": "London",
+  "url": "https://www.eventbrite.co.uk/e/2003466244469?aff=erelpanelorg",
+  "description": "",
+  "source": {
+   "name": "Bluesky",
+   "url": "https://bsky.app/profile/in-the-loop.bsky.social/post/3n3mq26nlw72v"
+  },
+  "verified": false,
+  "tags": [],
+  "upcoming": true
+ },
+ {
   "name": "SocialAgent — Workshop on LLMs for Social Reasoning and Simulation @ NeurIPS 2026",
   "kind": "workshop",
   "start": "2026-12-06",

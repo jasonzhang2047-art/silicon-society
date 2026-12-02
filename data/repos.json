@@ -5,9 +5,9 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 87225,
-  "forks": 13213,
-  "openIssues": 257,
+  "stars": 87336,
+  "forks": 13233,
+  "openIssues": 256,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
   "latestRelease": {
@@ -192,6 +192,10 @@
    {
     "date": "2026-12-01",
     "stars": 87225
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 87336
    }
   ]
  },
@@ -201,8 +205,8 @@
   "org": "mirofish",
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
-  "stars": 42812,
-  "forks": 7640,
+  "stars": 42826,
+  "forks": 7641,
   "openIssues": 12,
   "pushedAt": "2026-10-16T03:33:52Z",
   "language": "Python",
@@ -388,6 +392,10 @@
    {
     "date": "2026-12-01",
     "stars": 42812
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 42826
    }
   ]
  },
@@ -397,7 +405,7 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22440,
+  "stars": 22447,
   "forks": 3139,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
@@ -578,6 +586,10 @@
    {
     "date": "2026-12-01",
     "stars": 22440
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 22447
    }
   ]
  },
@@ -587,7 +599,7 @@
   "org": "stanford-hci",
   "description": "",
   "url": "https://github.com/StanfordHCI/genagents",
-  "stars": 636,
+  "stars": 638,
   "forks": 168,
   "openIssues": 12,
   "pushedAt": "2024-11-18T14:36:12Z",
@@ -768,6 +780,10 @@
    {
     "date": "2026-12-01",
     "stars": 636
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 638
    }
   ]
  },
@@ -777,8 +793,8 @@
   "org": "camel-ai",
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
-  "stars": 5480,
-  "forks": 669,
+  "stars": 5488,
+  "forks": 672,
   "openIssues": 58,
   "pushedAt": "2026-11-30T17:41:00Z",
   "language": "Python",
@@ -964,6 +980,10 @@
    {
     "date": "2026-12-01",
     "stars": 5480
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 5488
    }
   ]
  },
@@ -973,10 +993,10 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 1945,
-  "forks": 415,
-  "openIssues": 61,
-  "pushedAt": "2026-11-27T15:11:26Z",
+  "stars": 1949,
+  "forks": 417,
+  "openIssues": 62,
+  "pushedAt": "2026-12-01T09:19:54Z",
   "language": "Python",
   "latestRelease": {
    "tag": "v2.4.0",
@@ -1160,6 +1180,10 @@
    {
     "date": "2026-12-01",
     "stars": 1945
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 1949
    }
   ]
  },
@@ -1169,10 +1193,10 @@
   "org": "tsinghua-fib",
   "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
   "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-  "stars": 1425,
+  "stars": 1428,
   "forks": 227,
-  "openIssues": 38,
-  "pushedAt": "2026-11-24T04:56:07Z",
+  "openIssues": 39,
+  "pushedAt": "2026-12-01T03:28:31Z",
   "language": "Python",
   "latestRelease": {
    "tag": "agentsociety2-v2.12.0",
@@ -1356,6 +1380,10 @@
    {
     "date": "2026-12-01",
     "stars": 1425
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 1428
    }
   ]
  },
@@ -1365,8 +1393,8 @@
   "org": "microsoft-research",
   "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
   "url": "https://github.com/microsoft/TinyTroupe",
-  "stars": 7725,
-  "forks": 694,
+  "stars": 7729,
+  "forks": 695,
   "openIssues": 83,
   "pushedAt": "2026-11-06T21:51:04Z",
   "language": "Jupyter Notebook",
@@ -1552,6 +1580,10 @@
    {
     "date": "2026-12-01",
     "stars": 7725
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 7729
    }
   ]
  },
@@ -1560,8 +1592,8 @@
   "label": "Deployable generative-agent town",
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
-  "stars": 10884,
-  "forks": 1270,
+  "stars": 10888,
+  "forks": 1272,
   "openIssues": 80,
   "pushedAt": "2026-11-25T21:29:06Z",
   "language": "TypeScript",
@@ -1741,6 +1773,10 @@
    {
     "date": "2026-12-01",
     "stars": 10884
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 10888
    }
   ]
  },
@@ -1752,8 +1788,8 @@
   "url": "https://github.com/expectedparrot/edsl",
   "stars": 523,
   "forks": 94,
-  "openIssues": 40,
-  "pushedAt": "2026-12-01T01:43:51Z",
+  "openIssues": 42,
+  "pushedAt": "2026-12-02T03:41:03Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -1936,6 +1972,10 @@
    },
    {
     "date": "2026-12-01",
+    "stars": 523
+   },
+   {
+    "date": "2026-12-02",
     "stars": 523
    }
   ]
@@ -2133,6 +2173,10 @@
    {
     "date": "2026-12-01",
     "stars": 348
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 348
    }
   ]
  },
@@ -2142,7 +2186,7 @@
   "org": "ruc-gsai",
   "description": "",
   "url": "https://github.com/RUC-GSAI/YuLan-OneSim",
-  "stars": 249,
+  "stars": 250,
   "forks": 31,
   "openIssues": 10,
   "pushedAt": "2026-02-02T11:48:06Z",
@@ -2323,6 +2367,10 @@
    {
     "date": "2026-12-01",
     "stars": 249
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 250
    }
   ]
  },
@@ -2512,6 +2560,10 @@
    {
     "date": "2026-12-01",
     "stars": 1408
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 1408
    }
   ]
  },
@@ -2520,10 +2572,10 @@
   "label": "Social-media digital twin",
   "description": "An open-source, AI-driven Social Media Digital Twin powered by LLMs for Computational Social Science simulations, network analysis, and human-agent interaction.",
   "url": "https://github.com/YSocialTwin/YSocial",
-  "stars": 37,
+  "stars": 38,
   "forks": 7,
   "openIssues": 0,
-  "pushedAt": "2026-11-30T14:42:30Z",
+  "pushedAt": "2026-12-01T08:14:20Z",
   "language": "Python",
   "latestRelease": {
    "tag": "v4.1.0",
@@ -2707,6 +2759,10 @@
    {
     "date": "2026-12-01",
     "stars": 37
+   },
+   {
+    "date": "2026-12-02",
+    "stars": 38
    }
   ]
  },
@@ -2901,6 +2957,10 @@
    },
    {
     "date": "2026-12-01",
+    "stars": 5161
+   },
+   {
+    "date": "2026-12-02",
     "stars": 5161
    }
   ]
