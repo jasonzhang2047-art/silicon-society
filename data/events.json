@@ -137,6 +137,22 @@
   "upcoming": false
  },
  {
+  "name": "Low stakes, medium stakes, high stakes: when to trust synthetic respondents",
+  "kind": "event",
+  "start": "2026-12-04",
+  "end": "2026-12-04",
+  "location": "London",
+  "url": "https://www.eventbrite.co.uk/e/2003466244469?aff=erelpanelorg",
+  "description": "",
+  "source": {
+   "name": "Bluesky",
+   "url": "https://bsky.app/profile/in-the-loop.bsky.social/post/3n3pncn3fub2f"
+  },
+  "verified": false,
+  "tags": [],
+  "upcoming": true
+ },
+ {
   "name": "Synthetic respondents workshop",
   "kind": "event",
   "start": "2026-12-04",

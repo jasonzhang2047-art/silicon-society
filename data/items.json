@@ -1,5 +1,229 @@
 [
  {
+  "id": "d41ac1da6809",
+  "url": "https://bsky.app/profile/marinosoftware.bsky.social/post/3n3r2usn3ok2i",
+  "title": "AI can now play your customer. Independent tests show it's convincing and consistently wrong: too positive, too uniform, too capable. Synthetic users help us prepare. Real people help us decide. Read more: www.marinosoftware.com/insights",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Marino Software",
+   "handle": "@marinosoftware.bsky.social",
+   "url": "https://bsky.app/profile/marinosoftware.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:c7qfx7jtoxlbs7immlbmaumk/bafkreibtxay3kztgqhz7weg2vgfy3bjpm35hw44rca7cmjw44guqqb3ory"
+  },
+  "publishedAt": "2026-12-03T10:27:40.342Z",
+  "firstSeenAt": "2026-12-03T15:05:03.323Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Commentary on synthetic users validity"
+  },
+  "metrics": {
+   "likes": 2,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post says AI can play customers convincingly but independent tests show it is too positive, uniform and capable; synthetic users help prepare, real people decide."
+ },
+ {
+  "id": "db3b724962c7",
+  "url": "https://bsky.app/profile/jhucompsci.bsky.social/post/3n3py25yl7c2j",
+  "title": "In “Population-Aligned Persona Generation for LLM-based Social Simulation,” @ziangxiao.bsky.social and team propose a systematic framework for synthesizing persona sets 🎭 for LLM-driven social simulation: (21/25)",
+  "snippet": "Population-Aligned Persona Generation for LLM-based Social Simulation. Recent advances in large language models (LLMs) have enabled large-scale, high-fidelity social simulations, creating new opportunities for computational social science. However, constructing persona s...",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "JHU Computer Science",
+   "handle": "@jhucompsci.bsky.social",
+   "url": "https://bsky.app/profile/jhucompsci.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rnvr6ggexusur72mzupbabv4/bafkreidh7vrow7lahn2cu2tbrso37ksrfdq3nw3aaqhrhxmjtqwngiluwa"
+  },
+  "link": "https://arxiv.org/abs/2509.10127",
+  "publishedAt": "2026-12-03T00:04:07.786Z",
+  "firstSeenAt": "2026-12-03T15:05:03.323Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 11,
+  "verdict": {
+   "by": "llm",
+   "reason": "Persona generation for LLM social simulation"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "Post highlights a paper proposing a systematic framework for synthesizing population-aligned persona sets for LLM-driven social simulation."
+ },
+ {
+  "id": "2a2f1387a506",
+  "url": "https://briefs.co/news/outset-raises-80-million-to-scale-ai-research-and-customer-d",
+  "title": "Outset Raises $80M for AI Research & Digital Twins",
+  "category": "funding",
+  "source": {
+   "kind": "news",
+   "name": "Briefs Finance",
+   "url": "https://www.briefs.co"
+  },
+  "publishedAt": "2026-12-02T21:54:00.000Z",
+  "firstSeenAt": "2026-12-03T15:05:03.323Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Funding for AI research digital twins"
+  },
+  "aiSummary": "Outset raises $80M for AI research and digital twins.",
+  "deal": {
+   "company": "Outset",
+   "round": null,
+   "amountText": "$80M",
+   "amountUsd": 80000000,
+   "lead": [],
+   "participants": [],
+   "auto": true
+  }
+ },
+ {
+  "id": "1281b74cdfd2",
+  "url": "https://bsky.app/profile/in-the-loop.bsky.social/post/3n3pncn3fub2f",
+  "title": "Low stakes, medium stakes, high stakes: when to trust synthetic respondents. In London on Friday 4 December. Two places left: https://www.eventbrite.co.uk/e/2003466244469?aff=erelpanelorg Praise for our workshops: “Great introduction to impressive new tools.” Olaf Peters-Kim, …",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "In The Loop",
+   "handle": "@in-the-loop.bsky.social",
+   "url": "https://bsky.app/profile/in-the-loop.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7k32w6mctxquhllpfb5f3hq/bafkreiejwp5mqbdzuws5hl2fxu5qqn5tox65ttmcd2am5wozbei5k7vyfy"
+  },
+  "publishedAt": "2026-12-02T20:52:00.698Z",
+  "firstSeenAt": "2026-12-03T15:05:03.323Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Workshop on synthetic respondents"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "event": {
+   "name": "Low stakes, medium stakes, high stakes: when to trust synthetic respondents",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "location": "London",
+   "url": "https://www.eventbrite.co.uk/e/2003466244469?aff=erelpanelorg"
+  },
+  "aiSummary": "Workshop in London on Friday 4 December on when to trust synthetic respondents at low, medium and high stakes."
+ },
+ {
+  "id": "0d6bdac2b009",
+  "url": "https://digg.com/ai/qqkttf2t",
+  "title": "Outset says it raised $80M for simulated customers. They have notes.",
+  "category": "funding",
+  "source": {
+   "kind": "news",
+   "name": "Digg",
+   "url": "https://digg.com"
+  },
+  "publishedAt": "2026-12-02T16:52:24.000Z",
+  "firstSeenAt": "2026-12-03T15:05:03.323Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Funding for simulated customer company"
+  },
+  "metrics": {},
+  "aiSummary": "Outset says it raised $80M for simulated customers.",
+  "deal": {
+   "company": "Outset",
+   "round": null,
+   "amountText": "$80M",
+   "amountUsd": 80000000,
+   "lead": [],
+   "participants": [],
+   "auto": true
+  }
+ },
+ {
+  "id": "974cb13d3112",
+  "url": "https://arxiv.org/abs/2612.03791",
+  "title": "Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks",
+  "snippet": "Large language models (LLMs) can simulate survey respondents, but matching individual answers does not establish that they reproduce how human beliefs are systematically organized. We evaluate relational fidelity by comparing the China sample of the World Values Survey Wave 7 (3,036 respondents; 115 attitude items) with silicon samples generated by DeepSeek, GLM, GPT, Gemini, and Grok from matched demographic profiles. We compare population-level belief networks, domain-specific Mahalanobis distances, and demographic effects in simulation error, using shuffled-human and out-of-fold XGBoost benchmarks. All five LLM networks exhibited higher signed clustering and modularity and weaker…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Zhanghao Li",
+   "Jing Zeng",
+   "Jiaxuan Xia",
+   "Qi Xi"
+  ],
+  "publishedAt": "2026-12-02T13:10:43.000Z",
+  "firstSeenAt": "2026-12-03T15:05:03.323Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CY"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of silicon sampling survey respondents"
+  },
+  "aiSummary": "Study compares World Values Survey China belief networks with silicon samples from five LLMs, finding LLM networks show higher clustering and modularity than humans."
+ },
+ {
+  "id": "efef1dddea85",
+  "url": "https://itbrief.co.uk/story/originalvoices-launches-twineo-2-0-digital-twin-app",
+  "title": "OriginalVoices launches Twineo 2.0 digital twin app",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "IT Brief UK",
+   "url": "https://itbrief.co.uk"
+  },
+  "publishedAt": "2026-12-02T09:39:00.000Z",
+  "firstSeenAt": "2026-12-03T15:05:03.323Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "OriginalVoices human digital twin product"
+  },
+  "aiSummary": "OriginalVoices launched Twineo 2.0, a digital twin app."
+ },
+ {
   "id": "df186d34fe95",
   "url": "https://bsky.app/profile/in-the-loop.bsky.social/post/3n3mq26nlw72v",
   "title": "The trap with synthetic respondents is the artificial average. In London this Friday, 4 December. Two places left: https://www.eventbrite.co.uk/e/2003466244469?aff=erelpanelorg Praise for our workshops: “A welcome path through the maze… I learned a lot.” Sean Adams, CMO, Brand…",
@@ -126,6 +350,39 @@
   },
   "metrics": {},
   "aiSummary": "A restaurant chain has partnered with Electric Twin."
+ },
+ {
+  "id": "48a877f02d19",
+  "url": "https://arxiv.org/abs/2611.39340",
+  "title": "PoliticalSim: Multi-Layer Political Dynamics Simulation by LLM Agents",
+  "snippet": "Traditional political science analyzed political decision making processes, including voters' electoral choices, legislative deliberation by selected representatives in parliament, and institutional interaction between parliament and other actors such as the bureaucracy and interest group, by modeling economically rational individuals who act to maximize their utility. These political theories are grounded in mathematically rigorous economic theories such as game theory, neglecting individual's diversity and social interactions, lacking controlled experiments because randomized intervention in real societies is almost impossible. Advances in artificial intelligence have made it possible to…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Eri Onami",
+   "Takehiro Takayanagi",
+   "Ryutaro Mori",
+   "Ryuji Hashimoto",
+   "Kyung-Gu Lee",
+   "Naoaki Okazaki"
+  ],
+  "publishedAt": "2026-11-29T04:59:15.000Z",
+  "firstSeenAt": "2026-12-03T15:05:03.323Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CL"
+  ],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM agent political society simulation"
+  },
+  "aiSummary": "PoliticalSim uses LLM agents to simulate multi-layer political dynamics including voters, legislative deliberation, and institutional interactions."
  },
  {
   "id": "e675bc4d7d43",
@@ -1621,6 +1878,45 @@
    "comments": 2
   },
   "aiSummary": "Introduces Chiron, an LLM fine-tuned to measure psychological constructs, predict individual behaviour and align population response distributions, trained on 36 behavioural domains and 78 experiments."
+ },
+ {
+  "id": "80b57aed47df",
+  "url": "https://arxiv.org/abs/2611.24892",
+  "title": "On Evaluating User Simulators for Interactive Agents",
+  "snippet": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret simulator evaluation. To understand what a high benchmark score tells us about simulator quality, we (meta-)evaluate the metrics themselves. To instantiate this meta-evaluation, we deliberately perturb simulated replays to induce failures such as altered goals, omitted constraints, premature stopping, and acceptance of broken work, then test whether the metrics penalize these…",
+  "category": "research",
+  "source": {
+   "kind": "huggingface",
+   "name": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2611.24892"
+  },
+  "authors": [
+   "Hengguang Zhou",
+   "I-Hung Hsu",
+   "Li Chen",
+   "Priyanshi Shrivastava",
+   "Anastasios Angelopoulos",
+   "Wei-Lin Chiang",
+   "Ion Stoica",
+   "Cho-Jui Hsieh"
+  ],
+  "publishedAt": "2026-11-18T00:00:00.000Z",
+  "firstSeenAt": "2026-12-03T15:05:03.323Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "hf-trending"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validating LLM simulated users"
+  },
+  "metrics": {
+   "upvotes": 13,
+   "comments": 1
+  },
+  "aiSummary": "Paper meta-evaluates metrics for user simulators by perturbing simulated replays to test whether metrics detect failures in simulated user behavior."
  },
  {
   "id": "bac9812e0ae4",

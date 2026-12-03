@@ -27679,6 +27679,706 @@
    "at": "2026-12-02T10:55:40.536Z",
    "by": "llm",
    "title": "Accurate scientific data curation and citation verification with Google Antigravity"
+  },
+  "6529bcf26dab": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Toward Information-Aware and Verifiable Agentic Systems for Software Engineering"
+  },
+  "e1542b69fb7f": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "llm",
+   "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics"
+  },
+  "a75acb452d8c": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Horizontal Models, Vertical Systems: A Position on Where Domain Knowledge Belongs in Enterprise Agents"
+  },
+  "87b5b51fc30b": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "llm",
+   "title": "GCP: A Safety-Aware, Payment-Agnostic Commerce Protocol for Automotive and Mobility Agents"
+  },
+  "496ba7d68c39": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "VisionCreator-S1: Evolving Visual-Generation Agents via Skill-GRPO Optimization"
+  },
+  "2ec1e5780451": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education"
+  },
+  "a92acabe30c2": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Position: Predicting AI's Impact on Labor Is a Core Machine Learning Problem"
+  },
+  "30b55d8af5de": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments"
+  },
+  "a75a422c59dd": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model"
+  },
+  "1df54bc682f2": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understandi"
+  },
+  "b43f3f958705": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models"
+  },
+  "2e8d723e2ee9": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities"
+  },
+  "49ad462abd41": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning"
+  },
+  "a0e72f2267fd": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals"
+  },
+  "0ef5b8c92d82": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "llm",
+   "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory"
+  },
+  "c97fd8335c8e": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization"
+  },
+  "a9e03478cb06": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution"
+  },
+  "83a32a73842e": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding"
+  },
+  "806805b829ad": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation"
+  },
+  "45a82ef728d5": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "JeVLM: System 1.5 Made Easy for VLMs"
+  },
+  "7095d71fa626": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "VERVE: Verified Visual Search"
+  },
+  "548fe314faeb": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Rover: Interaction-Preserving Video Reshooting"
+  },
+  "80de2402b951": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization"
+  },
+  "6400de850f76": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing"
+  },
+  "aeea3f67a89f": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models"
+  },
+  "374a35f388d1": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds"
+  },
+  "bec590f67933": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression"
+  },
+  "ad3fa7ee8f14": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification"
+  },
+  "663aff45a7fa": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "llm",
+   "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly"
+  },
+  "71457c57f0f3": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory"
+  },
+  "8f91e5822a14": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation"
+  },
+  "5dfc7028f20d": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction"
+  },
+  "79e7e68fa480": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation"
+  },
+  "ae592dcbb824": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Exceeding Structural Pruning for Diffusion Transformers without Training"
+  },
+  "0b72e029803f": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision"
+  },
+  "5051fa412fc3": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes"
+  },
+  "7fb15fdd0b35": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal"
+  },
+  "3f3d1532d1f5": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video"
+  },
+  "2baba39198e3": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "VideoBanana: Agentic Multi-Turn Conversational Video Editing"
+  },
+  "52e11ecf9285": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents"
+  },
+  "1398a8fd42ef": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon"
+  },
+  "0a62008735d4": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse"
+  },
+  "015c19515346": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug"
+  },
+  "71c1c4a800cf": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs"
+  },
+  "6e562c410f00": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "llm",
+   "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation"
+  },
+  "4f17ebf45752": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Cr"
+  },
+  "68701a474e6c": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation"
+  },
+  "dd1bc6d3b044": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Characterizing Latent Reasoning Dynamics in LLMs"
+  },
+  "c9ad73bcf639": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs"
+  },
+  "5cbb91f2b14e": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "llm",
+   "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving S"
+  },
+  "78b6846f6c74": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds"
+  },
+  "8763d26f0c6a": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation"
+  },
+  "39794f97db08": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models"
+  },
+  "65a9a89dfdb3": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos"
+  },
+  "d6e718e2cd7f": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation"
+  },
+  "0928efe99b02": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Radio2Map: Reading 3D Cities from Sparse Radio Measurements with an Image Editor"
+  },
+  "e48e0e3698de": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Pattern Recognition of Battery Material Dynamics in Global Trade Data"
+  },
+  "086c84df2076": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "PROPS: Can Visual Generators Keep the Current Look of a Prop?"
+  },
+  "df09f1c01e4a": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models"
+  },
+  "212fef90ff40": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement"
+  },
+  "15055c61a595": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "CORO-V: Consistent Orientations of Multiple Objects in Video"
+  },
+  "d44e262b39fc": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Agentic Group Evolution For Frontier Scientific Discovery"
+  },
+  "90bb648489b1": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Steering What VLMs Should See Beyond the Limits of Prompting"
+  },
+  "902e9a2fcb6a": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "MySAM: Inverting Any Object Identity into the Prompt Space of SAM3"
+  },
+  "0fb301659094": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Policy-Constrained Causal Repair for Tool-Using Agents"
+  },
+  "2fe9fe2dd3af": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?"
+  },
+  "5e771121ab57": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights"
+  },
+  "dbdb6e6bb25d": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes"
+  },
+  "fb383e81ffa8": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations"
+  },
+  "71574f48dd7c": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "ICAD: Search-based Algorithm for CAD Reconstruction"
+  },
+  "6fc77284a2b3": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Representation-Augmented Diffusions"
+  },
+  "717602f3bff2": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production"
+  },
+  "84e15b437620": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents"
+  },
+  "07c4c335cddf": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX"
+  },
+  "9ff82496752e": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts"
+  },
+  "1ae7dcc4b96f": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models"
+  },
+  "930a2101641f": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases"
+  },
+  "b73a138aa198": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability"
+  },
+  "0b986b4f0847": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Dual-Camera Multi-Reference Smartphone Super-Resolution"
+  },
+  "6012c0e5783d": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models"
+  },
+  "2b40e86bcc88": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Mighty Models, Terrible Teammates"
+  },
+  "f3e94dd656e2": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents"
+  },
+  "7104889026eb": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating"
+  },
+  "b60c439d3c2e": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints"
+  },
+  "0b39ac155a20": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Multi-large language model systems exhibit robust semantic collapse"
+  },
+  "327ad30da2d1": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Symposium on Emotions and International Law: Emotions and the Reasonable Military Commander Standard"
+  },
+  "ea67afd53d01": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "‘The absence of human can sometimes be a feature, not a bug’: Meet the $800 million research firm that gets you to share"
+  },
+  "07d017cfafe8": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "7 Things CMOs Should Rethink Before 2027"
+  },
+  "a82791812ec9": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Further EU AI Act provisions come into force"
+  },
+  "286dae5e9bb0": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance"
+  },
+  "f749074271c5": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Lewsearch Adds $3 AI-Moderated Voice Interviews and $2 U.S. Surveys, Respondent Included, to Its 1-Million-Twin Research"
+  },
+  "86baae131743": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Outset Raises $80M Series C to Expand Its Simulations Lab and Research"
+  },
+  "5d2c3dacdcdd": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "llm",
+   "title": "Fujitsu launches AI framework to build digital twins"
+  },
+  "65fd74617787": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Outset Raises $80 Million Series C Led by Scale Venture Partners"
+  },
+  "4d224c41ab5a": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "“Build just one prototype”: DEP on virtual engineering"
+  },
+  "d13d84cfdf3f": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "llm",
+   "title": "Fujitsu develops Digital Twin Intelligence to automatically create digital twins"
+  },
+  "a0cbdda13f16": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Synopsys Showcases Engineering and Design Achievements on Anniversary of Strategic Partnership with NVIDIA"
+  },
+  "3cea3ae49afb": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Outset Raises $80 Million Series C to Bring Customer Understanding Into Every Decision"
+  },
+  "7b250db666a7": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "llm",
+   "title": "Healthcare Digital Twins Market Expected to Grow at a 54.1% CAGR Through 2030"
+  },
+  "717222acacff": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Digital Tools Help Households Track Energy Use"
+  },
+  "7f699016ae55": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Private markets trends: what will drive future growth?"
+  },
+  "424db0ba06ff": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "10 AI Market Research Companies to Know"
+  },
+  "75476a14f996": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "How AI is unsettling the acquisition case"
+  },
+  "b18e6dbabdf6": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Outset lands $80M Series C as customers Dropbox, Figma, HubSpot invest"
+  },
+  "577fe1f905c0": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "[Salesforce Q3 2027 Earnings Call] Salesforce Raises Full-Year Revenue Guidance to $46.4 Billion as AI Bookings Surge 18"
+  },
+  "d7ce13637c70": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "'You Pay for the Work': Salesforce CEO Marc Benioff Says Independent AI Agents Will Be Billed By Usage, Not By Seat"
+  },
+  "f05462440ea2": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Salesforce’s acquisitions in focus ahead of Q3 earnings"
+  },
+  "9dd7ed09f08f": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane"
+  },
+  "6d66ac1c8030": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Ask HN: What are some of your favorite AI unlocks?"
+  },
+  "6f5ed8b86550": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Show HN: Interlock, an open shell command safety classifier"
+  },
+  "940995cd1d44": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Show HN: streamable – if Python's stdlib got sync/async concurrent streams"
+  },
+  "d7036e6b4039": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "An experiment on whether people prefer human or AI similes"
+  },
+  "5224580cfb53": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Show HN: Keyfern – Flat-rate licensing API with Ed25519 offline leases"
+  },
+  "541a570732d1": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Show HN: Drawdy – A fast, extensible whiteboard for people and AI"
+  },
+  "7c79dd9c255c": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Show HN: Strata, a Proved Language for Agents"
+  },
+  "ce52c0a96497": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Before you hit that \"Thumbs Down\" button in Claude Desktop"
+  },
+  "0f196ff5207f": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "ysunyang4/Nexus — A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local L"
+  },
+  "dd7760801471": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "jackson-cmd/risk-aware-trading-agents — AI trading agents for US stocks with news backtesting that can't see the future:"
+  },
+  "c5f489d541a4": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Tech for Retail 2026 Showcases AI Workflow Automation, Virtual Sales Coaching, 3D Visual Commerce, GEO Analytics, and Af"
+  },
+  "bb49d40bd9e4": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "À l'ouverture d'Adopt AI, le constat terrain est clair : les agents codent, mais l'organisation bloque. Notre livre blan"
+  },
+  "0abce3f31acf": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Explore the top 10 AI development companies in Dubai 2026. Discover AI development services, generative AI, machine lear"
+  },
+  "c13a708415da": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Signal or noise? > Why AI Success Depends Less on Automation and More on Human Judgment >> Comment below! #industry40 #A"
+  },
+  "cc9ac8978456": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Beyond Generative AI, Agentic Software Engineering is shaping the future of development. By 2027, AI agents could plan, "
+  },
+  "1f72bbc21d1d": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Humanlike Self-Enhancement and Self-Protection in Generative Pre-Trained Transformer-Based AI Agents: Of Overclaiming an"
+  },
+  "2f57df308a16": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "www.visualcapitalist.com/sp/ig02-ente..."
+  },
+  "a3b6886db4af": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "A landmark study shows generative AI in Alibaba's customer service teams enhances response speed and customer ratings, e"
+  },
+  "a14fd1bf8a86": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Building on natural language processing (NLP), large language models (LLMs), and AI agent technologies, TUNiB combines K"
+  },
+  "cf6de0082beb": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "\"Amazon Ergo vs Claude, GPT, Gemini and Kimi: what the numbers really say\" by Guilherme Benfica #amazon-bedrock #generat"
+  },
+  "32ac8d9c72e1": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Synetheria (gaming) was founded, funded and sold entirely by AI agents. Acquired at a modest premium after finding a ste"
+  },
+  "5206dedbb2dd": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "GEO tools check if ChatGPT mentions you. Agents already install and buy products. Dec 9 at GEO Conference SF, Nikolay's "
+  },
+  "ce9e174ad44b": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "#Mistral has launched content authenticity tools: every output from its models can now carry an imperceptible watermark "
+  },
+  "02330161a84b": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "\"I tried Amazon Ergo on launch day with my print-shop agent's tool. Here's what surprised me\" by Yves Alain Iragena #ama"
+  },
+  "9fa6af8d8906": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "This is the thing google uses to generate THIS or THAT answer side-by-side in the gemini window, and some dynamic tables"
+  },
+  "62131ff8775e": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "\"We think that our findings are particularly notable because the election context should be one of the best contexts for"
+  },
+  "f4fb91568569": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "A powerful synthetic opioid that can go undetected by standard drug tests has been linked to fatal overdoses, including "
+  },
+  "32adbc4c0b37": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Cychlorphine, a deadly synthetic opioid that can evade standard drug tests, has been detected in counterfeit pills and i"
+  },
+  "ddc031e72e73": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "For marketers: Instagram announced new rules requiring creators to disclose realistic AI-generated content that could be"
+  },
+  "eb0fc2b28c3f": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "StageLoop Automates Sampling & Building Multisample Libraries www.synthtopia.com/content/2026… #Tech"
+  },
+  "b59f791e55e0": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "rules",
+   "title": "Non buttare via le tue Loro Piana: portale da Ciccone per farle tornare COME NUOVE! Guardate il prima e dopo di questi s"
+  },
+  "039e2e564324": {
+   "at": "2026-12-03T15:05:03.323Z",
+   "by": "llm",
+   "title": "New pack: Gridwright Isometric Desert Isometric pixel art desert: sand, oasis, mud-brick town, bazaar, pyramid ruins, ca"
   }
  },
  "repos": {
@@ -27688,8 +28388,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 87336,
-   "forks": 13233,
+   "stars": 87479,
+   "forks": 13241,
    "openIssues": 256,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -27879,6 +28579,10 @@
     {
      "date": "2026-12-02",
      "stars": 87336
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 87479
     }
    ]
   },
@@ -27888,7 +28592,7 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42826,
+   "stars": 42836,
    "forks": 7641,
    "openIssues": 12,
    "pushedAt": "2026-10-16T03:33:52Z",
@@ -28079,6 +28783,10 @@
     {
      "date": "2026-12-02",
      "stars": 42826
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 42836
     }
    ]
   },
@@ -28088,7 +28796,7 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22447,
+   "stars": 22450,
    "forks": 3139,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
@@ -28273,6 +28981,10 @@
     {
      "date": "2026-12-02",
      "stars": 22447
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 22450
     }
    ]
   },
@@ -28282,7 +28994,7 @@
    "org": "stanford-hci",
    "description": "",
    "url": "https://github.com/StanfordHCI/genagents",
-   "stars": 638,
+   "stars": 640,
    "forks": 168,
    "openIssues": 12,
    "pushedAt": "2024-11-18T14:36:12Z",
@@ -28467,6 +29179,10 @@
     {
      "date": "2026-12-02",
      "stars": 638
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 640
     }
    ]
   },
@@ -28476,8 +29192,8 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5488,
-   "forks": 672,
+   "stars": 5492,
+   "forks": 673,
    "openIssues": 58,
    "pushedAt": "2026-11-30T17:41:00Z",
    "language": "Python",
@@ -28667,6 +29383,10 @@
     {
      "date": "2026-12-02",
      "stars": 5488
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 5492
     }
    ]
   },
@@ -28676,9 +29396,9 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 1949,
+   "stars": 1952,
    "forks": 417,
-   "openIssues": 62,
+   "openIssues": 61,
    "pushedAt": "2026-12-01T09:19:54Z",
    "language": "Python",
    "latestRelease": {
@@ -28867,6 +29587,10 @@
     {
      "date": "2026-12-02",
      "stars": 1949
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 1952
     }
    ]
   },
@@ -28876,7 +29600,7 @@
    "org": "tsinghua-fib",
    "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
    "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-   "stars": 1428,
+   "stars": 1432,
    "forks": 227,
    "openIssues": 39,
    "pushedAt": "2026-12-01T03:28:31Z",
@@ -29067,6 +29791,10 @@
     {
      "date": "2026-12-02",
      "stars": 1428
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 1432
     }
    ]
   },
@@ -29076,8 +29804,8 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7729,
-   "forks": 695,
+   "stars": 7733,
+   "forks": 696,
    "openIssues": 83,
    "pushedAt": "2026-11-06T21:51:04Z",
    "language": "Jupyter Notebook",
@@ -29267,6 +29995,10 @@
     {
      "date": "2026-12-02",
      "stars": 7729
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 7733
     }
    ]
   },
@@ -29275,9 +30007,9 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10888,
-   "forks": 1272,
-   "openIssues": 80,
+   "stars": 10892,
+   "forks": 1271,
+   "openIssues": 82,
    "pushedAt": "2026-11-25T21:29:06Z",
    "language": "TypeScript",
    "history": [
@@ -29460,6 +30192,10 @@
     {
      "date": "2026-12-02",
      "stars": 10888
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 10892
     }
    ]
   },
@@ -29469,10 +30205,10 @@
    "org": "expected-parrot",
    "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
    "url": "https://github.com/expectedparrot/edsl",
-   "stars": 523,
+   "stars": 524,
    "forks": 94,
-   "openIssues": 42,
-   "pushedAt": "2026-12-02T03:41:03Z",
+   "openIssues": 47,
+   "pushedAt": "2026-12-03T12:31:20Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -29660,6 +30396,10 @@
     {
      "date": "2026-12-02",
      "stars": 523
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 524
     }
    ]
   },
@@ -29669,7 +30409,7 @@
    "org": "cmu-lti",
    "description": "Sotopia: an Open-ended Social Learning Environment (ICLR 2024 spotlight)",
    "url": "https://github.com/sotopia-lab/sotopia",
-   "stars": 348,
+   "stars": 349,
    "forks": 52,
    "openIssues": 20,
    "pushedAt": "2026-06-05T17:23:42Z",
@@ -29860,6 +30600,10 @@
     {
      "date": "2026-12-02",
      "stars": 348
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 349
     }
    ]
   },
@@ -30054,6 +30798,10 @@
     {
      "date": "2026-12-02",
      "stars": 250
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 250
     }
    ]
   },
@@ -30062,7 +30810,7 @@
    "label": "Civilization-scale agent simulation (Minecraft)",
    "description": "",
    "url": "https://github.com/altera-al/project-sid",
-   "stars": 1408,
+   "stars": 1407,
    "forks": 57,
    "openIssues": 6,
    "pushedAt": "2024-11-04T16:24:29Z",
@@ -30247,6 +30995,10 @@
     {
      "date": "2026-12-02",
      "stars": 1408
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 1407
     }
    ]
   },
@@ -30446,6 +31198,10 @@
     {
      "date": "2026-12-02",
      "stars": 38
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 38
     }
    ]
   },
@@ -30454,8 +31210,8 @@
    "label": "Multi-agent simulation framework",
    "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
    "url": "https://github.com/OpenBMB/AgentVerse",
-   "stars": 5161,
-   "forks": 520,
+   "stars": 5162,
+   "forks": 521,
    "openIssues": 40,
    "pushedAt": "2024-09-09T05:47:44Z",
    "language": "JavaScript",
@@ -30645,6 +31401,10 @@
     {
      "date": "2026-12-02",
      "stars": 5161
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 5162
     }
    ]
   }

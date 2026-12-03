@@ -1,5 +1,28 @@
 [
  {
+  "company": "Outset",
+  "round": null,
+  "amountUsd": 80000000,
+  "amountText": "$80M",
+  "lead": [],
+  "participants": [],
+  "date": "2026-12-02",
+  "datePrecision": "day",
+  "source": {
+   "name": "Digg",
+   "url": "https://digg.com/ai/qqkttf2t"
+  },
+  "headline": "Outset says it raised $80M for simulated customers. They have notes.",
+  "verified": false,
+  "coverage": [
+   {
+    "title": "Outset Raises $80M for AI Research & Digital Twins",
+    "url": "https://briefs.co/news/outset-raises-80-million-to-scale-ai-research-and-customer-d",
+    "source": "Briefs Finance"
+   }
+  ]
+ },
+ {
   "company": "Simile",
   "org": "simile",
   "round": null,
