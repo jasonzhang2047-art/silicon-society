@@ -1,5 +1,181 @@
 [
  {
+  "id": "a38103d03ee5",
+  "url": "https://wersm.com/linkedin-used-ai-personas-for-report-about-startup-marketers",
+  "title": "LinkedIn's Report Used AI Personas, Not Human Respondents",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "WeRSM",
+   "url": "https://wersm.com"
+  },
+  "publishedAt": "2026-12-04T12:49:19.000Z",
+  "firstSeenAt": "2026-12-04T13:26:39.909Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic respondents in published research report"
+  },
+  "metrics": {},
+  "aiSummary": "LinkedIn's report used AI personas rather than human respondents."
+ },
+ {
+  "id": "3a9f0ebe2d75",
+  "url": "https://bsky.app/profile/socialmediatoday.bsky.social/post/3n3tofoqtes2y",
+  "title": "LinkedIn has taken a new approach to market research in its latest report, by using AI-generated respondents",
+  "snippet": "LinkedIn report sourced from AI-generated personas. The platform’s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Social Media Today",
+   "handle": "@socialmediatoday.bsky.social",
+   "url": "https://bsky.app/profile/socialmediatoday.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:usqat5tguvnzluxozpkiexoa/bafkreiamparl5chldovdpfapsqmligew3x65sumnntdupnnr3zohvfgzgi"
+  },
+  "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
+  "publishedAt": "2026-12-04T11:22:27.272Z",
+  "firstSeenAt": "2026-12-04T13:26:39.909Z",
+  "people": [],
+  "orgs": [
+   "evidenza"
+  ],
+  "tags": [],
+  "score": 7,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic respondents used for market research"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "LinkedIn's latest B2B survey, created with Evidenza, was based entirely on synthetic research using AI-generated personas, with no human responses."
+ },
+ {
+  "id": "d78bf2372fc1",
+  "url": "https://socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362",
+  "title": "LinkedIn report sourced from AI-generated personas",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "Social Media Today",
+   "url": "https://www.socialmediatoday.com"
+  },
+  "publishedAt": "2026-12-04T06:10:04.000Z",
+  "firstSeenAt": "2026-12-04T13:26:39.909Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic personas replacing survey respondents"
+  },
+  "aiSummary": "A LinkedIn report was sourced from AI-generated personas."
+ },
+ {
+  "id": "5a665226807f",
+  "url": "https://startupfortune.com/salesforce-buys-cresta-and-listen-labs-then-sees-its-stock-fall-10-on-guidance",
+  "title": "Salesforce buys Cresta and Listen Labs, then sees its stock fall 10% on guidance",
+  "category": "funding",
+  "source": {
+   "kind": "news",
+   "name": "Startup Fortune",
+   "url": "https://startupfortune.com"
+  },
+  "publishedAt": "2026-12-04T01:49:03.000Z",
+  "firstSeenAt": "2026-12-04T13:26:39.909Z",
+  "people": [],
+  "orgs": [
+   "listen-labs"
+  ],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Acquisition of AI market research firm Listen Labs"
+  },
+  "aiSummary": "Salesforce acquired Cresta and Listen Labs, after which its stock fell 10% on guidance.",
+  "deal": {
+   "company": "Listen Labs",
+   "round": "Acquisition",
+   "amountText": null,
+   "amountUsd": null,
+   "lead": [
+    "Salesforce"
+   ],
+   "participants": [],
+   "auto": true
+  }
+ },
+ {
+  "id": "ef79ea4ddcbb",
+  "url": "https://bsky.app/profile/openpicking.bsky.social/post/3n3rocje3dp2f",
+  "title": "⚖️ 666ghj/MiroFish or sansan0/TrendRadar for Data analysis? 666ghj/MiroFish: 87,483 stars. sansan0/TrendRadar: 64,059 stars. Which one do you use, and why? #opensource #dataanalysis",
+  "snippet": "666ghj/MiroFish vs sansan0/TrendRadar on OpenPick. Side by side for Data analysis.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "openpicking.bsky.social",
+   "handle": "@openpicking.bsky.social",
+   "url": "https://bsky.app/profile/openpicking.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gsxhvto5n5uujadhlwueez4w/bafkreiftzrcz6b2gufunzyabwbmpryc3awrswaiwlug6aku3knrqmuvktm"
+  },
+  "link": "https://openpick.ing/compare/mirofish-vs-trendradar",
+  "publishedAt": "2026-12-03T16:15:21.250Z",
+  "firstSeenAt": "2026-12-04T13:26:39.909Z",
+  "people": [],
+  "orgs": [
+   "mirofish"
+  ],
+  "tags": [],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "MiroFish is a swarm prediction engine"
+  },
+  "metrics": {
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post compares GitHub repos MiroFish (87,483 stars) and TrendRadar (64,059 stars) for data analysis, asking which users prefer."
+ },
+ {
+  "id": "0820054ac21b",
+  "url": "https://manilatimes.net/2026/12/03/tmt-newswire/globenewswire/in-independent-sevenarrows-benchmark-of-five-synthetic-research-platforms-only-lewsearch-predicted-what-consumers-actually-did/2483265",
+  "title": "In Independent SevenArrows Benchmark of Five Synthetic Research Platforms, Only Lewsearch Predicted What Consumers Actually Did",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "The Manila Times",
+   "url": "https://www.manilatimes.net"
+  },
+  "publishedAt": "2026-12-03T15:33:23.000Z",
+  "firstSeenAt": "2026-12-04T13:26:39.909Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation benchmark of synthetic research platforms"
+  },
+  "aiSummary": "An independent SevenArrows benchmark of five synthetic research platforms found only Lewsearch predicted what consumers actually did."
+ },
+ {
   "id": "d41ac1da6809",
   "url": "https://bsky.app/profile/marinosoftware.bsky.social/post/3n3r2usn3ok2i",
   "title": "AI can now play your customer. Independent tests show it's convincing and consistently wrong: too positive, too uniform, too capable. Synthetic users help us prepare. Real people help us decide. Read more: www.marinosoftware.com/insights",
@@ -96,7 +272,8 @@
    "lead": [],
    "participants": [],
    "auto": true
-  }
+  },
+  "metrics": {}
  },
  {
   "id": "1281b74cdfd2",
@@ -1913,7 +2090,7 @@
    "reason": "Validating LLM simulated users"
   },
   "metrics": {
-   "upvotes": 13,
+   "upvotes": 18,
    "comments": 1
   },
   "aiSummary": "Paper meta-evaluates metrics for user simulators by perturbing simulated replays to test whether metrics detect failures in simulated user behavior."
