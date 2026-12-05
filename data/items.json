@@ -1,5 +1,40 @@
 [
  {
+  "id": "06a7ed78a4b5",
+  "url": "https://bsky.app/profile/uxbrad.com/post/3n3wsw2whds2h",
+  "title": "Synthetic users are a dress rehearsal, not research. Matt Radel draws the line well: they can catch usability snags before a live session, but they can't tell you whether you're solving the right problem. If your AI personas are replacing customer conversations instead of shar…",
+  "snippet": "Keeping the customer in the loop - Progressive Disclosure. Why synthetic users can lead to more (and better) customer conversations.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "uxBrad",
+   "handle": "@uxbrad.com",
+   "url": "https://bsky.app/profile/uxbrad.com",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ztpxcireacf5q3w6rwsaz7rm/bafkreieu5e2a2apzvsqwibvl646ohwek7rmwb5pxdi427f7zlr2opvka5m"
+  },
+  "link": "https://mattradel.com/2026/12/01/keep-the-customer-in-the-loop/",
+  "publishedAt": "2026-12-05T17:21:11.043Z",
+  "firstSeenAt": "2026-12-05T20:31:10.620Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 7,
+  "verdict": {
+   "by": "llm",
+   "reason": "Discusses synthetic users/AI personas in user research"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post argues synthetic users can catch usability snags before live sessions but cannot replace customer conversations, citing Matt Radel's Progressive Disclosure piece."
+ },
+ {
   "id": "a38103d03ee5",
   "url": "https://wersm.com/linkedin-used-ai-personas-for-report-about-startup-marketers",
   "title": "LinkedIn's Report Used AI Personas, Not Human Respondents",
@@ -217,7 +252,8 @@
    "by": "llm",
    "reason": "Covers LLMs simulating human behaviour in social science"
   },
-  "aiSummary": "Review of LLMs in computational social science across four roles, including subjects that simulate human behaviour, assistants, collaborators and evaluators."
+  "aiSummary": "Review of LLMs in computational social science across four roles, including subjects that simulate human behaviour, assistants, collaborators and evaluators.",
+  "metrics": {}
  },
  {
   "id": "dec158659d31",
@@ -248,7 +284,8 @@
    "by": "llm",
    "reason": "Synthetic audiences for marketing research validation"
   },
-  "aiSummary": "MarketingSynth tests how human data in persona grounding, response elicitation and population calibration affects fidelity of LLM synthetic audiences, using 1,051 human survey records across 39 creatives."
+  "aiSummary": "MarketingSynth tests how human data in persona grounding, response elicitation and population calibration affects fidelity of LLM synthetic audiences, using 1,051 human survey records across 39 creatives.",
+  "metrics": {}
  },
  {
   "id": "d41ac1da6809",
@@ -316,7 +353,8 @@
    "by": "llm",
    "reason": "Validation of synthetic survey respondents"
   },
-  "aiSummary": "Study assesses how three LLMs represent demographic groups across seven topic areas in synthetic survey responses compared against real population data."
+  "aiSummary": "Study assesses how three LLMs represent demographic groups across seven topic areas in synthetic survey responses compared against real population data.",
+  "metrics": {}
  },
  {
   "id": "db3b724962c7",
@@ -382,7 +420,8 @@
    "by": "llm",
    "reason": "LLM personas simulating victims"
   },
-  "aiSummary": "Presents the Complex Persona Embodiment Framework for LLM victim personas in anti-social behaviour practitioner training, with a pilot using Claude Haiku 4.5."
+  "aiSummary": "Presents the Complex Persona Embodiment Framework for LLM victim personas in anti-social behaviour practitioner training, with a pilot using Claude Haiku 4.5.",
+  "metrics": {}
  },
  {
   "id": "2a2f1387a506",

@@ -5,9 +5,9 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 87641,
-  "forks": 13280,
-  "openIssues": 255,
+  "stars": 87671,
+  "forks": 13283,
+  "openIssues": 258,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
   "latestRelease": {
@@ -207,7 +207,7 @@
    },
    {
     "date": "2026-12-05",
-    "stars": 87641
+    "stars": 87671
    }
   ]
  },
@@ -217,10 +217,10 @@
   "org": "mirofish",
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
-  "stars": 42864,
-  "forks": 7656,
-  "openIssues": 12,
-  "pushedAt": "2026-12-05T06:20:08Z",
+  "stars": 42877,
+  "forks": 7658,
+  "openIssues": 5,
+  "pushedAt": "2026-12-05T08:59:01Z",
   "language": "Python",
   "history": [
    {
@@ -413,7 +413,7 @@
    },
    {
     "date": "2026-12-05",
-    "stars": 42864
+    "stars": 42877
    }
   ]
  },
@@ -423,8 +423,8 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22453,
-  "forks": 3141,
+  "stars": 22454,
+  "forks": 3138,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
   "language": null,
@@ -619,7 +619,7 @@
    },
    {
     "date": "2026-12-05",
-    "stars": 22453
+    "stars": 22454
    }
   ]
  },
@@ -629,7 +629,7 @@
   "org": "stanford-hci",
   "description": "",
   "url": "https://github.com/StanfordHCI/genagents",
-  "stars": 640,
+  "stars": 641,
   "forks": 169,
   "openIssues": 12,
   "pushedAt": "2024-11-18T14:36:12Z",
@@ -825,7 +825,7 @@
    },
    {
     "date": "2026-12-05",
-    "stars": 640
+    "stars": 641
    }
   ]
  },
@@ -1047,8 +1047,8 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 1953,
-  "forks": 416,
+  "stars": 1957,
+  "forks": 417,
   "openIssues": 63,
   "pushedAt": "2026-12-04T12:16:55Z",
   "language": "Python",
@@ -1249,7 +1249,7 @@
    },
    {
     "date": "2026-12-05",
-    "stars": 1953
+    "stars": 1957
    }
   ]
  },
@@ -1471,7 +1471,7 @@
   "org": "microsoft-research",
   "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
   "url": "https://github.com/microsoft/TinyTroupe",
-  "stars": 7740,
+  "stars": 7742,
   "forks": 696,
   "openIssues": 83,
   "pushedAt": "2026-11-06T21:51:04Z",
@@ -1673,7 +1673,7 @@
    },
    {
     "date": "2026-12-05",
-    "stars": 7740
+    "stars": 7742
    }
   ]
  },
@@ -1682,8 +1682,8 @@
   "label": "Deployable generative-agent town",
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
-  "stars": 10897,
-  "forks": 1273,
+  "stars": 10903,
+  "forks": 1272,
   "openIssues": 82,
   "pushedAt": "2026-11-25T21:29:06Z",
   "language": "TypeScript",
@@ -1878,7 +1878,7 @@
    },
    {
     "date": "2026-12-05",
-    "stars": 10897
+    "stars": 10903
    }
   ]
  },
@@ -1890,8 +1890,8 @@
   "url": "https://github.com/expectedparrot/edsl",
   "stars": 524,
   "forks": 94,
-  "openIssues": 78,
-  "pushedAt": "2026-12-05T04:06:26Z",
+  "openIssues": 75,
+  "pushedAt": "2026-12-05T20:15:33Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -2933,7 +2933,7 @@
   "label": "Multi-agent simulation framework",
   "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
   "url": "https://github.com/OpenBMB/AgentVerse",
-  "stars": 5170,
+  "stars": 5172,
   "forks": 521,
   "openIssues": 40,
   "pushedAt": "2024-09-09T05:47:44Z",
@@ -3135,7 +3135,7 @@
    },
    {
     "date": "2026-12-05",
-    "stars": 5170
+    "stars": 5172
    }
   ]
  }
