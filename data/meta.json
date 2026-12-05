@@ -1,34 +1,32 @@
 {
- "lastRunAt": "2026-12-04T13:26:39.909Z",
- "nextRunAt": "2026-12-05T01:26:39.909Z",
- "durationMs": 91853,
+ "lastRunAt": "2026-12-05T07:48:35.094Z",
+ "nextRunAt": "2026-12-05T19:48:35.094Z",
+ "durationMs": 48576,
  "mode": "incremental",
- "since": "2026-11-29T15:05:03.323Z",
+ "since": "2026-11-30T13:26:39.909Z",
  "relevanceGate": "llm",
  "llm": {
   "requests": 1,
-  "inputTokens": 2268,
-  "outputTokens": 1169,
+  "inputTokens": 2003,
+  "outputTokens": 891,
   "refusals": 0,
   "errors": 0,
   "model": "claude-opus-5-5"
  },
  "counts": {
-  "total": 428,
-  "added": 6,
-  "updated": 14,
-  "candidates": 564,
-  "rejectedThisRun": 108,
+  "total": 432,
+  "added": 4,
+  "updated": 21,
+  "candidates": 521,
+  "rejectedThisRun": 53,
   "addedByCategory": {
-   "news": 3,
-   "funding": 1,
-   "voices": 2
+   "research": 4
   },
   "totalByCategory": {
    "news": 90,
    "voices": 93,
    "funding": 27,
-   "research": 190,
+   "research": 194,
    "code": 13,
    "discussion": 8,
    "events": 7
@@ -37,65 +35,65 @@
  "sources": [
   {
    "name": "arXiv",
-   "ok": false,
-   "fetched": 0,
-   "ms": 40287,
-   "error": "HTTP 429 for https://export.arxiv.org/api/query?search_query=abs%3A%22generative%20agents%22%20OR%20abs%3A%22generative%20agent%22%20OR%20ti%3A%22generative%20agents%22&sortBy=submittedDate&sortOrder="
+   "ok": true,
+   "fetched": 11,
+   "ms": 22057
   },
   {
    "name": "Hugging Face Daily Papers",
    "ok": true,
-   "fetched": 384,
-   "ms": 1733
+   "fetched": 324,
+   "ms": 1737
   },
   {
    "name": "Google News",
    "ok": true,
-   "fetched": 53,
-   "ms": 40234
+   "fetched": 65,
+   "ms": 40217
   },
   {
    "name": "GDELT",
-   "ok": true,
+   "ok": false,
    "fetched": 0,
-   "ms": 67662
+   "ms": 26655,
+   "error": "HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=(%22generative%20agents%22%20OR%20%22synthetic%20respondents%22%20OR%20%22synthetic%20users%22%20OR%20%22silicon%20sampling%22)%20sourcel"
   },
   {
    "name": "Hacker News",
    "ok": true,
-   "fetched": 22,
-   "ms": 3527
+   "fetched": 20,
+   "ms": 3701
   },
   {
    "name": "Reddit",
    "ok": false,
    "fetched": 0,
-   "ms": 95,
+   "ms": 98,
    "error": "HTTP 404 for https://www.reddit.com/r/MachineLearning+LocalLLaMA+artificial+singularity+compsci+datascience+agi+ArtificialInteligence+UXResearch+Marketresearch+socialscience+AskSocialScience+AgentBase"
   },
   {
    "name": "GitHub · tracked repos",
    "ok": true,
    "fetched": 1,
-   "ms": 9485
+   "ms": 8320
   },
   {
    "name": "GitHub · discovery",
    "ok": true,
    "fetched": 20,
-   "ms": 4746
+   "ms": 4007
   },
   {
    "name": "Bluesky · tracked accounts",
    "ok": true,
    "fetched": 2,
-   "ms": 4854
+   "ms": 4838
   },
   {
    "name": "Bluesky · search",
    "ok": true,
-   "fetched": 81,
-   "ms": 3882
+   "fetched": 79,
+   "ms": 4170
   },
   {
    "name": "X · tracked accounts & keywords",
@@ -108,19 +106,19 @@
    "name": "Official blogs",
    "ok": true,
    "fetched": 2,
-   "ms": 1740
+   "ms": 1705
   },
   {
    "name": "CoMSES Net events",
    "ok": true,
    "fetched": 2,
-   "ms": 1143
+   "ms": 1350
   },
   {
    "name": "WikiCFP",
    "ok": true,
    "fetched": 7,
-   "ms": 988
+   "ms": 1005
   }
  ]
 }

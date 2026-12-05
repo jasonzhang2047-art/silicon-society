@@ -150,7 +150,7 @@
   },
   "verified": false,
   "tags": [],
-  "upcoming": true
+  "upcoming": false
  },
  {
   "name": "Synthetic respondents workshop",
@@ -166,7 +166,7 @@
   },
   "verified": false,
   "tags": [],
-  "upcoming": true
+  "upcoming": false
  },
  {
   "name": "SocialAgent — Workshop on LLMs for Social Reasoning and Simulation @ NeurIPS 2026",

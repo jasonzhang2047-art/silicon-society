@@ -79,7 +79,8 @@
    "by": "llm",
    "reason": "Synthetic personas replacing survey respondents"
   },
-  "aiSummary": "A LinkedIn report was sourced from AI-generated personas."
+  "aiSummary": "A LinkedIn report was sourced from AI-generated personas.",
+  "metrics": {}
  },
  {
   "id": "5a665226807f",
@@ -114,7 +115,8 @@
    ],
    "participants": [],
    "auto": true
-  }
+  },
+  "metrics": {}
  },
  {
   "id": "ef79ea4ddcbb",
@@ -173,7 +175,80 @@
    "by": "llm",
    "reason": "Validation benchmark of synthetic research platforms"
   },
-  "aiSummary": "An independent SevenArrows benchmark of five synthetic research platforms found only Lewsearch predicted what consumers actually did."
+  "aiSummary": "An independent SevenArrows benchmark of five synthetic research platforms found only Lewsearch predicted what consumers actually did.",
+  "metrics": {}
+ },
+ {
+  "id": "d9cd081eaeb9",
+  "url": "https://arxiv.org/abs/2612.05848",
+  "title": "Large Language Models for Computational Social Science",
+  "snippet": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve research quality. We analyze recent advances across sociology, political science, psychology, anthropology, economics, and related fields, revealing how LLMs accelerate discovery while creating new methodological paradigms. This transformation arrives as society itself becomes saturated with AI agents--making LLMs both our research tools and authentic research subjects. Yet fundamental challenges…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Fengli Xu",
+   "Chenyang Shao",
+   "Lin Chen",
+   "Qingbin Zeng",
+   "Zhilong Chen",
+   "Nicholas Sukiennik",
+   "Jingyi Wang",
+   "Chen Gao",
+   "Huandong Wang",
+   "Jianxun Lian",
+   "Qingguo Meng",
+   "Xing Xie",
+   "Yong Li",
+   "James Evans"
+  ],
+  "publishedAt": "2026-12-03T14:52:54.000Z",
+  "firstSeenAt": "2026-12-05T07:48:35.094Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CY"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "Covers LLMs simulating human behaviour in social science"
+  },
+  "aiSummary": "Review of LLMs in computational social science across four roles, including subjects that simulate human behaviour, assistants, collaborators and evaluators."
+ },
+ {
+  "id": "dec158659d31",
+  "url": "https://arxiv.org/abs/2612.05544",
+  "title": "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
+  "snippet": "Synthetic audiences built on large language models (LLMs) can complement human research in marketing, yet it remains unclear what kinds of human data and how much are needed for faithful simulation. We study this question by building MarketingSynth, a matched human-synthetic framework that systematically tests the role of human data in persona grounding, response process elicitation, and population calibration. Using 1,051 human survey records across 39 software marketing creatives and synthetic responses from two multimodal LLMs, we identify distinct roles for human data across three levels of fidelity: context-relevant behavioral attributes improve individual fidelity (from r = .067 with…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Jinyi Ye",
+   "Sunav Choudhary",
+   "Ishita Dasgupta",
+   "Mustafa Doga Dogan"
+  ],
+  "publishedAt": "2026-12-03T11:56:57.000Z",
+  "firstSeenAt": "2026-12-05T07:48:35.094Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic audiences for marketing research validation"
+  },
+  "aiSummary": "MarketingSynth tests how human data in persona grounding, response elicitation and population calibration affects fidelity of LLM synthetic audiences, using 1,051 human survey records across 39 creatives."
  },
  {
   "id": "d41ac1da6809",
@@ -209,6 +284,41 @@
   "aiSummary": "Post says AI can play customers convincingly but independent tests show it is too positive, uniform and capable; synthetic users help prepare, real people decide."
  },
  {
+  "id": "836a4191a63b",
+  "url": "https://arxiv.org/abs/2612.04885",
+  "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
+  "snippet": "Large Language Models (LLMs) are increasingly used to simulate human attitudes, preferences, and behaviors. Previous research finds, however, that LLM-generated responses do not reliably reproduce the attitudinal distributions of real populations and distort them in ways that remain poorly understood. This study investigates how LLMs represent specific, demographically defined population groups and how representativeness varies across seven topic areas: health, employment, crime, politics, technology use, education, and values. We assess how social groups defined by sex, age, education, race/ethnicity, income, and employment are represented by three leading LLMs, evaluated against these…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Martin Lukk",
+   "Neemias B. da Silva",
+   "Ali Sutani",
+   "Abhishek Moturu",
+   "Harris Yang",
+   "Daniel Silver",
+   "Thiago H. Silva",
+   "Matt Ratto"
+  ],
+  "publishedAt": "2026-12-03T03:06:22.000Z",
+  "firstSeenAt": "2026-12-05T07:48:35.094Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CL"
+  ],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of synthetic survey respondents"
+  },
+  "aiSummary": "Study assesses how three LLMs represent demographic groups across seven topic areas in synthetic survey responses compared against real population data."
+ },
+ {
   "id": "db3b724962c7",
   "url": "https://bsky.app/profile/jhucompsci.bsky.social/post/3n3py25yl7c2j",
   "title": "In “Population-Aligned Persona Generation for LLM-based Social Simulation,” @ziangxiao.bsky.social and team propose a systematic framework for synthesizing persona sets 🎭 for LLM-driven social simulation: (21/25)",
@@ -242,6 +352,37 @@
    "replies": 1
   },
   "aiSummary": "Post highlights a paper proposing a systematic framework for synthesizing population-aligned persona sets for LLM-driven social simulation."
+ },
+ {
+  "id": "405b448ce847",
+  "url": "https://arxiv.org/abs/2612.04711",
+  "title": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+  "snippet": "Artificial Intelligence (AI) is increasingly adopted within UK public sector governance, yet technological innovation within Anti-Social Behaviour (ASB) intervention and practitioner training remains limited. This work presents the Complex Persona Embodiment Framework (CPEF), a multi-factorial framework built using existing research on LLM embodied tone, ASB forms, and psychological theory, designed to create complex LLM persona embodiment for practitioner training. The work further presents a pilot study that tested Claude's Haiku 4.5 model was able to understand and embody CPEF, but iterative prompt and system engineering was required to improve conversational pacing, immersion, and…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "1-Rachel Hill",
+   "2-Tom Owen",
+   "3-Julian Hough",
+   "4-Muneeb Ahmad"
+  ],
+  "publishedAt": "2026-12-02T22:51:10.000Z",
+  "firstSeenAt": "2026-12-05T07:48:35.094Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.HC"
+  ],
+  "score": 4,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM personas simulating victims"
+  },
+  "aiSummary": "Presents the Complex Persona Embodiment Framework for LLM victim personas in anti-social behaviour practitioner training, with a pilot using Claude Haiku 4.5."
  },
  {
   "id": "2a2f1387a506",
@@ -376,7 +517,8 @@
    "by": "llm",
    "reason": "Validation of silicon sampling survey respondents"
   },
-  "aiSummary": "Study compares World Values Survey China belief networks with silicon samples from five LLMs, finding LLM networks show higher clustering and modularity than humans."
+  "aiSummary": "Study compares World Values Survey China belief networks with silicon samples from five LLMs, finding LLM networks show higher clustering and modularity than humans.",
+  "metrics": {}
  },
  {
   "id": "efef1dddea85",
