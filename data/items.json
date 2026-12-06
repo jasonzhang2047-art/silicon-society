@@ -2271,7 +2271,7 @@
    "reason": "Validating LLM simulated users"
   },
   "metrics": {
-   "upvotes": 18,
+   "upvotes": 19,
    "comments": 1
   },
   "aiSummary": "Paper meta-evaluates metrics for user simulators by perturbing simulated replays to test whether metrics detect failures in simulated user behavior."
