@@ -1,5 +1,27 @@
 [
  {
+  "id": "ce058bb825c5",
+  "url": "https://barrettmedia.com/2026/12/07/synthetic-research-explained-survey-takers-radio",
+  "title": "Synthetic Research Explained: Can AI Replace Real Survey-Takers in Radio?",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "Barrett Media",
+   "url": "https://barrettmedia.com"
+  },
+  "publishedAt": "2026-12-07T05:03:00.000Z",
+  "firstSeenAt": "2026-12-07T08:15:58.947Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic respondents replacing survey-takers"
+  },
+  "aiSummary": "Barrett Media article explains synthetic research and asks whether AI can replace real survey-takers in radio."
+ },
+ {
   "id": "06a7ed78a4b5",
   "url": "https://bsky.app/profile/uxbrad.com/post/3n3wsw2whds2h",
   "title": "Synthetic users are a dress rehearsal, not research. Matt Radel draws the line well: they can catch usability snags before a live session, but they can't tell you whether you're solving the right problem. If your AI personas are replacing customer conversations instead of shar…",
@@ -33,6 +55,41 @@
    "replies": 0
   },
   "aiSummary": "Post argues synthetic users can catch usability snags before live sessions but cannot replace customer conversations, citing Matt Radel's Progressive Disclosure piece."
+ },
+ {
+  "id": "912345dac11c",
+  "url": "https://arxiv.org/abs/2612.07527",
+  "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
+  "snippet": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Collective Turing Test, which extends the paradigm to multi-party discussions, participants have generally been able to identify them. Those simulated discussions, however, were formal and stylistically uniform, unlike the informal, adversarial, and often uncivil political talk people routinely encounter on social media. In this paper, we simulate discussions of this second kind. We built hybrid rule-based, LLM-augmented agents with fixed political stances and civility traits. A classifier…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Alejandro de la Fuente Cuesta",
+   "Martín García Ortiz",
+   "Alex Casadevall Bover",
+   "Laia Castro Herrero",
+   "Rupert Kiddle",
+   "Paula Szewach",
+   "Itzá Camacho-de Domingo",
+   "Andreu Casas"
+  ],
+  "publishedAt": "2026-12-04T14:11:53.000Z",
+  "firstSeenAt": "2026-12-07T08:15:58.947Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CY"
+  ],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM agents simulating online political discourse"
+  },
+  "aiSummary": "Paper simulates informal, uncivil online political discussions with hybrid rule-based LLM agents with fixed stances and civility traits, testing them in a Collective Turing Test."
  },
  {
   "id": "a38103d03ee5",
@@ -118,6 +175,73 @@
   "metrics": {}
  },
  {
+  "id": "dfa74f8d558a",
+  "url": "https://arxiv.org/abs/2612.06886",
+  "title": "PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests",
+  "snippet": "As large language models (LLMs) increasingly serve as personalized assistants and agents, their ability to faithfully simulate specific individuals becomes an important yet difficult-to-evaluate capability. We introduce the Personalized Turing Test (PTT), a human-centered evaluation mechanism for assessing individual social simulation, in which authentic materials and AI-generated simulations of a named individual are distinguished through blinded comparison. To operationalize this mechanism in an initial professional setting, we develop PTT-Lab, a web-based annotation platform designed for academic writing. A corpus of 21 authors across five professional domains in Chinese and English is…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Shuo Miao",
+   "Peizhen Sun",
+   "Yueyue Wu",
+   "Yiqun Liu"
+  ],
+  "publishedAt": "2026-12-04T05:14:48.000Z",
+  "firstSeenAt": "2026-12-07T08:15:58.947Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Evaluates LLM simulation of specific individuals"
+  },
+  "aiSummary": "Introduces the Personalized Turing Test and PTT-Lab, a platform evaluating how faithfully LLMs simulate named individuals, using a corpus of 21 authors across five domains."
+ },
+ {
+  "id": "75aeec2a61b4",
+  "url": "https://arxiv.org/abs/2612.06788",
+  "title": "RESPOND: Realistic Environment Simulation of Population and Natural Disasters with LLM-Driven Agents",
+  "snippet": "Climate change is driving more frequent and severe disasters, putting people and infrastructure at risk. Protecting communities requires models that capture both natural disasters dynamics and how people behave under extreme conditions. This demo presents RESPOND, a multi-agent LLM-enhanced platform that jointly simulates natural hazards and human response. RESPOND couples high-fidelity flood AI forecasting an agent-based model of human behavior. LLM modules improve each agent decision-making, enabling context-aware reasoning over alerts, road closures, social signals, and changing water levels. The system simulates evacuation flows, resource seeking, and communication patterns producing…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Roman Sultimov",
+   "Mikhail Mozikov",
+   "Dmitrii Abramov",
+   "Maria Kovalchuk",
+   "Maksim Malykh",
+   "Ilya Makarov",
+   "Andrei Osiptsov",
+   "Aleksandr Volkov",
+   "Yury Maximov"
+  ],
+  "publishedAt": "2026-12-04T03:25:24.000Z",
+  "firstSeenAt": "2026-12-07T08:15:58.947Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.MA"
+  ],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM agents simulate population disaster behavior"
+  },
+  "aiSummary": "RESPOND is a multi-agent LLM-enhanced platform coupling flood forecasting with an agent-based model of human behavior to simulate evacuation, resource seeking and communication."
+ },
+ {
   "id": "5a665226807f",
   "url": "https://startupfortune.com/salesforce-buys-cresta-and-listen-labs-then-sees-its-stock-fall-10-on-guidance",
   "title": "Salesforce buys Cresta and Listen Labs, then sees its stock fall 10% on guidance",
@@ -152,6 +276,35 @@
    "auto": true
   },
   "metrics": {}
+ },
+ {
+  "id": "1a1a4a97d82d",
+  "url": "https://arxiv.org/abs/2612.06607",
+  "title": "Laal: An Architecture for Causally-Grounded Generative Agent Simulation",
+  "snippet": "We introduce Laal, an architecture that couples validated system dynamics (SD) models with large language model (LLM) generative agents through a bidirectional interface. Laal is the implementation of an LLM-SD hybrid architecture in which SD model state constrains what agents perceive and which actions are feasible, while aggregated agent behavior drives SD flows, with information exchanged in both directions at every simulation time step. The architecture addresses the critical 'system-blindness' gap in agent evaluation: assessing generative models on static datasets rather than in dynamic environments where decisions produce cascading downstream consequences. Laal resolves this by…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Chad R. Evans",
+   "Donald Martin"
+  ],
+  "publishedAt": "2026-12-03T22:45:53.000Z",
+  "firstSeenAt": "2026-12-07T08:15:58.947Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.LG"
+  ],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Generative agent simulation architecture"
+  },
+  "aiSummary": "Laal is an architecture coupling validated system dynamics models with LLM generative agents bidirectionally, so agent behavior drives SD flows and SD state constrains agents."
  },
  {
   "id": "ef79ea4ddcbb",
@@ -1226,6 +1379,52 @@
    "comments": 2
   },
   "aiSummary": "PersonaFactory is a pipeline generating over 740,000 synthetic user personas and about 1.24 million persona-styled synthetic prompts to replicate real user-AI communication."
+ },
+ {
+  "id": "712dc397109b",
+  "url": "https://arxiv.org/abs/2611.35062",
+  "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+  "snippet": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and…",
+  "category": "research",
+  "source": {
+   "kind": "huggingface",
+   "name": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2611.35062"
+  },
+  "authors": [
+   "Zoooo Team",
+   "Zeyu Zhang",
+   "Xianghao Kong",
+   "Songlin Yang",
+   "Longji Huang",
+   "Mingchen Li",
+   "Xuyi Yang",
+   "Hohin Kwan",
+   "Shiqin Hou",
+   "Yudi Xie",
+   "Siyu Huang",
+   "Xuhuan Shen",
+   "Eddy Chen",
+   "Lvmin Zhang",
+   "Anyi Rao"
+  ],
+  "publishedAt": "2026-11-25T00:00:00.000Z",
+  "firstSeenAt": "2026-12-07T08:15:58.947Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "hf-trending"
+  ],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Simulated virtual societies of agents"
+  },
+  "metrics": {
+   "upvotes": 25,
+   "comments": 1
+  },
+  "aiSummary": "Zoooo-WM is a social world model sustaining evolving virtual societies of autonomous characters with long-horizon social evolution, explicit state control and multi-agent interaction."
  },
  {
   "id": "3c8e24170a0e",
