@@ -5,8 +5,8 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 87813,
-  "forks": 13304,
+  "stars": 87896,
+  "forks": 13310,
   "openIssues": 260,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
@@ -219,7 +219,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 87813
+    "stars": 87896
    }
   ]
  },
@@ -229,8 +229,8 @@
   "org": "mirofish",
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
-  "stars": 42892,
-  "forks": 7660,
+  "stars": 42897,
+  "forks": 7662,
   "openIssues": 5,
   "pushedAt": "2026-12-05T08:59:01Z",
   "language": "Python",
@@ -437,7 +437,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 42892
+    "stars": 42897
    }
   ]
  },
@@ -447,8 +447,8 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22464,
-  "forks": 3137,
+  "stars": 22468,
+  "forks": 3138,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
   "language": null,
@@ -655,7 +655,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 22464
+    "stars": 22468
    }
   ]
  },
@@ -665,7 +665,7 @@
   "org": "stanford-hci",
   "description": "",
   "url": "https://github.com/StanfordHCI/genagents",
-  "stars": 641,
+  "stars": 642,
   "forks": 169,
   "openIssues": 12,
   "pushedAt": "2024-11-18T14:36:12Z",
@@ -873,7 +873,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 641
+    "stars": 642
    }
   ]
  },
@@ -884,7 +884,7 @@
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
   "stars": 5509,
-  "forks": 675,
+  "forks": 674,
   "openIssues": 58,
   "pushedAt": "2026-12-07T12:46:21Z",
   "language": "Python",
@@ -1107,7 +1107,7 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 1965,
+  "stars": 1969,
   "forks": 418,
   "openIssues": 63,
   "pushedAt": "2026-12-04T12:16:55Z",
@@ -1321,7 +1321,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 1965
+    "stars": 1969
    }
   ]
  },
@@ -1331,10 +1331,10 @@
   "org": "tsinghua-fib",
   "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
   "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-  "stars": 1439,
+  "stars": 1442,
   "forks": 227,
   "openIssues": 40,
-  "pushedAt": "2026-12-06T09:34:01Z",
+  "pushedAt": "2026-12-08T16:53:33Z",
   "language": "Python",
   "latestRelease": {
    "tag": "agentsociety2-v2.12.0",
@@ -1545,7 +1545,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 1439
+    "stars": 1442
    }
   ]
  },
@@ -1555,8 +1555,8 @@
   "org": "microsoft-research",
   "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
   "url": "https://github.com/microsoft/TinyTroupe",
-  "stars": 7749,
-  "forks": 697,
+  "stars": 7753,
+  "forks": 698,
   "openIssues": 83,
   "pushedAt": "2026-11-06T21:51:04Z",
   "language": "Jupyter Notebook",
@@ -1769,7 +1769,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 7749
+    "stars": 7753
    }
   ]
  },
@@ -1778,10 +1778,10 @@
   "label": "Deployable generative-agent town",
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
-  "stars": 10907,
+  "stars": 10909,
   "forks": 1273,
-  "openIssues": 82,
-  "pushedAt": "2026-11-25T21:29:06Z",
+  "openIssues": 79,
+  "pushedAt": "2026-12-08T23:04:57Z",
   "language": "TypeScript",
   "history": [
    {
@@ -1986,7 +1986,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 10907
+    "stars": 10909
    }
   ]
  },
@@ -1996,10 +1996,10 @@
   "org": "expected-parrot",
   "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
   "url": "https://github.com/expectedparrot/edsl",
-  "stars": 524,
+  "stars": 525,
   "forks": 94,
-  "openIssues": 46,
-  "pushedAt": "2026-12-07T17:11:45Z",
+  "openIssues": 47,
+  "pushedAt": "2026-12-08T23:20:57Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -2210,7 +2210,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 524
+    "stars": 525
    }
   ]
  },
@@ -2444,7 +2444,7 @@
   "org": "ruc-gsai",
   "description": "",
   "url": "https://github.com/RUC-GSAI/YuLan-OneSim",
-  "stars": 250,
+  "stars": 251,
   "forks": 31,
   "openIssues": 10,
   "pushedAt": "2026-02-02T11:48:06Z",
@@ -2652,7 +2652,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 250
+    "stars": 251
    }
   ]
  },
@@ -3101,7 +3101,7 @@
   "label": "Multi-agent simulation framework",
   "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
   "url": "https://github.com/OpenBMB/AgentVerse",
-  "stars": 5174,
+  "stars": 5175,
   "forks": 521,
   "openIssues": 41,
   "pushedAt": "2024-09-09T05:47:44Z",
@@ -3315,7 +3315,7 @@
    },
    {
     "date": "2026-12-08",
-    "stars": 5174
+    "stars": 5175
    }
   ]
  }

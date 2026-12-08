@@ -1,5 +1,219 @@
 [
  {
+  "id": "c28c19331cec",
+  "url": "https://bsky.app/profile/semafor.com/post/3n46f3rvsgz2l",
+  "title": "The project combines Gallup’s research with Simile AI models; industry players that are interested in using these agent populations can sign up for monthly subscriptions beginning early next year, according to details shared first with Semafor. Read more from Morgan Chalfant:",
+  "snippet": "Exclusive: Polling powers new AI agent populations. The AI company Simile is teaming up with Gallup to develop simulated AI agent populations that can help companies make decisions by mapping human behavior.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Semafor",
+   "handle": "@semafor.com",
+   "url": "https://bsky.app/profile/semafor.com",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2jwxoziacifmtqa5felhqms6/bafkreibsqjrs6jc7lotunu7hlbacusbblk6usu5oecgbspwn6jfbqkmn4a"
+  },
+  "link": "https://www.semafor.com/article/12/08/2026/polling-powers-new-ai-agent-populations",
+  "publishedAt": "2026-12-08T17:35:07.923Z",
+  "firstSeenAt": "2026-12-08T23:35:00.923Z",
+  "people": [],
+  "orgs": [
+   "simile"
+  ],
+  "tags": [],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Simulated agent populations partnership"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post shares Semafor report that Simile and Gallup will build simulated AI agent populations, available via monthly subscriptions beginning early next year."
+ },
+ {
+  "id": "d66d4e9c5eb1",
+  "url": "https://bsky.app/profile/semafor.com/post/3n46f3qty262l",
+  "title": "🟡 NEW: Simile, an AI company, is teaming up with Gallup to develop simulated AI agent populations that can help companies make decisions by mapping human behavior. www.semafor.com/article/12/0...",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Semafor",
+   "handle": "@semafor.com",
+   "url": "https://bsky.app/profile/semafor.com",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2jwxoziacifmtqa5felhqms6/bafkreibsqjrs6jc7lotunu7hlbacusbblk6usu5oecgbspwn6jfbqkmn4a"
+  },
+  "publishedAt": "2026-12-08T17:35:07.342Z",
+  "firstSeenAt": "2026-12-08T23:35:00.923Z",
+  "people": [],
+  "orgs": [
+   "simile"
+  ],
+  "tags": [],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Simulated agent populations partnership"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 1,
+   "replies": 1
+  },
+  "aiSummary": "Post says Simile is teaming up with Gallup to develop simulated AI agent populations to help companies make decisions by mapping human behavior."
+ },
+ {
+  "id": "b97642d7b3b1",
+  "url": "https://simile.ai/blog/gallup-simile",
+  "title": "Gallup and Simile partner on simulated populations",
+  "snippet": "Gallup and Simile will develop simulated populations for industries, informed by Gallup data and Simile’s models of human behavior, with access in early 2027.",
+  "category": "voices",
+  "source": {
+   "kind": "blog",
+   "name": "Simile blog",
+   "url": "https://www.simile.ai/blog"
+  },
+  "author": {
+   "name": "Simile",
+   "url": "https://www.simile.ai"
+  },
+  "publishedAt": "2026-12-08T13:00:00.000Z",
+  "firstSeenAt": "2026-12-08T23:35:00.923Z",
+  "people": [],
+  "orgs": [
+   "simile"
+  ],
+  "tags": [
+   "official"
+  ],
+  "score": 8,
+  "verdict": {
+   "by": "trusted",
+   "reason": "Simulated populations partnership announcement"
+  },
+  "aiSummary": "Gallup and Simile will develop simulated populations for industries, informed by Gallup data and Simile's models of human behavior, with access in early 2027."
+ },
+ {
+  "id": "9bb52276896e",
+  "url": "https://bsky.app/profile/drjamesjteeth.bsky.social/post/3n45vklfry22g",
+  "title": "This doesn’t make sense to me.",
+  "snippet": "Exclusive: Polling powers new AI agent populations. The AI company Simile is teaming up with Gallup to develop simulated AI agent populations that can help companies make decisions by mapping human behavior.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Jim Teeth",
+   "handle": "@drjamesjteeth.bsky.social",
+   "url": "https://bsky.app/profile/drjamesjteeth.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xm4ceybu67qvqvpy7rixbmhh/bafkreic5piu3jg4msx4yqyvwa4kuq3nrqx3u2olzpxwqf7k4uwa7k7htoy"
+  },
+  "link": "https://www.semafor.com/article/12/08/2026/polling-powers-new-ai-agent-populations",
+  "publishedAt": "2026-12-08T12:57:05.111Z",
+  "firstSeenAt": "2026-12-08T23:35:00.923Z",
+  "people": [],
+  "orgs": [
+   "simile"
+  ],
+  "tags": [],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Commentary on simulated populations"
+  },
+  "metrics": {
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "User expresses skepticism about the Simile–Gallup partnership to develop simulated AI agent populations mapping human behavior."
+ },
+ {
+  "id": "790cfd80d1c4",
+  "url": "https://bsky.app/profile/sipirtu.com/post/3n45owdnwrt2r",
+  "title": "The AI company Simile is teaming up with Gallup to develop simulated AI agent populations that can help companies make decisions by mapping human behavior. Source: Semafor",
+  "snippet": "Exclusive: Polling powers new AI agent populations. The AI company Simile is teaming up with Gallup to develop simulated AI agent populations that can help companies make decisions by mapping human behavior.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Sipirtu",
+   "handle": "@sipirtu.com",
+   "url": "https://bsky.app/profile/sipirtu.com",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:67o3vyje5wbsvdzufzpauikr/bafkreifwccbsuvyqamwjsrtpijbiv4izdqu7xtt4nsh2eghluf6aluhipu"
+  },
+  "link": "https://www.semafor.com/article/12/08/2026/polling-powers-new-ai-agent-populations",
+  "publishedAt": "2026-12-08T10:58:23.111Z",
+  "firstSeenAt": "2026-12-08T23:35:00.923Z",
+  "people": [],
+  "orgs": [
+   "simile"
+  ],
+  "tags": [],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Simulated agent populations partnership"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post relays Semafor report that Simile and Gallup are developing simulated AI agent populations to help companies make decisions."
+ },
+ {
+  "id": "56db7e25c18f",
+  "url": "https://bsky.app/profile/uspol.skyfleet.blue/post/avfo5qyllhxmr",
+  "title": "Polling powers new AI agent populations",
+  "snippet": "Exclusive: Polling powers new AI agent populations . The AI company Simile is teaming up with Gallup to develop simulated AI agent populations that can help companies make decisions by mapping human behavior.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "USpolitics 🇺🇸",
+   "handle": "@uspol.skyfleet.blue",
+   "url": "https://bsky.app/profile/uspol.skyfleet.blue",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:r73kjlwfdyge5x2laitip3pc/bafkreig77l7mv74g2enmyignhqq2y2yurfdcfs7zyc3fbneitpolczspi4"
+  },
+  "link": "https://www.semafor.com/article/12/08/2026/polling-powers-new-ai-agent-populations",
+  "publishedAt": "2026-12-08T10:39:22.870Z",
+  "firstSeenAt": "2026-12-08T23:35:00.923Z",
+  "people": [],
+  "orgs": [
+   "simile"
+  ],
+  "tags": [],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Simulated agent populations partnership"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post shares report that Simile is teaming up with Gallup to develop simulated AI agent populations mapping human behavior."
+ },
+ {
   "id": "9200a9cfa034",
   "url": "https://opentools.ai/news/outset-80m-series-c-ai-moderated-interviews-digital-twins",
   "title": "Outset raises $80M Series C: what AI-moderated interviews and digital twins mean for research teams",
@@ -53,7 +267,8 @@
    "by": "llm",
    "reason": "Aaru is a simulation/prediction company in scope"
   },
-  "aiSummary": "Newmark advised AI company Aaru on its New York City expansion."
+  "aiSummary": "Newmark advised AI company Aaru on its New York City expansion.",
+  "metrics": {}
  },
  {
   "id": "ce058bb825c5",
@@ -77,6 +292,36 @@
   },
   "aiSummary": "Barrett Media article explains synthetic research and asks whether AI can replace real survey-takers in radio.",
   "metrics": {}
+ },
+ {
+  "id": "78855bb7e28d",
+  "url": "https://arxiv.org/abs/2612.10342",
+  "title": "LLM personas reverse where human political disagreement is greatest",
+  "snippet": "Large language models (LLMs) have emerged as potential low-cost substitutes for human survey respondents. Yet making LLM outputs safe and socially acceptable may conflict with faithfully representing human attitudes, including socially undesirable ones. We compare ten LLMs (1.08 million attempted runs) with 1,785 U.S. adults, varying issue sensitivity, question wording through logical negation, and demographic and political persona assignments. Among humans, liberal-conservative preference gaps nearly doubled from ordinary to socially sensitive issues (0.86 to 1.69 points on a seven-point scale). All ten LLM-assigned political personas reversed this pattern: gaps were 0.10 to 1.8 points…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Guoer Liu",
+   "Naijia Liu",
+   "Henry H. Zhou"
+  ],
+  "publishedAt": "2026-12-07T04:55:00.000Z",
+  "firstSeenAt": "2026-12-08T23:35:00.923Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 4,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM synthetic survey respondents validation"
+  },
+  "aiSummary": "Comparing ten LLMs with 1,785 U.S. adults, study finds LLM political personas reverse the human pattern of larger liberal-conservative gaps on sensitive issues."
  },
  {
   "id": "06a7ed78a4b5",
@@ -114,6 +359,40 @@
   "aiSummary": "Post argues synthetic users can catch usability snags before live sessions but cannot replace customer conversations, citing Matt Radel's Progressive Disclosure piece."
  },
  {
+  "id": "09ebfefe8305",
+  "url": "https://arxiv.org/abs/2612.08240",
+  "title": "A Common Decomposition of Errors in User Simulation",
+  "snippet": "Simulated users are increasingly used to evaluate and train interactive systems. Their trustworthiness is usually reported as a single ``human-likeness'' or fidelity score. We argue that this number aggregates several distinct failure modes that different subcommunities already study separately (persona controllability, population representativeness, behavioral realism, judge reliability, and sample coverage) under different names and with non-comparable metrics. We offer a common decomposition, running from a latent persona to a constructed representation to the human and LLM behavioral distributions and finally to a measurement, under which these scattered problems become facets of one…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Doruk Okur",
+   "Furkan Pala",
+   "Cem Pehlivan",
+   "Abdulsamet Alan",
+   "Eren Ekrem Kallıkç",
+   "Baran Ataş",
+   "Ömer Veysel Çağatan"
+  ],
+  "publishedAt": "2026-12-04T19:39:47.000Z",
+  "firstSeenAt": "2026-12-08T23:35:00.923Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 9,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of LLM simulated users"
+  },
+  "aiSummary": "Paper proposes a common decomposition of user-simulation errors, covering persona controllability, population representativeness, behavioral realism, judge reliability and sample coverage."
+ },
+ {
   "id": "912345dac11c",
   "url": "https://arxiv.org/abs/2612.07527",
   "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
@@ -146,7 +425,8 @@
    "by": "llm",
    "reason": "LLM agents simulating online political discourse"
   },
-  "aiSummary": "Paper simulates informal, uncivil online political discussions with hybrid rule-based LLM agents with fixed stances and civility traits, testing them in a Collective Turing Test."
+  "aiSummary": "Paper simulates informal, uncivil online political discussions with hybrid rule-based LLM agents with fixed stances and civility traits, testing them in a Collective Turing Test.",
+  "metrics": {}
  },
  {
   "id": "a38103d03ee5",
@@ -260,7 +540,8 @@
    "by": "llm",
    "reason": "Evaluates LLM simulation of specific individuals"
   },
-  "aiSummary": "Introduces the Personalized Turing Test and PTT-Lab, a platform evaluating how faithfully LLMs simulate named individuals, using a corpus of 21 authors across five domains."
+  "aiSummary": "Introduces the Personalized Turing Test and PTT-Lab, a platform evaluating how faithfully LLMs simulate named individuals, using a corpus of 21 authors across five domains.",
+  "metrics": {}
  },
  {
   "id": "75aeec2a61b4",
@@ -296,7 +577,8 @@
    "by": "llm",
    "reason": "LLM agents simulate population disaster behavior"
   },
-  "aiSummary": "RESPOND is a multi-agent LLM-enhanced platform coupling flood forecasting with an agent-based model of human behavior to simulate evacuation, resource seeking and communication."
+  "aiSummary": "RESPOND is a multi-agent LLM-enhanced platform coupling flood forecasting with an agent-based model of human behavior to simulate evacuation, resource seeking and communication.",
+  "metrics": {}
  },
  {
   "id": "5a665226807f",
