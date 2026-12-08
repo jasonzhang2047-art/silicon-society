@@ -1,5 +1,61 @@
 [
  {
+  "id": "9200a9cfa034",
+  "url": "https://opentools.ai/news/outset-80m-series-c-ai-moderated-interviews-digital-twins",
+  "title": "Outset raises $80M Series C: what AI-moderated interviews and digital twins mean for research teams",
+  "category": "funding",
+  "source": {
+   "kind": "news",
+   "name": "OpenTools",
+   "url": "https://opentools.ai"
+  },
+  "publishedAt": "2026-12-07T23:26:58.000Z",
+  "firstSeenAt": "2026-12-08T02:01:48.995Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Funding for digital twin research company"
+  },
+  "metrics": {},
+  "aiSummary": "Outset raised an $80M Series C; article discusses AI-moderated interviews and digital twins for research teams.",
+  "deal": {
+   "company": "Outset",
+   "round": "Series C",
+   "amountText": "$80M",
+   "amountUsd": 80000000,
+   "lead": [],
+   "participants": [],
+   "auto": true
+  }
+ },
+ {
+  "id": "9d9e34156efe",
+  "url": "https://nmrk.com/insights/press-releases/newmark-advises-ai-company-aaru-on-nyc-expansion",
+  "title": "Newmark Advises AI Company Aaru on NYC Expansion",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "Newmark",
+   "url": "https://www.nmrk.com"
+  },
+  "publishedAt": "2026-12-07T21:00:00.000Z",
+  "firstSeenAt": "2026-12-08T02:01:48.995Z",
+  "people": [],
+  "orgs": [
+   "aaru"
+  ],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Aaru is a simulation/prediction company in scope"
+  },
+  "aiSummary": "Newmark advised AI company Aaru on its New York City expansion."
+ },
+ {
   "id": "ce058bb825c5",
   "url": "https://barrettmedia.com/2026/12/07/synthetic-research-explained-survey-takers-radio",
   "title": "Synthetic Research Explained: Can AI Replace Real Survey-Takers in Radio?",
@@ -19,7 +75,8 @@
    "by": "llm",
    "reason": "Synthetic respondents replacing survey-takers"
   },
-  "aiSummary": "Barrett Media article explains synthetic research and asks whether AI can replace real survey-takers in radio."
+  "aiSummary": "Barrett Media article explains synthetic research and asks whether AI can replace real survey-takers in radio.",
+  "metrics": {}
  },
  {
   "id": "06a7ed78a4b5",
@@ -1421,8 +1478,8 @@
    "reason": "Simulated virtual societies of agents"
   },
   "metrics": {
-   "upvotes": 25,
-   "comments": 1
+   "upvotes": 31,
+   "comments": 3
   },
   "aiSummary": "Zoooo-WM is a social world model sustaining evolving virtual societies of autonomous characters with long-horizon social evolution, explicit state control and multi-agent interaction."
  },
