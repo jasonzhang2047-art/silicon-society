@@ -1,5 +1,38 @@
 [
  {
+  "id": "92df337518de",
+  "url": "https://bsky.app/profile/csai-bot.bsky.social/post/3n47qwne63l2w",
+  "title": "Wanying He, Zhentao Li, Chenying Lin, Shengxin Xiao, Min Peng: Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation https://arxiv.org/abs/2612.12613 https://arxiv.org/pdf/2612.12613 https://arxiv.org/html/2612.12613",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "arXiv cs.AI Artificial Intelligence",
+   "handle": "@csai-bot.bsky.social",
+   "url": "https://bsky.app/profile/csai-bot.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:df4dbsajjtvbbjn5poliesvs/bafkreicxeu54tsu32yfgdoadqa5b7exxixdl35lbwlojedwjixvznbgfp4"
+  },
+  "publishedAt": "2026-12-09T06:39:40.522Z",
+  "firstSeenAt": "2026-12-09T11:25:49.076Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Shares LLM social simulation paper"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Bluesky post sharing the arXiv paper on whether explicit interaction provides predictive value in LLM-agent social simulation."
+ },
+ {
   "id": "c28c19331cec",
   "url": "https://bsky.app/profile/semafor.com/post/3n46f3rvsgz2l",
   "title": "The project combines Gallup’s research with Simile AI models; industry players that are interested in using these agent populations can sign up for monthly subscriptions beginning early next year, according to details shared first with Semafor. Read more from Morgan Chalfant:",
@@ -140,6 +173,34 @@
   "aiSummary": "User expresses skepticism about the Simile–Gallup partnership to develop simulated AI agent populations mapping human behavior."
  },
  {
+  "id": "d03c13ea0cab",
+  "url": "https://arxiv.org/abs/2612.12946",
+  "title": "Out of One, Many? A Logistic Regression Passes the Same Test",
+  "snippet": "Argyle et al. (2023) showed that GPT-3, conditioned on the backstories of real survey respondents, reproduces the pattern of associations in the American National Election Studies, and called this property algorithmic fidelity. Their evidence underpins the use of LLM \"silicon samples\" across the social sciences. We re-analyse their public replication data without running any language model. First, we reproduce their published results. Second, a multinomial logistic regression that samples from its predicted probabilities passes their main pattern correspondence test 3.3 times more closely than GPT-3 (mean absolute difference in Cramer's V of 0.017 vs. 0.055), and the same regression trained…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Swaroop Panda"
+  ],
+  "publishedAt": "2026-12-08T11:09:13.000Z",
+  "firstSeenAt": "2026-12-09T11:25:49.076Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.HC"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "Critiques silicon sampling algorithmic fidelity evidence"
+  },
+  "aiSummary": "Re-analysis of Argyle et al. silicon sampling data finds a multinomial logistic regression passes their pattern correspondence test more closely than GPT-3."
+ },
+ {
   "id": "790cfd80d1c4",
   "url": "https://bsky.app/profile/sipirtu.com/post/3n45owdnwrt2r",
   "title": "The AI company Simile is teaming up with Gallup to develop simulated AI agent populations that can help companies make decisions by mapping human behavior. Source: Semafor",
@@ -212,6 +273,39 @@
    "replies": 0
   },
   "aiSummary": "Post shares report that Simile is teaming up with Gallup to develop simulated AI agent populations mapping human behavior."
+ },
+ {
+  "id": "8518e446044b",
+  "url": "https://arxiv.org/abs/2612.12613",
+  "title": "Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation",
+  "snippet": "LLM-agent social simulations reenact interaction because the underlying human process is social, but reproducing a social process does not show that the interaction itself is predictively necessary: explicit rollout may add useful signal, merely consume computation, or induce unnecessary prediction changes. We study this using DEBATE, a benchmark in which four people report private opinions, discuss a topic over three rounds, and report their opinions again. We compare six prediction conditions around three questions. First, how much can be predicted without interaction? Initial Persistence and One-shot Independent provide low-compute initial-state references. Second, does explicit rollout…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Wanying He",
+   "Zhentao Li",
+   "Chenying Lin",
+   "Shengxin Xiao",
+   "Min Peng"
+  ],
+  "publishedAt": "2026-12-08T07:21:15.000Z",
+  "firstSeenAt": "2026-12-09T11:25:49.076Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of LLM-agent social simulation"
+  },
+  "metrics": {},
+  "aiSummary": "Study using the DEBATE benchmark compares six prediction conditions to test whether explicit interaction rollout in LLM-agent social simulation adds predictive value for opinion change."
  },
  {
   "id": "9200a9cfa034",
@@ -321,7 +415,8 @@
    "by": "llm",
    "reason": "LLM synthetic survey respondents validation"
   },
-  "aiSummary": "Comparing ten LLMs with 1,785 U.S. adults, study finds LLM political personas reverse the human pattern of larger liberal-conservative gaps on sensitive issues."
+  "aiSummary": "Comparing ten LLMs with 1,785 U.S. adults, study finds LLM political personas reverse the human pattern of larger liberal-conservative gaps on sensitive issues.",
+  "metrics": {}
  },
  {
   "id": "06a7ed78a4b5",
