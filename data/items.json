@@ -1,5 +1,104 @@
 [
  {
+  "id": "8f93f0de7576",
+  "url": "https://bsky.app/profile/dreddieclark.bsky.social/post/3n4bkj4ob522d",
+  "title": "Oh man this is migraine inducing. 1) The 'research' is feeding AI generated and human-written texts into AI models and seeing what the AI thinks the key features of each are. Already sounds to me like silicon sampling in polling, which is functionally nonsense.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Eddie Clark",
+   "handle": "@dreddieclark.bsky.social",
+   "url": "https://bsky.app/profile/dreddieclark.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fgzfhfg2yvy3xe4uyjcvtlee/bafkreic2sghp46biaetuxr4ekxv6facix255e35maynualqnefdrya6mey"
+  },
+  "publishedAt": "2026-12-09T23:50:03.901Z",
+  "firstSeenAt": "2026-12-10T03:04:13.698Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Critical opinion on silicon sampling"
+  },
+  "metrics": {
+   "likes": 30,
+   "reposts": 9,
+   "replies": 3
+  },
+  "aiSummary": "Poster criticizes research feeding texts into AI models, comparing it to silicon sampling in polling, which they call functionally nonsense."
+ },
+ {
+  "id": "a6574e8c675b",
+  "url": "https://bsky.app/profile/scholar42.bsky.social/post/3n4aqd3gaad2i",
+  "title": "4/ A preprint revised Dec 8 trains small models on past choice data, records of people picking between options, to act as synthetic survey respondents. The authors say their 0.8B model beats a 9B off-the-shelf rival, with nearly seven times lower average error.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "AI in Research",
+   "handle": "@scholar42.bsky.social",
+   "url": "https://bsky.app/profile/scholar42.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:lz4ta2l75t2otr42hwz5v6qe/bafkreib4gtxhjbirtnzwfshvpadpmbe5jq3ojihweigvr2ihjn3x6qsflu"
+  },
+  "publishedAt": "2026-12-09T16:01:22.735Z",
+  "firstSeenAt": "2026-12-10T03:04:13.698Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic survey respondents research"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "Post describes a preprint training small models on past choice data as synthetic survey respondents, claiming a 0.8B model beats a 9B rival with nearly sevenfold lower error."
+ },
+ {
+  "id": "e871e8785dd6",
+  "url": "https://bsky.app/profile/tmlr-pub.bsky.social/post/3n4ahe7eupf2z",
+  "title": "Mitigating Social Desirability Bias in Random Silicon Sampling Sashank Chapala, Maksym Mironov, Songgaojun Deng Action editor: Chandan Reddy https://openreview.net/forum?id=1njhuA8B3r #bias #responses #sampling",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "TMLR Published Papers",
+   "handle": "@tmlr-pub.bsky.social",
+   "url": "https://bsky.app/profile/tmlr-pub.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vvhlcsj2kue7tnl3jxfxsdxs/bafkreic27es3pkoqfhn5tsr6vv2pxgn2oepdkfvddg66etkg4ynyhc7hwu"
+  },
+  "publishedAt": "2026-12-09T13:20:57.643Z",
+  "firstSeenAt": "2026-12-10T03:04:13.698Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Silicon sampling bias research"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Paper 'Mitigating Social Desirability Bias in Random Silicon Sampling' by Chapala, Mironov and Deng is posted on OpenReview."
+ },
+ {
   "id": "92df337518de",
   "url": "https://bsky.app/profile/csai-bot.bsky.social/post/3n47qwne63l2w",
   "title": "Wanying He, Zhentao Li, Chenying Lin, Shengxin Xiao, Min Peng: Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation https://arxiv.org/abs/2612.12613 https://arxiv.org/pdf/2612.12613 https://arxiv.org/html/2612.12613",
@@ -198,7 +297,8 @@
    "by": "llm",
    "reason": "Critiques silicon sampling algorithmic fidelity evidence"
   },
-  "aiSummary": "Re-analysis of Argyle et al. silicon sampling data finds a multinomial logistic regression passes their pattern correspondence test more closely than GPT-3."
+  "aiSummary": "Re-analysis of Argyle et al. silicon sampling data finds a multinomial logistic regression passes their pattern correspondence test more closely than GPT-3.",
+  "metrics": {}
  },
  {
   "id": "790cfd80d1c4",

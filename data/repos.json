@@ -5,9 +5,9 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 87948,
-  "forks": 13321,
-  "openIssues": 260,
+  "stars": 87994,
+  "forks": 13325,
+  "openIssues": 262,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
   "latestRelease": {
@@ -224,6 +224,10 @@
    {
     "date": "2026-12-09",
     "stars": 87948
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 87994
    }
   ]
  },
@@ -233,7 +237,7 @@
   "org": "mirofish",
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
-  "stars": 42901,
+  "stars": 42907,
   "forks": 7665,
   "openIssues": 5,
   "pushedAt": "2026-12-05T08:59:01Z",
@@ -446,6 +450,10 @@
    {
     "date": "2026-12-09",
     "stars": 42901
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 42907
    }
   ]
  },
@@ -455,7 +463,7 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22469,
+  "stars": 22470,
   "forks": 3140,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
@@ -668,6 +676,10 @@
    {
     "date": "2026-12-09",
     "stars": 22469
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 22470
    }
   ]
  },
@@ -890,6 +902,10 @@
    {
     "date": "2026-12-09",
     "stars": 642
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 642
    }
   ]
  },
@@ -899,7 +915,7 @@
   "org": "camel-ai",
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
-  "stars": 5510,
+  "stars": 5514,
   "forks": 674,
   "openIssues": 58,
   "pushedAt": "2026-12-07T12:46:21Z",
@@ -1118,6 +1134,10 @@
    {
     "date": "2026-12-09",
     "stars": 5510
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 5514
    }
   ]
  },
@@ -1127,9 +1147,9 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 1968,
-  "forks": 418,
-  "openIssues": 63,
+  "stars": 1969,
+  "forks": 419,
+  "openIssues": 64,
   "pushedAt": "2026-12-04T12:16:55Z",
   "language": "Python",
   "latestRelease": {
@@ -1346,6 +1366,10 @@
    {
     "date": "2026-12-09",
     "stars": 1968
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 1969
    }
   ]
  },
@@ -1574,6 +1598,10 @@
    {
     "date": "2026-12-09",
     "stars": 1443
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 1443
    }
   ]
  },
@@ -1583,7 +1611,7 @@
   "org": "microsoft-research",
   "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
   "url": "https://github.com/microsoft/TinyTroupe",
-  "stars": 7758,
+  "stars": 7759,
   "forks": 698,
   "openIssues": 83,
   "pushedAt": "2026-11-06T21:51:04Z",
@@ -1802,6 +1830,10 @@
    {
     "date": "2026-12-09",
     "stars": 7758
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 7759
    }
   ]
  },
@@ -1810,8 +1842,8 @@
   "label": "Deployable generative-agent town",
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
-  "stars": 10911,
-  "forks": 1273,
+  "stars": 10912,
+  "forks": 1274,
   "openIssues": 79,
   "pushedAt": "2026-12-08T23:04:57Z",
   "language": "TypeScript",
@@ -2023,6 +2055,10 @@
    {
     "date": "2026-12-09",
     "stars": 10911
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 10912
    }
   ]
  },
@@ -2034,8 +2070,8 @@
   "url": "https://github.com/expectedparrot/edsl",
   "stars": 525,
   "forks": 94,
-  "openIssues": 46,
-  "pushedAt": "2026-12-09T05:38:58Z",
+  "openIssues": 44,
+  "pushedAt": "2026-12-10T02:36:58Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -2250,6 +2286,10 @@
    },
    {
     "date": "2026-12-09",
+    "stars": 525
+   },
+   {
+    "date": "2026-12-10",
     "stars": 525
    }
   ]
@@ -2479,6 +2519,10 @@
    {
     "date": "2026-12-09",
     "stars": 352
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 352
    }
   ]
  },
@@ -2701,6 +2745,10 @@
    {
     "date": "2026-12-09",
     "stars": 253
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 253
    }
   ]
  },
@@ -2921,6 +2969,10 @@
    },
    {
     "date": "2026-12-09",
+    "stars": 1407
+   },
+   {
+    "date": "2026-12-10",
     "stars": 1407
    }
   ]
@@ -3149,6 +3201,10 @@
    {
     "date": "2026-12-09",
     "stars": 39
+   },
+   {
+    "date": "2026-12-10",
+    "stars": 39
    }
   ]
  },
@@ -3375,6 +3431,10 @@
    },
    {
     "date": "2026-12-09",
+    "stars": 5176
+   },
+   {
+    "date": "2026-12-10",
     "stars": 5176
    }
   ]

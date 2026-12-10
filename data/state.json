@@ -31285,6 +31285,301 @@
    "at": "2026-12-09T11:25:49.076Z",
    "by": "rules",
    "title": "\"According to the U.N.’s latest World Drug Report, over 74 million Africans were estimated to be drug users in 2024, wit"
+  },
+  "cd0476d60082": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images"
+  },
+  "de77bd85fcee": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "llm",
+   "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?"
+  },
+  "bc7bf88cfcb7": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents"
+  },
+  "e7d61120ee6e": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation"
+  },
+  "223794ac2640": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?"
+  },
+  "3baaa78f43d8": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Exploring Visual Representations for World-Action Models"
+  },
+  "20b1a1d51913": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices"
+  },
+  "db2da3451ded": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "A Simple World Action Model"
+  },
+  "38f722855a55": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation"
+  },
+  "9602a47473f4": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments"
+  },
+  "4db553fb362d": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3"
+  },
+  "b3f03dc92c3b": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving"
+  },
+  "dc527c7e2ec9": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens"
+  },
+  "b9c295442627": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Rapidus DREAM Launch Links AI and Fab Simulation"
+  },
+  "08ece6c1564d": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Why Market Research Must Catch Up to the Speed of AI-Driven Consumer Behavior"
+  },
+  "dbd03ba39c66": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Rapidus DREAM: What the Nvidia AI Fab Twin Does and Lacks"
+  },
+  "2e24130c33af": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "llm",
+   "title": "QuEra Introduces PPVM for Building Digital Twins of Quantum Processors"
+  },
+  "b9d5d93d695a": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "AMD Acquires Robotec.ai, Racing to Secure Simulation Entry Point"
+  },
+  "af6b92d2e349": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "llm",
+   "title": "[News] Rapidus Teams Up with NVIDIA to Accelerate Chip Production, Eyes Autonomous Fabs with Digital Twins"
+  },
+  "35d540eaa37e": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Wavus Wins Army XR-Based Vehicle Simulator Contract... Expands Defense and Physical AI Business"
+  },
+  "9a74dbbed97e": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Earning more, feeling poorer and priced out of love: what 2027's consumer trend forecasts miss about Americans"
+  },
+  "0e3bf44be386": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "How marketers should adjust to AI’s impact on decision making"
+  },
+  "8aa81d2f762f": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Braze revenue grows 24% as Salesforce takeover offer puts focus on deal completion, UBS says"
+  },
+  "34a0e769ce47": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Listener.com Raises $500,000 Pre-Seed Round for AI-Powered Podcast Campaign Reporting"
+  },
+  "7872a8e1add6": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Show HN: Partite Mesh – a managed agent platform written in Go"
+  },
+  "e6581dee4c7b": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Show HN: Speaking practice in small groups, with a report of your mistakes"
+  },
+  "bd1ee36d2d20": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Show HN: Onbox, a customer support agent you set up from Claude Code"
+  },
+  "fee018a3a3c0": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo"
+  },
+  "8497bf0be790": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "fiendpelicanmarch/OllamaDesktop — Windows desktop interface for Ollama with local LLM chat, model management, conversati"
+  },
+  "b804061e99f1": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "llm",
+   "title": "A talk by Mona Sloane at Duke next month: dewitt.sanford.duke.edu/events/predi..."
+  },
+  "8a1f4b15991a": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "llm",
+   "title": "今日のAI関連記事 「AIエージェントキャッチアップ #101 - shirudo」を開催しました | Generative Agents Tech Blog OpenAIとCiscoが公開したOSS「shirudo」に関する勉強会の報告で"
+  },
+  "6542baba76ca": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "\"The 5 Skills AI Won't Replace: What I Learned from Werner Vogels and Swami at re:Invent 2026\" by Agustina Iglesias #ai "
+  },
+  "f1d9a147ffa9": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "\"Not every decision needs the LLM: an agent design with a gate and a small decider model that brought irreversible error"
+  },
+  "880cac1299fc": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "\"Meet Amazon Ergo: AWS's Open-Weights Model for Coding and AI Agents\" by Prashant Jagtap #amazon-bedrock #generative-ai "
+  },
+  "dc0847fd461c": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "En Turquie, l'autorité antitrust constate que #Meta a rétabli, depuis le 15 octobre, la possibilité pour les agents conv"
+  },
+  "4db9cb496d26": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "📋 FINRA: 25% of firms use generative AI 📈 Double a year earlier 🤖 AI agents flagged as a separate risk 🔗 https://www"
+  },
+  "f1cd2ee641ca": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "\"Beyond Chatbots: The Future of Agentic AI and Intelligent Automation with AWS\" by universe30 #agentic-ai #amazon-bedroc"
+  },
+  "00b15415d5a0": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Le D.E.V. de la semaine : Arnaud Héritier, responsable du comité de programme de Devoxx France. Bilan de l'édition 2026 "
+  },
+  "60385f4d2d17": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "the descriptives alone from the surveys they did are what got me:"
+  },
+  "c34c13b933c0": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Developers are now writing hardcoded rules just to babysit hallucinating AI agents, while algorithms take over interview"
+  },
+  "790ae4755868": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "GigaChat 4 open-sourced, Kandinsky 6.5, and the Generative Design Manifesto: What Sber presented at AI Journey for devel"
+  },
+  "2ac467b03270": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Like: shit content on shit-shoveling platforms w/ 10x millions of users make sense... doomscrolling a billion 2s posts y"
+  },
+  "78501e1f6756": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "I'm saying"
+  },
+  "6d1ad59a79d6": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "llm",
+   "title": "If you think real humans > synthetic users, raise your hand! We're going to start sharing soundbites from our research t"
+  },
+  "a014051162c8": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "LPCVD links gas supply, surface reaction and film uniformity. In a normalized example, doubling surface reactivity incre"
+  },
+  "020158ffc890": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "I've gone QAnon over bad similes as telltale of AI. The punctuation marks one I put words to as: What does this tell you"
+  },
+  "3836f1ed4bf2": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Each of those is a simile, not a metaphor. Your analysis is your own, I'm no expert, but when you can't identify the des"
+  },
+  "15a01390f7bb": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Some of you have clearly never read Proust if you think that heavy use of simile and metaphor indicates Ai."
+  },
+  "97e91617ccf6": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "This is very very likely AI, and also like, I read a third of All the Colors of the Dark by Chris Whitaker and that awfu"
+  },
+  "02ca1d2071de": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "An unusual metaphor/simile can work in the right piece, but it has to be rare and have some oomph that makes it feel lik"
+  },
+  "6b47f6ee8a4b": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "I don't have anything to say about AI use, but I just read the first ten paras or so of this, and it's not so much a sto"
+  },
+  "27d79e198d85": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "irrespective of whether or not it's AI, this writer seems to use a very particular kind of simile very very often, and I"
+  },
+  "5342fd321bed": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Contrast this thread with the ridiculous actually-AI simile we all shared the other day on here: \"She walked down the ha"
+  },
+  "b89cfcf6f392": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "All of these “tortured sentences” are just figurative language. I won’t pass judgement on this being AI or even good wri"
+  },
+  "bdc67d77a398": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "seen a lot of people expressing performative bafflement at the concept of simile lately and i am reminded of nothing so "
+  },
+  "c09339aff107": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "ha I was just thinking about Updike in this ongoing (tedious) conversation about \"AI\" in fiction. Is there another laude"
+  },
+  "3206679bf215": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Because the claim in the essay that brought all this up is that the simile doesn't make sense, therefore it was written "
+  },
+  "7b845527a092": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Thanks to pangram and ai people are going to start thinking every simile and metaphor is “bad writing.” This is great. T"
+  },
+  "e6d57962df60": {
+   "at": "2026-12-10T03:04:13.698Z",
+   "by": "rules",
+   "title": "Ok. \"AI uses metaphor and simile too\" No the fuck it doesn't, and if you can't tell the difference, you're a shitty writ"
   }
  },
  "repos": {
@@ -31294,9 +31589,9 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 87948,
-   "forks": 13321,
-   "openIssues": 260,
+   "stars": 87994,
+   "forks": 13325,
+   "openIssues": 262,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
    "latestRelease": {
@@ -31513,6 +31808,10 @@
     {
      "date": "2026-12-09",
      "stars": 87948
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 87994
     }
    ]
   },
@@ -31522,7 +31821,7 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42901,
+   "stars": 42907,
    "forks": 7665,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
@@ -31735,6 +32034,10 @@
     {
      "date": "2026-12-09",
      "stars": 42901
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 42907
     }
    ]
   },
@@ -31744,7 +32047,7 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22469,
+   "stars": 22470,
    "forks": 3140,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
@@ -31957,6 +32260,10 @@
     {
      "date": "2026-12-09",
      "stars": 22469
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 22470
     }
    ]
   },
@@ -32179,6 +32486,10 @@
     {
      "date": "2026-12-09",
      "stars": 642
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 642
     }
    ]
   },
@@ -32188,7 +32499,7 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5510,
+   "stars": 5514,
    "forks": 674,
    "openIssues": 58,
    "pushedAt": "2026-12-07T12:46:21Z",
@@ -32407,6 +32718,10 @@
     {
      "date": "2026-12-09",
      "stars": 5510
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 5514
     }
    ]
   },
@@ -32416,9 +32731,9 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 1968,
-   "forks": 418,
-   "openIssues": 63,
+   "stars": 1969,
+   "forks": 419,
+   "openIssues": 64,
    "pushedAt": "2026-12-04T12:16:55Z",
    "language": "Python",
    "latestRelease": {
@@ -32635,6 +32950,10 @@
     {
      "date": "2026-12-09",
      "stars": 1968
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 1969
     }
    ]
   },
@@ -32863,6 +33182,10 @@
     {
      "date": "2026-12-09",
      "stars": 1443
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 1443
     }
    ]
   },
@@ -32872,7 +33195,7 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7758,
+   "stars": 7759,
    "forks": 698,
    "openIssues": 83,
    "pushedAt": "2026-11-06T21:51:04Z",
@@ -33091,6 +33414,10 @@
     {
      "date": "2026-12-09",
      "stars": 7758
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 7759
     }
    ]
   },
@@ -33099,8 +33426,8 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10911,
-   "forks": 1273,
+   "stars": 10912,
+   "forks": 1274,
    "openIssues": 79,
    "pushedAt": "2026-12-08T23:04:57Z",
    "language": "TypeScript",
@@ -33312,6 +33639,10 @@
     {
      "date": "2026-12-09",
      "stars": 10911
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 10912
     }
    ]
   },
@@ -33323,8 +33654,8 @@
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 525,
    "forks": 94,
-   "openIssues": 46,
-   "pushedAt": "2026-12-09T05:38:58Z",
+   "openIssues": 44,
+   "pushedAt": "2026-12-10T02:36:58Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -33539,6 +33870,10 @@
     },
     {
      "date": "2026-12-09",
+     "stars": 525
+    },
+    {
+     "date": "2026-12-10",
      "stars": 525
     }
    ]
@@ -33768,6 +34103,10 @@
     {
      "date": "2026-12-09",
      "stars": 352
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 352
     }
    ]
   },
@@ -33990,6 +34329,10 @@
     {
      "date": "2026-12-09",
      "stars": 253
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 253
     }
    ]
   },
@@ -34210,6 +34553,10 @@
     },
     {
      "date": "2026-12-09",
+     "stars": 1407
+    },
+    {
+     "date": "2026-12-10",
      "stars": 1407
     }
    ]
@@ -34438,6 +34785,10 @@
     {
      "date": "2026-12-09",
      "stars": 39
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 39
     }
    ]
   },
@@ -34664,6 +35015,10 @@
     },
     {
      "date": "2026-12-09",
+     "stars": 5176
+    },
+    {
+     "date": "2026-12-10",
      "stars": 5176
     }
    ]
