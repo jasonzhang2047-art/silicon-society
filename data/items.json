@@ -1,5 +1,134 @@
 [
  {
+  "id": "7f610302d493",
+  "url": "https://bsky.app/profile/velocityave.bsky.social/post/3n4dpmifayc2x",
+  "title": "We're making a workshop playlist ... the topic: personas, digital twins, and synthetic users? Recs welcomed, let's make it spicy.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Velocity Ave LLC",
+   "handle": "@velocityave.bsky.social",
+   "url": "https://bsky.app/profile/velocityave.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o3esza2htalwjtlcnyb27dge/bafkreidbzzn3w5fz7af4dyllhuxdzmoecsmfdr3f5g7c6vrrdn342sdegq"
+  },
+  "publishedAt": "2026-12-10T20:26:45.038Z",
+  "firstSeenAt": "2026-12-11T05:53:15.706Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 7,
+  "verdict": {
+   "by": "llm",
+   "reason": "Discusses synthetic users and persona digital twins"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "A post asks for recommendations for a workshop playlist on personas, digital twins, and synthetic users."
+ },
+ {
+  "id": "bcb4eed59a13",
+  "url": "https://nature.com/articles/s43588-026-01081-y",
+  "title": "Can interacting AI agents reproduce human behavior?",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "Nature",
+   "url": "https://www.nature.com"
+  },
+  "publishedAt": "2026-12-10T17:01:35.000Z",
+  "firstSeenAt": "2026-12-11T05:53:15.706Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 1,
+  "verdict": {
+   "by": "llm",
+   "reason": "AI agents simulating human behavior"
+  },
+  "aiSummary": "Nature article asks whether interacting AI agents can reproduce human behavior."
+ },
+ {
+  "id": "1bb3936b158d",
+  "url": "https://arxiv.org/abs/2612.16981",
+  "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
+  "snippet": "Generative agents have demonstrated promising fidelity in simulating human behavior on lab experiments and surveys. But can such agents sustain coherent lives and psychological responses across an entire simulated town with real-world complexity? We introduce Concordia Island, a scalable, open-ended sandbox world in which hundreds of agents autonomously live, work, socialize, and adapt to significant life events. To systematically evaluate these simulations, we present a comprehensive evaluation suite for synthetic psychology. This suite integrates validated psychometric instruments for measuring emotion, personality, and life satisfaction with open-ended reflections about meaning and…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Logan Cross",
+   "Stephanie C. Y. Chan",
+   "Davide Paglieri",
+   "Brian Eoff",
+   "Krishna Somandepalli",
+   "Adam Bales",
+   "Matija Franklin",
+   "William A Cunningham",
+   "Sasha Vezhnevets",
+   "Joel Z. Leibo"
+  ],
+  "publishedAt": "2026-12-10T15:56:36.000Z",
+  "firstSeenAt": "2026-12-11T05:53:15.706Z",
+  "people": [
+   "joel-leibo"
+  ],
+  "orgs": [],
+  "tags": [
+   "cs.MA"
+  ],
+  "score": 9,
+  "verdict": {
+   "by": "llm",
+   "reason": "Generative agent town simulation with psychological validation"
+  },
+  "metrics": {},
+  "aiSummary": "Concordia Island is a sandbox world where hundreds of generative agents live, work and socialize, with an evaluation suite using psychometric instruments for synthetic psychology."
+ },
+ {
+  "id": "8ee46a5b12b6",
+  "url": "https://arxiv.org/abs/2612.16747",
+  "title": "Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling",
+  "snippet": "Reliable social simulation depends on high-fidelity individual behavior models, yet existing approaches represent users with static profiles that cannot capture the temporal evolution of preferences, emotions, and expression styles. This mismatch between static representations and dynamic reality undermines the credibility of downstream aggregate simulations such as opinion diffusion and information cascades. We propose a reflective digital twin framework that treats the user profile as an editable natural-language structure and updates it through a reflective optimization loop driven by large language models (LLMs). At each prediction step, the framework compares predicted behavior with…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Wenyao Sun",
+   "Kai Qiao",
+   "Zhengyan Wang",
+   "Yongmao Zhang",
+   "Dekui Ma",
+   "Jian Chen",
+   "Bin Yan"
+  ],
+  "publishedAt": "2026-12-10T13:22:59.000Z",
+  "firstSeenAt": "2026-12-11T05:53:15.706Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM digital twins of users for social simulation"
+  },
+  "aiSummary": "Proposes a reflective LLM framework that updates natural-language profiles of social media user digital twins to model long-horizon behavior for social simulation."
+ },
+ {
   "id": "8f93f0de7576",
   "url": "https://bsky.app/profile/dreddieclark.bsky.social/post/3n4bkj4ob522d",
   "title": "Oh man this is migraine inducing. 1) The 'research' is feeding AI generated and human-written texts into AI models and seeing what the AI thinks the key features of each are. Already sounds to me like silicon sampling in polling, which is functionally nonsense.",
@@ -1955,7 +2084,7 @@
    "reason": "Simulated virtual societies of agents"
   },
   "metrics": {
-   "upvotes": 31,
+   "upvotes": 32,
    "comments": 3
   },
   "aiSummary": "Zoooo-WM is a social world model sustaining evolving virtual societies of autonomous characters with long-horizon social evolution, explicit state control and multi-agent interaction."
