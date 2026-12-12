@@ -1,5 +1,104 @@
 [
  {
+  "id": "c9547af9173f",
+  "url": "https://bsky.app/profile/bryanevansduff.bsky.social/post/3n4g3qdx4s224",
+  "title": "can't endorse: pew and others and have found synthetic respondents don't do a good job, and even if this works, it defeats the point of surveys (make people feel heard)",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Bryan Duff",
+   "handle": "@bryanevansduff.bsky.social",
+   "url": "https://bsky.app/profile/bryanevansduff.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jcuerkcq4pezfjqjjtr4w52v/bafkreidhgbuiebmdfiml4v4ncsespmpo3v7qemxbwyuiqj7bac7bglyzie"
+  },
+  "publishedAt": "2026-12-11T19:08:58.977Z",
+  "firstSeenAt": "2026-12-12T05:53:11.737Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Opinion on synthetic survey respondents"
+  },
+  "metrics": {
+   "likes": 2,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "Post argues Pew and others found synthetic respondents perform poorly and that they defeat the purpose of surveys, which is making people feel heard."
+ },
+ {
+  "id": "7fdd720c8183",
+  "url": "https://bsky.app/profile/csma-bot.bsky.social/post/3n4erzqpryw26",
+  "title": "Cross, Chan, Paglieri, Eoff, Somandepalli, Bales, Franklin, Cunningham, Vezhnevets, Leibo: Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents https://arxiv.org/abs/2612.16981 https://arxiv.org/pdf/2612.16981 https://arxiv.org/html/2612.16981",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "arXiv cs.MA Multiagent Systems",
+   "handle": "@csma-bot.bsky.social",
+   "url": "https://bsky.app/profile/csma-bot.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xcpapx2w434lmha3ztd6sidx/bafkreidc4wusgyc3rzopebn7csfa6kna3ioddz62zglogpclj4cjthdnqu"
+  },
+  "publishedAt": "2026-12-11T06:42:37.176Z",
+  "firstSeenAt": "2026-12-12T05:53:11.737Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Generative agents for psychology evaluation"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Preprint introduces Concordia Island, a sandbox world for evaluating psychology with generative agents, by Cross, Leibo and colleagues."
+ },
+ {
+  "id": "9603f9bc921a",
+  "url": "https://bsky.app/profile/cscy-bot.bsky.social/post/3n4ervflizz2k",
+  "title": "Kuo Lin, Tangying Chen, Yujie Li: Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation https://arxiv.org/abs/2612.16281 https://arxiv.org/pdf/2612.16281 https://arxiv.org/html/2612.16281",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "arXiv cs.CY Computers and Society",
+   "handle": "@cscy-bot.bsky.social",
+   "url": "https://bsky.app/profile/cscy-bot.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hfwnvjetns4fjrzbhc4zche2/bafkreia7xviva65fw24tax2aptk4k5lqqqgosol3qmgjbablzbcpv4js3m"
+  },
+  "publishedAt": "2026-12-11T06:40:11.297Z",
+  "firstSeenAt": "2026-12-12T05:53:11.737Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic respondents research"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Preprint by Lin, Chen and Li studies personalizing synthetic respondents through external matching, with evidence from cross-topic response generation."
+ },
+ {
   "id": "7f610302d493",
   "url": "https://bsky.app/profile/velocityave.bsky.social/post/3n4dpmifayc2x",
   "title": "We're making a workshop playlist ... the topic: personas, digital twins, and synthetic users? Recs welcomed, let's make it spicy.",
@@ -26,7 +125,7 @@
    "reason": "Discusses synthetic users and persona digital twins"
   },
   "metrics": {
-   "likes": 0,
+   "likes": 1,
    "reposts": 0,
    "replies": 0
   },
@@ -52,7 +151,8 @@
    "by": "llm",
    "reason": "AI agents simulating human behavior"
   },
-  "aiSummary": "Nature article asks whether interacting AI agents can reproduce human behavior."
+  "aiSummary": "Nature article asks whether interacting AI agents can reproduce human behavior.",
+  "metrics": {}
  },
  {
   "id": "1bb3936b158d",
@@ -126,7 +226,8 @@
    "by": "llm",
    "reason": "LLM digital twins of users for social simulation"
   },
-  "aiSummary": "Proposes a reflective LLM framework that updates natural-language profiles of social media user digital twins to model long-horizon behavior for social simulation."
+  "aiSummary": "Proposes a reflective LLM framework that updates natural-language profiles of social media user digital twins to model long-horizon behavior for social simulation.",
+  "metrics": {}
  },
  {
   "id": "8f93f0de7576",
