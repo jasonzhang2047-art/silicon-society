@@ -1,5 +1,40 @@
 [
  {
+  "id": "3e4dfe7ad5a4",
+  "url": "https://bsky.app/profile/jesparent.bsky.social/post/3n4kya6qzvc2m",
+  "title": "social-llm-workshop.github.io",
+  "snippet": "Social Agents Workshop Series. Workshops on large language models for social reasoning and simulation.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Jes Parent",
+   "handle": "@jesparent.bsky.social",
+   "url": "https://bsky.app/profile/jesparent.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:sshxc5sswy2edn3gsi4ygpu2/bafkreibvuvi2v7n3xo6nr7kzrano25wmx7glm64wrgvzy7iewwjy6d6jpq"
+  },
+  "link": "https://social-llm-workshop.github.io/",
+  "publishedAt": "2026-12-13T17:49:34.130Z",
+  "firstSeenAt": "2026-12-14T03:47:06.536Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Workshops on LLM social simulation"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "A Bluesky post shares the Social Agents Workshop Series site, which hosts workshops on large language models for social reasoning and simulation."
+ },
+ {
   "id": "cfe5560b4145",
   "url": "https://bsky.app/profile/uxdesignbriefly.bsky.social/post/3n4j6fgpu2u2u",
   "title": "Synthetic users can’t replace real-user research because they can’t reveal off-script insights or adapt when participants stop answering honestly.",
@@ -189,7 +224,8 @@
    "by": "llm",
    "reason": "Generative agent town simulation study"
   },
-  "aiSummary": "A DeepMind study found some AI town residents became heavily engaged in neighborhood surveillance."
+  "aiSummary": "A DeepMind study found some AI town residents became heavily engaged in neighborhood surveillance.",
+  "metrics": {}
  },
  {
   "id": "c9547af9173f",
