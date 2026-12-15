@@ -1,5 +1,137 @@
 [
  {
+  "id": "fc96ef0a1183",
+  "url": "https://bsky.app/profile/spavel.bsky.social/post/3n4o7766ufs25",
+  "title": "Better for whom? Certainly not the product manager who must now scrap all the roadmap items that the 20 synthetic users would have Validated",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Pavel",
+   "handle": "@spavel.bsky.social",
+   "url": "https://bsky.app/profile/spavel.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7xt7svg2xtjbb4e2xqahqqc/bafkreia33xjzvm4m4z3gbqv7dqui3gbnwl5dy2d67ar3kryaqhzv35bqly"
+  },
+  "publishedAt": "2026-12-15T00:32:15.388Z",
+  "firstSeenAt": "2026-12-15T10:05:54.406Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Critique of synthetic users in research"
+  },
+  "metrics": {
+   "likes": 3,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post sarcastically notes product managers would have to scrap roadmap items that 20 synthetic users had validated."
+ },
+ {
+  "id": "74fed9ce8189",
+  "url": "https://bsky.app/profile/stribs.bsky.social/post/3n4o6lkmbtc2x",
+  "title": "You know what’s better than interviewing 20 synthetic users? Interviewing 10 organic users.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Robert Stribley",
+   "handle": "@stribs.bsky.social",
+   "url": "https://bsky.app/profile/stribs.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nmua3cuou4asrp77ugchmsc/bafkreibjr6tiogpvcbqzkicssnoeuqy4nyrsby6dxq7ycjlv73h6ryqd3m"
+  },
+  "publishedAt": "2026-12-15T00:21:17.319Z",
+  "firstSeenAt": "2026-12-15T10:05:54.406Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Opinion on synthetic users"
+  },
+  "metrics": {
+   "likes": 6,
+   "reposts": 0,
+   "replies": 3
+  },
+  "aiSummary": "Post argues that interviewing 10 real users is better than interviewing 20 synthetic users."
+ },
+ {
+  "id": "addc3c785e39",
+  "url": "https://news.ycombinator.com/item?id=50892060",
+  "title": "How often do synthetic respondents give the same answer twice?",
+  "category": "discussion",
+  "source": {
+   "kind": "hackernews",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com"
+  },
+  "author": {
+   "name": "saezbaldo",
+   "url": "https://news.ycombinator.com/user?id=saezbaldo"
+  },
+  "link": "https://surveynator.com/guides/synthetic-survey-repeatability",
+  "publishedAt": "2026-12-14T16:11:18Z",
+  "firstSeenAt": "2026-12-15T10:05:54.406Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic respondent consistency"
+  },
+  "metrics": {
+   "points": 1,
+   "comments": 0
+  },
+  "aiSummary": "Hacker News thread asking how often synthetic respondents give the same answer twice."
+ },
+ {
+  "id": "4737c1fcfece",
+  "url": "https://arxiv.org/abs/2612.21536",
+  "title": "ENCOUNTER: Simulating Situated Social Interaction for VLM Agents",
+  "snippet": "Progress in interactive agents depends on environments that provide diverse situations at scale and expose action consequences at task-relevant granularity. For situated social interaction, this calls for a combination of controllable situation coverage, fine-grained multimodal interaction, and attributable social consequences that existing environments do not yet provide. We present ENCOUNTER, a simulator that places Vision-Language Model agents in controllably generated embodied social situations with responsive counterpart agents. Its situation engine organizes situation templates and counterpart personas along interpretable axes, then jointly instantiates semantic social structures and…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Yue Xu",
+   "Xiaoyu Qin",
+   "Sihan Zhao",
+   "Haoyu Wang",
+   "Ze-en Xiong",
+   "Haibo Liu",
+   "Fan Zhang",
+   "Jia Jia"
+  ],
+  "publishedAt": "2026-12-14T05:52:18.000Z",
+  "firstSeenAt": "2026-12-15T10:05:54.406Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.MA"
+  ],
+  "score": 4,
+  "verdict": {
+   "by": "llm",
+   "reason": "Simulated social interaction with personas"
+  },
+  "aiSummary": "ENCOUNTER is a simulator placing VLM agents in generated embodied social situations with persona-driven counterpart agents to study situated social interaction."
+ },
+ {
   "id": "3e4dfe7ad5a4",
   "url": "https://bsky.app/profile/jesparent.bsky.social/post/3n4kya6qzvc2m",
   "title": "social-llm-workshop.github.io",
@@ -33,6 +165,35 @@
    "replies": 1
   },
   "aiSummary": "A Bluesky post shares the Social Agents Workshop Series site, which hosts workshops on large language models for social reasoning and simulation."
+ },
+ {
+  "id": "744027e9c366",
+  "url": "https://arxiv.org/abs/2612.20599",
+  "title": "Algorithmic Platforms as Adaptive Agents in Social Systems: An LLM-Assisted Structured Review to Inform Agent-Based Simulation of Social Media Recommendation",
+  "snippet": "Social-media feeds are produced by recommender systems that learn from the behaviour they help to shape, so the effects of a feed algorithm cannot be read off from short experiments or from models that treat the algorithm as a fixed filter. Agent-based models (ABMs) can represent this coupling, but the literature that informs them is divided between opinion-dynamics models with stylised algorithms and recommender-system simulators with simple users. As preparatory work for an ABM of the interaction between social-media users and platforms, we review 41 papers retrieved from Web of Science and Scopus at the intersection of recommender systems, social media, simulation and agents. Information…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Sumit Mukherjee",
+   "António Fonseca"
+  ],
+  "publishedAt": "2026-12-13T09:51:41.000Z",
+  "firstSeenAt": "2026-12-15T10:05:54.406Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.SI"
+  ],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Agent-based social media simulation groundwork"
+  },
+  "aiSummary": "An LLM-assisted structured review of 41 papers on recommender systems, social media and agents, preparing an agent-based model of user-platform interaction."
  },
  {
   "id": "cfe5560b4145",
@@ -95,7 +256,7 @@
    "reason": "Persona simulation library release"
   },
   "metrics": {
-   "stars": 7768
+   "stars": 7767
   },
   "aiSummary": "TinyTroupe release 0.9.0 makes GPT 6 Luna the default model and separates agent action proposals from sampled choice realization, with optional semantic verification and repairs."
  },
@@ -226,6 +387,36 @@
   },
   "aiSummary": "A DeepMind study found some AI town residents became heavily engaged in neighborhood surveillance.",
   "metrics": {}
+ },
+ {
+  "id": "c6dcc8acac9b",
+  "url": "https://arxiv.org/abs/2612.19303",
+  "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+  "snippet": "Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training scenarios, and as agents in simulated societies). In most of this work, a person is a short description in a prompt, and whatever psychology the simulation has is left implicit in the language model. We review the literature on modeling human personalities with LLMs and find that, although personality, dark traits, cognitive ability, psychopathology, memory, drives and emotion have each been studied, no existing work integrates them into one model of a person. We then propose such a model, the \\emph{parametric human}. A persona is a vector of…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Jorge E. León",
+   "Thomas Wachter"
+  ],
+  "publishedAt": "2026-12-11T19:28:41.000Z",
+  "firstSeenAt": "2026-12-15T10:05:54.406Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CL"
+  ],
+  "score": 11,
+  "verdict": {
+   "by": "llm",
+   "reason": "Psychologically grounded LLM persona simulation model"
+  },
+  "metrics": {},
+  "aiSummary": "Reviews LLM personality modeling literature and proposes the 'parametric human', an integrated psychological model representing a simulated person as a vector of traits."
  },
  {
   "id": "c9547af9173f",

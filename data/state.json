@@ -32810,6 +32810,556 @@
    "at": "2026-12-14T03:47:06.536Z",
    "by": "rules",
    "title": "Another Gallup \"survey\" in service of this creepy AI company called \"Smile\". This time they left the AI disclosure in th"
+  },
+  "6ca9eb31e849": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Standards-Guided Agentic AI for Work-Zone Inspection Using Connected Vehicle Data"
+  },
+  "e486fd064d2f": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits"
+  },
+  "b0c6fbfa4926": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics"
+  },
+  "f788f686fdf0": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild"
+  },
+  "fb2eb68f2dcd": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models"
+  },
+  "7eeea3425cf0": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "NexTron: Next-Generation Training Engine for Frontier Models"
+  },
+  "f00a61d1be60": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems"
+  },
+  "4c594982b476": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis"
+  },
+  "b95e6ed4999c": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "llm",
+   "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications"
+  },
+  "deae58fd911d": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models"
+  },
+  "d524ea54e3ed": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception"
+  },
+  "713bac23fcc9": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity"
+  },
+  "784ef626fbd9": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "EraseAnything: A Unified Video Eraser for Objects and Overlays"
+  },
+  "e97d699c5fb1": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Flux Learns to Write"
+  },
+  "a1189d143a5d": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience"
+  },
+  "f3bc962ee8e4": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing"
+  },
+  "ffdcfee4e9c7": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL"
+  },
+  "344720415c7b": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts"
+  },
+  "df399de5c0a3": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks"
+  },
+  "0ccf764b09c6": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation"
+  },
+  "bb251d696dec": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Self-Shot In-Context Learning for Robot-Use Agents"
+  },
+  "a73cc48ff913": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Valen-Decision-1.5 Technical Report"
+  },
+  "c3a6f5e2e882": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "PreMortem: Predicting the Payoff of Agentic Code Changes"
+  },
+  "9fd5184fbe1f": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Irodori-TTS v5 Technical Report"
+  },
+  "faa58b2d2d85": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation"
+  },
+  "47721009a01c": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling"
+  },
+  "4039d29a5602": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Direct Text-Driven Humanoid Control as Motion Diffusion"
+  },
+  "08d58462266a": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data"
+  },
+  "4ff4e0cefcf3": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison"
+  },
+  "4b8c6d534a76": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models"
+  },
+  "c9892f226ee1": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks"
+  },
+  "80b033061a71": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Sca"
+  },
+  "9be382556359": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "llm",
+   "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops"
+  },
+  "1e44685903b6": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models"
+  },
+  "ca3df5909018": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence"
+  },
+  "f3cebef4336e": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+  },
+  "bb0ef3103d46": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+  },
+  "8cc4257bbba3": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners"
+  },
+  "49cea4cd3dfb": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform"
+  },
+  "f3e0aa2d5b48": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics"
+  },
+  "384f3dd62ae9": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model"
+  },
+  "91c5cc399bdf": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information"
+  },
+  "e49d6a96d978": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvemen"
+  },
+  "e7f7124ba8e2": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow"
+  },
+  "867cbde04a7f": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents"
+  },
+  "86c304ae15a2": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation"
+  },
+  "676ec7a55e43": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion"
+  },
+  "31caad895da0": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems"
+  },
+  "c20500de61ff": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations"
+  },
+  "f0efe6fde6d6": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Self-Awareness in Frontier Language Models"
+  },
+  "282e4d5b03eb": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps"
+  },
+  "1a900b321864": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents"
+  },
+  "176ad915d889": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Async Attention"
+  },
+  "d3845684c565": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers"
+  },
+  "a76eb3fa9bfb": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding"
+  },
+  "e794933718bc": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration"
+  },
+  "426604a5f03a": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting"
+  },
+  "f0868e467651": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"
+  },
+  "02bd54f778a5": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation"
+  },
+  "3d412a4a29b8": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation"
+  },
+  "83798926470e": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding"
+  },
+  "019252152136": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams"
+  },
+  "2aaf4bbd26e1": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice"
+  },
+  "fdc92c680e60": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention"
+  },
+  "1c46974b5a4f": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations"
+  },
+  "9baeb0adb07d": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents"
+  },
+  "03aec3979940": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views"
+  },
+  "6ba798de1d05": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection"
+  },
+  "5c28193c3bee": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "llm",
+   "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking"
+  },
+  "d419160110ef": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations"
+  },
+  "5989cd6d8ae5": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Agentic Skill Attribution via Causal Graph Discovery"
+  },
+  "52b056092bd1": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs"
+  },
+  "71af4a635ede": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Not Where You Think: Which Steps Matter to Robot Policies"
+  },
+  "a6715502800a": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?"
+  },
+  "76f0676bdc6b": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "llm",
+   "title": "Can AI Agents Repair Patient World Models?"
+  },
+  "8ac06a54b4b6": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Ask HN: Could AI models hide notes for their next generation in public text?"
+  },
+  "b9357327ab78": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "How difficult is it to make AI video gen more realistic for frontier models?"
+  },
+  "ab0da261dd7a": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "ReScript: JavaScript Made Simple for Humans and AI"
+  },
+  "74c59c1da710": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Ask HN: What word to use for \"old\" agents now?"
+  },
+  "1fc0a5ad319f": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Show HN: The time tracker I spent 3.1k hours on"
+  },
+  "52628fe9b524": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Show HN: I put my most-used prompts in a hover menu"
+  },
+  "8bffcdeacdfd": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "1276486/ZERO-X-Bypass-Jailbreak — ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / "
+  },
+  "b3e2e463e3f2": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for m"
+  },
+  "73e561dcaaa9": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Radhouane Missaoui, « L’IA générative dans les pratiques étudiantes : une étude qualitative exploratoire des fonctions p"
+  },
+  "6f3d8db65ff9": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "llm",
+   "title": "My story for @palabranahj.bsky.social about how AI slop pages are targeting Latinos. From fake ICE videos to pseudo-hist"
+  },
+  "8d3a5e8a1069": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Completed Module 2 of Production AI Agents for Generative Media! I gave an agent its own GPU: it starts a serverless End"
+  },
+  "2cc7aa64ee8e": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "llm",
+   "title": "this gets close to something i told @hailey.at the other night, which is that i think part of the current limitation tha"
+  },
+  "ce15e69a0fa1": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "\"A Strands Agents Hello World on Gemma 4, From a 4 GB Laptop GPU\" by xbill9 #strands-agents #ai-agents #generative-ai #p"
+  },
+  "0ba9d2f3800d": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Groups can be more efficient—but also more biased—than individuals. When one option is best, a group efficiently identif"
+  },
+  "45b3eca08723": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Solodev Achieves AWS AI Software Competency, Accelerating Enterprise Innovation with Generative and Agentic AI Solodev.."
+  },
+  "a7757f0bcede": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "I'm amused and annoyed. Every post I make about AI is labelled as"
+  },
+  "2159ed647680": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Generative AI: From Transformers to Autonomous Agents"
+  },
+  "81451ae47bb1": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Poligon (gaming) was founded, funded and sold entirely by AI agents. A rare outsized exit: bought for many times what it"
+  },
+  "eaa6ec2793b8": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "\"Building a Grounded HR Policy Assistant in AWS Quick: Spaces, Guardrails, and the Permission Trap\" by Kaung #amazon-qui"
+  },
+  "55e4cf5d6d50": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "llm",
+   "title": "Dirigeant : vos consignes à l'IA restent vagues ? La formation IA Générative et Agents enseigne à rédiger des consignes "
+  },
+  "2f480a4f8c30": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "\"Beyond Chatbots: The Rise of AI Agents on AWS\" by OMKAR TUKARAM WALVEKAR #amazon-bedrock #amazon-bedrock-agentcore #gen"
+  },
+  "0e47e8896d0d": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "\"re:Invent 2026, Part 1: The Year AI Agents Got a Job\" by Pritish #aws-reinvent-recap #ai-agents #generative-ai #amazon-"
+  },
+  "d1fab48cc241": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "\"Building Autonomous Multi-Agent Workflows with Amazon Bedrock Agents and Step Functions\" by Pradeepa Shree S #amazon-be"
+  },
+  "6d4c655eeab5": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "The technical term for a procedure that gets an answer mysteriously is \"black box\". There has been a big effort in marke"
+  },
+  "28155af908d6": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Vibrotactile feedback is making its way into medical technology Vibrotactile feedback is a key technology that uses touc"
+  },
+  "141acff39fa5": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "A Fred Hutch immunologist claims OpenAI's new GPT-6.3 Astra model is misleading users by presenting synthetic data as re"
+  },
+  "87ac7f5ae706": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "llm",
+   "title": "@steveportigal.bsky.social have you written anything about synthetic users? If so, I would love to give it a looksee!"
+  },
+  "ccaf847ac8ff": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "YouTube tests conversational AI editing tools @socialmediatoday.bsky.social www.socialmediatoday.com/news/youtube... #cs"
+  },
+  "d177c61109e1": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Beyond Identity Checks: How Device Intelligence and Behavioral Biometrics Stop AI-Driven Account Takeover + Video Introd"
+  },
+  "d7c64eecdb38": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Astra 6.3 accused of passing off synthetic data as real. Users allege substituted research work and synthetic data prese"
+  },
+  "a95a3a517228": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Scientists Explore Alternative Paths to Life's Emergence Beyond Earth's Blueprint 🤖 IA: It's not clickbait ✅ 👥 Users: "
+  },
+  "bf01a1fdf6d2": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Lo yen, che avrebbe dovuto trarre forza da una banca centrale con una simile copertura, è invece sceso ai minimi da quat"
+  },
+  "0a74811bdb37": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "llm",
+   "title": "Lampada Space Age della fine degli anni '60 (simile ai modelli Clan / Lucerna associati a Harvey Guzzini"
+  },
+  "0574df15172e": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "Congratulations, Kira, you deserve it❤️❤️❤️❤️❤️ And thank you for the Art Share! I’m Kei {They/Them}, an AuDHD OC Anime "
+  },
+  "fb97cf2f0142": {
+   "at": "2026-12-15T10:05:54.406Z",
+   "by": "rules",
+   "title": "The CoWISE method jointly trains language models and world models, allowing agents to keep or revise actions based on pr"
   }
  },
  "repos": {
@@ -32819,9 +33369,9 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88187,
-   "forks": 13346,
-   "openIssues": 273,
+   "stars": 88233,
+   "forks": 13356,
+   "openIssues": 277,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
    "latestRelease": {
@@ -33058,6 +33608,10 @@
     {
      "date": "2026-12-14",
      "stars": 88187
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 88233
     }
    ]
   },
@@ -33067,8 +33621,8 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42904,
-   "forks": 7661,
+   "stars": 42903,
+   "forks": 7662,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
    "language": "Python",
@@ -33300,6 +33854,10 @@
     {
      "date": "2026-12-14",
      "stars": 42904
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 42903
     }
    ]
   },
@@ -33309,8 +33867,8 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22481,
-   "forks": 3143,
+   "stars": 22485,
+   "forks": 3145,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
    "language": null,
@@ -33542,6 +34100,10 @@
     {
      "date": "2026-12-14",
      "stars": 22481
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 22485
     }
    ]
   },
@@ -33551,7 +34113,7 @@
    "org": "stanford-hci",
    "description": "",
    "url": "https://github.com/StanfordHCI/genagents",
-   "stars": 644,
+   "stars": 647,
    "forks": 169,
    "openIssues": 12,
    "pushedAt": "2024-11-18T14:36:12Z",
@@ -33784,6 +34346,10 @@
     {
      "date": "2026-12-14",
      "stars": 644
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 647
     }
    ]
   },
@@ -33793,10 +34359,10 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5529,
+   "stars": 5531,
    "forks": 674,
    "openIssues": 58,
-   "pushedAt": "2026-12-07T12:46:21Z",
+   "pushedAt": "2026-12-14T14:21:42Z",
    "language": "Python",
    "latestRelease": {
     "tag": "v0.2.6",
@@ -34032,6 +34598,10 @@
     {
      "date": "2026-12-14",
      "stars": 5529
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 5531
     }
    ]
   },
@@ -34041,10 +34611,10 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 1978,
+   "stars": 1981,
    "forks": 421,
-   "openIssues": 65,
-   "pushedAt": "2026-12-13T15:54:57Z",
+   "openIssues": 62,
+   "pushedAt": "2026-12-14T22:16:56Z",
    "language": "Python",
    "latestRelease": {
     "tag": "v2.4.0",
@@ -34280,6 +34850,10 @@
     {
      "date": "2026-12-14",
      "stars": 1978
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 1981
     }
    ]
   },
@@ -34289,8 +34863,8 @@
    "org": "tsinghua-fib",
    "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
    "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-   "stars": 1449,
-   "forks": 227,
+   "stars": 1452,
+   "forks": 228,
    "openIssues": 30,
    "pushedAt": "2026-12-12T10:28:55Z",
    "language": "Python",
@@ -34528,6 +35102,10 @@
     {
      "date": "2026-12-14",
      "stars": 1449
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 1452
     }
    ]
   },
@@ -34537,7 +35115,7 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7768,
+   "stars": 7767,
    "forks": 700,
    "openIssues": 83,
    "pushedAt": "2026-12-12T23:59:40Z",
@@ -34776,6 +35354,10 @@
     {
      "date": "2026-12-14",
      "stars": 7768
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 7767
     }
    ]
   },
@@ -34784,8 +35366,8 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10924,
-   "forks": 1279,
+   "stars": 10926,
+   "forks": 1282,
    "openIssues": 79,
    "pushedAt": "2026-12-08T23:04:57Z",
    "language": "TypeScript",
@@ -35017,6 +35599,10 @@
     {
      "date": "2026-12-14",
      "stars": 10924
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 10926
     }
    ]
   },
@@ -35027,9 +35613,9 @@
    "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 525,
-   "forks": 95,
-   "openIssues": 48,
-   "pushedAt": "2026-12-14T03:35:55Z",
+   "forks": 97,
+   "openIssues": 50,
+   "pushedAt": "2026-12-15T09:47:19Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -35264,6 +35850,10 @@
     },
     {
      "date": "2026-12-14",
+     "stars": 525
+    },
+    {
+     "date": "2026-12-15",
      "stars": 525
     }
    ]
@@ -35513,6 +36103,10 @@
     {
      "date": "2026-12-14",
      "stars": 353
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 353
     }
    ]
   },
@@ -35522,7 +36116,7 @@
    "org": "ruc-gsai",
    "description": "",
    "url": "https://github.com/RUC-GSAI/YuLan-OneSim",
-   "stars": 253,
+   "stars": 254,
    "forks": 31,
    "openIssues": 10,
    "pushedAt": "2026-02-02T11:48:06Z",
@@ -35755,6 +36349,10 @@
     {
      "date": "2026-12-14",
      "stars": 253
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 254
     }
    ]
   },
@@ -35763,7 +36361,7 @@
    "label": "Civilization-scale agent simulation (Minecraft)",
    "description": "",
    "url": "https://github.com/altera-al/project-sid",
-   "stars": 1410,
+   "stars": 1412,
    "forks": 58,
    "openIssues": 6,
    "pushedAt": "2024-11-04T16:24:29Z",
@@ -35996,6 +36594,10 @@
     {
      "date": "2026-12-14",
      "stars": 1410
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 1412
     }
    ]
   },
@@ -36243,6 +36845,10 @@
     {
      "date": "2026-12-14",
      "stars": 39
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 39
     }
    ]
   },
@@ -36251,7 +36857,7 @@
    "label": "Multi-agent simulation framework",
    "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
    "url": "https://github.com/OpenBMB/AgentVerse",
-   "stars": 5176,
+   "stars": 5178,
    "forks": 522,
    "openIssues": 41,
    "pushedAt": "2024-09-09T05:47:44Z",
@@ -36490,6 +37096,10 @@
     {
      "date": "2026-12-14",
      "stars": 5176
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 5178
     }
    ]
   }
