@@ -220,6 +220,22 @@
   "upcoming": true
  },
  {
+  "name": "Generative Agent-Based Models: Simulating Quasi-Autonomous AI Agents",
+  "kind": "event",
+  "start": "2027-01-12",
+  "end": "2027-01-12",
+  "location": "Online",
+  "url": "https://ow.ly/3iQT5102J9P",
+  "description": "",
+  "source": {
+   "name": "Bluesky",
+   "url": "https://bsky.app/profile/system-dynamics.bsky.social/post/3n4pzrbbq242t"
+  },
+  "verified": false,
+  "tags": [],
+  "upcoming": true
+ },
+ {
   "name": "Planetary Intelligence 27",
   "kind": "event",
   "start": "2027-03-10",

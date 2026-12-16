@@ -1,5 +1,179 @@
 [
  {
+  "id": "9232f1ad2eaf",
+  "url": "https://bsky.app/profile/furkangozukara.bsky.social/post/3n4r2ukjhck2o",
+  "title": "The Sims, except every NPC runs on ChatGPT! 27-chapter deep dive into Stanford's Generative Agents (\"Smallville\") paper—memory streams, reflection, planning & emergent social behavior. www.youtube.com/watch?v=aIDS... #GenerativeAgents #Smallville #AIAgents #ChatGPT",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Furkan Gözükara | SECourses",
+   "handle": "@furkangozukara.bsky.social",
+   "url": "https://bsky.app/profile/furkangozukara.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:46kzslzdb5bzaojaii7hvx6u/bafkreihhpvdhjppwrgsqw6soh7hpsgwxrae5l33ti6qcuozjnidw3gmqb4"
+  },
+  "publishedAt": "2026-12-16T03:52:43.466Z",
+  "firstSeenAt": "2026-12-16T05:57:40.835Z",
+  "people": [],
+  "orgs": [
+   "stanford-hci"
+  ],
+  "tags": [],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Generative agents paper explainer"
+  },
+  "metrics": {
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post shares a 27-chapter video deep dive into Stanford's Generative Agents (Smallville) paper covering memory streams, reflection, planning and emergent social behavior."
+ },
+ {
+  "id": "b9a1fed2a1ab",
+  "url": "https://bsky.app/profile/worldinsightjourna.bsky.social/post/3n4qwcsy7242d",
+  "title": "Synthetic persona platforms Brox and Simile are slashing corporate research cycles by 81 percent, replacing human panels with algorithmic consumer models. https://worldinsightjournal.com/the-ai-clone-economy-208f40bfbaca/",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "World Insight Journal | Global Insight",
+   "handle": "@worldinsightjourna.bsky.social",
+   "url": "https://bsky.app/profile/worldinsightjourna.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cphosgqqivz7n7j4st5ni6f4/bafkreicezkmgh6iwwd5av3kkcpydsnrj2czqsyz4atctnmazae6oo7x36a"
+  },
+  "publishedAt": "2026-12-16T02:31:13.331Z",
+  "firstSeenAt": "2026-12-16T05:57:40.835Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic respondent platforms"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post claims synthetic persona platforms Brox and Simile cut corporate research cycles by 81 percent by replacing human panels with algorithmic consumer models."
+ },
+ {
+  "id": "0b0dcf8c4bac",
+  "url": "https://bsky.app/profile/system-dynamics.bsky.social/post/3n4pzrbbq242t",
+  "title": "🚀 JOIN us for a FREE webinar: “Generative Agent-Based Models: Simulating Quasi-Autonomous AI Agents” with Navid Ghaffarzadegan of Virginia Tech 📅 January 12 @ 11:00 am - 12:00 pm NY Time 🔗 RSVP: https://ow.ly/3iQT5102J9P #SystemDynamics #systemsthinking #SeminarSeries",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "System Dynamics Society",
+   "handle": "@system-dynamics.bsky.social",
+   "url": "https://bsky.app/profile/system-dynamics.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tyr3chmmr6rfybdjfjc62iyn/bafkreidsqx76ccrwpcjmpkvoln6izf2d7kr7xtksxotujzglxmiietzgfu"
+  },
+  "publishedAt": "2026-12-15T18:00:17.535Z",
+  "firstSeenAt": "2026-12-16T05:57:40.835Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Webinar on generative agent-based models"
+  },
+  "metrics": {
+   "likes": 2,
+   "reposts": 0,
+   "replies": 0
+  },
+  "event": {
+   "name": "Generative Agent-Based Models: Simulating Quasi-Autonomous AI Agents",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "location": "Online",
+   "url": "https://ow.ly/3iQT5102J9P"
+  },
+  "aiSummary": "Free webinar on Generative Agent-Based Models with Navid Ghaffarzadegan of Virginia Tech, January 12, 11:00am-12:00pm New York time."
+ },
+ {
+  "id": "817141216c25",
+  "url": "https://bsky.app/profile/arxiv-cs-si.bsky.social/post/3n4prmj2go22j",
+  "title": "Algorithmic Platforms as Adaptive Agents in Social Systems: An LLM-Assisted Structured Review to Inform Agent-Based Simulation of Social Media Recommendation https://arxiv.org/abs/2612.20599",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "arxiv cs.SI",
+   "handle": "@arxiv-cs-si.bsky.social",
+   "url": "https://bsky.app/profile/arxiv-cs-si.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:atqzwnyldfdj47r6c2sc3z5a/bafkreicjws6ajccpq7t42lnym4ndg3ihmlbbq762rnu6whsr7yb5di34du"
+  },
+  "publishedAt": "2026-12-15T15:34:29.817Z",
+  "firstSeenAt": "2026-12-16T05:57:40.835Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Informs social media agent-based simulation"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "An LLM-assisted structured review of algorithmic platforms as adaptive agents, intended to inform agent-based simulation of social media recommendation."
+ },
+ {
+  "id": "f4ef69e15720",
+  "url": "https://arxiv.org/abs/2612.24593",
+  "title": "Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling",
+  "snippet": "As artificial intelligence agents become embedded in social and organisational infrastructure, understanding how their collective behaviour emerges and whether cooperation can be sustained amid complex interactions becomes increasingly important. Human societies develop cooperative norms and behaviours through social learning, sanctioning, and communication. Building on that, we develop a theory-driven pipeline that combines an agent-based model (ABM) grounded in cultural evolutionary theory and organisational studies and LLM simulations to test how these mechanisms shape collective outcomes among artificial agents. In a common-pool resource game, ABMs identify ecological conditions that…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Qiankun Zhong",
+   "Hiromu Yakura",
+   "Prateek Gupta",
+   "Thomas Eisenmann",
+   "Iyad Rahwan"
+  ],
+  "publishedAt": "2026-12-15T14:46:35.000Z",
+  "firstSeenAt": "2026-12-16T05:57:40.835Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.MA"
+  ],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM agent social norm simulation"
+  },
+  "metrics": {},
+  "aiSummary": "Paper combines a theory-driven agent-based model with LLM simulations to study how social learning, sanctioning and communication shape cooperative norms among LLM agents in a common-pool resource game."
+ },
+ {
   "id": "fc96ef0a1183",
   "url": "https://bsky.app/profile/spavel.bsky.social/post/3n4o7766ufs25",
   "title": "Better for whom? Certainly not the product manager who must now scrap all the roadmap items that the 20 synthetic users would have Validated",
@@ -129,7 +303,8 @@
    "by": "llm",
    "reason": "Simulated social interaction with personas"
   },
-  "aiSummary": "ENCOUNTER is a simulator placing VLM agents in generated embodied social situations with persona-driven counterpart agents to study situated social interaction."
+  "aiSummary": "ENCOUNTER is a simulator placing VLM agents in generated embodied social situations with persona-driven counterpart agents to study situated social interaction.",
+  "metrics": {}
  },
  {
   "id": "3e4dfe7ad5a4",
@@ -193,7 +368,8 @@
    "by": "llm",
    "reason": "Agent-based social media simulation groundwork"
   },
-  "aiSummary": "An LLM-assisted structured review of 41 papers on recommender systems, social media and agents, preparing an agent-based model of user-platform interaction."
+  "aiSummary": "An LLM-assisted structured review of 41 papers on recommender systems, social media and agents, preparing an agent-based model of user-platform interaction.",
+  "metrics": {}
  },
  {
   "id": "cfe5560b4145",
@@ -256,7 +432,7 @@
    "reason": "Persona simulation library release"
   },
   "metrics": {
-   "stars": 7767
+   "stars": 7770
   },
   "aiSummary": "TinyTroupe release 0.9.0 makes GPT 6 Luna the default model and separates agent action proposals from sampled choice realization, with optional semantic verification and repairs."
  },
