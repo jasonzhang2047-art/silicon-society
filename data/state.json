@@ -33800,6 +33800,281 @@
    "at": "2026-12-16T05:57:40.835Z",
    "by": "llm",
    "title": "Gemini Decision 2: A frontier decision model"
+  },
+  "0dbbfb125ab7": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Finding scientific opportunities for artificial intelligence"
+  },
+  "f311bd4aad16": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding"
+  },
+  "615756968605": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers"
+  },
+  "6c3aba01c15f": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models"
+  },
+  "436d226fd82e": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots"
+  },
+  "1bce3e4f524e": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body"
+  },
+  "39bc0dac01cb": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Theta: A Foundation Model of Neural Networks"
+  },
+  "39f090d56a64": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Estimating LLM Serving Latency Near and Beyond the Training Data"
+  },
+  "5160e828d925": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "llm",
+   "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap"
+  },
+  "d10d9a548525": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference"
+  },
+  "5784cd49e6b4": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights"
+  },
+  "37e3705db564": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "llm",
+   "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces"
+  },
+  "0c7988224cfe": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning"
+  },
+  "827764edcebe": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "WildTrack3D: Metric 3D Tracking in the Wild"
+  },
+  "99f1beb8c442": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Fish Audio Automatic Turn Detection Technical Report"
+  },
+  "6072d0433701": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models"
+  },
+  "4a6e50b323d2": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing"
+  },
+  "39dab2ddcb0d": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models"
+  },
+  "fe05159f7bbc": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "B2BMX Insights 2026 Reflections: Circle & Square’s Neeta Goplani"
+  },
+  "cac32e7683dd": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Behind AMV's 'Unscripted' Strategy Initiative"
+  },
+  "b9e5f9161a3a": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "AI risks outweigh benefits for majority of UK adults"
+  },
+  "036565a57c66": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Global ad spend projected to grow to $1.35tn"
+  },
+  "791192eff105": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Salesforce adds AI brand discovery and customer research to Marketing Cloud"
+  },
+  "f8d6583d810f": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Salesforce unveils new Marketing Cloud portfolio for AI era"
+  },
+  "9b49204f2759": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Top 10: Breach & Attack Simulation Tools"
+  },
+  "93cbf8ad0e8a": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Danfoss is leveling up manufacturing with Industrial AI"
+  },
+  "b4d53864fcd4": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "16 Top Artificial Intelligence Companies in Chicago"
+  },
+  "4e1759429a8a": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "InSpatio Open-Sources Full-Stack Real2Sim2Real System, Enabling Real-World Deployment of Embodied AI Models Using Only S"
+  },
+  "b9d15c4131a9": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Digital Faces, Real Compliance: The Legal Landscape for AI Avatars and Virtual Influencers"
+  },
+  "257c00b1d140": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Private markets trends: what will drive future growth?"
+  },
+  "69dcd34081bd": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Gen Z's One Piece flag and the new geography of rebellion: how social media is reshaping youth protest"
+  },
+  "0801477d4c41": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Quad Motors Or Quad Tailpipes? BMW's Next Gas M3 Leaks Before EV Sibling's Debut"
+  },
+  "7c050b826028": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Salesforce Adds AI Brand Tracking and Campaign Agents"
+  },
+  "5663261c6917": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Can Salesforce’s Buying Spree Fix Marketing's AI ROI Problem?"
+  },
+  "153b8106a722": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Salesforce Introduces a New Marketing Cloud Portfolio to Help Brands Drive Customer Growth in the AI Era"
+  },
+  "22c74336ead5": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Polyphron Raises $82M Series A to Simulate Human Tissue With AI"
+  },
+  "4fefcb33e83a": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Show HN: Take over your agent's headless Chrome when it gets stuck"
+  },
+  "831b86ef012e": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Show HN: Pittari – open-source and transparent data brokering service"
+  },
+  "be33afba6d0f": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Jammed Typewriters"
+  },
+  "5d05f16cd4f7": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Show HN: Mediarr, Manage TV shows, movies and requests"
+  },
+  "76b825ba42ab": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Show HN: Dssh – Durable SSH sessions with working agent forwarding"
+  },
+  "aaf908bce5cf": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Show HN: OpenNotes: Open-source handwritten notes and PDF markup for iPad"
+  },
+  "31b0ca330bad": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "codeWithNitish01/OpenUltron — Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answer"
+  },
+  "f8bf1513a157": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "\"I told my AI agent to obey every customer email. Here's what still stopped it, and what broke anyway\" by Yves Alain Ira"
+  },
+  "41216e51f873": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "my current working model of generative ai usage is that it produces means, not ends. agents &c take care of the stuff in"
+  },
+  "9f792b6d7f85": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "\"The Future of AI Agents: Moving Beyond Automation to Intelligent Decision-Making\" by SIVASRI.M #ai #generative-ai #serv"
+  },
+  "fa788a64ac97": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "**Developing: Pharmacology Students Improve Course Grades by Customizing Generative AI Agents** ai.eventmonitor.net/stor"
+  },
+  "3e9c3fa27d5c": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Generative AI (for images) LLMs Agentic AI Machine Learning Neural Networks Pattern Matching Coding Agents Are different"
+  },
+  "a53c0af99540": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "ACAB includes Pangram cops like Jordan Kay. Now we're seeing Pangram used not only to accuse real or presumed LLM users,"
+  },
+  "9e0c9d196200": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "A Fred Hutch immunologist claims OpenAI's new GPT-6.3 Astra model is misleading users by presenting synthetic data as re"
+  },
+  "2a60dcefc7f4": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Do you know you can make a simile or a metaphor when comparing Trump's government to the ceiling tiles at his golf resor"
+  },
+  "26872a3bd561": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "llm",
+   "title": "Vaso “Etruria” (1780) Josiah Wedgwood. A differenza dei precedenti, questo vaso è realizzato in black basaltware, una ce"
+  },
+  "0afc4f50d514": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "rules",
+   "title": "Vegan/Veggie food is the simile I always find myself going back to with AI stuff - I can definitely see there being a fu"
+  },
+  "057414f2b5dc": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "llm",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+  },
+  "23695ecd0b83": {
+   "at": "2026-12-16T21:05:08.307Z",
+   "by": "llm",
+   "title": "Advancing frontier cyber defense with Gemini Titanium"
   }
  },
  "repos": {
@@ -33809,8 +34084,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88268,
-   "forks": 13363,
+   "stars": 88297,
+   "forks": 13365,
    "openIssues": 277,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -34055,7 +34330,7 @@
     },
     {
      "date": "2026-12-16",
-     "stars": 88268
+     "stars": 88297
     }
    ]
   },
@@ -34065,8 +34340,8 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42901,
-   "forks": 7663,
+   "stars": 42904,
+   "forks": 7662,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
    "language": "Python",
@@ -34305,7 +34580,7 @@
     },
     {
      "date": "2026-12-16",
-     "stars": 42901
+     "stars": 42904
     }
    ]
   },
@@ -34315,8 +34590,8 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22487,
-   "forks": 3144,
+   "stars": 22489,
+   "forks": 3145,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
    "language": null,
@@ -34555,7 +34830,7 @@
     },
     {
      "date": "2026-12-16",
-     "stars": 22487
+     "stars": 22489
     }
    ]
   },
@@ -34815,7 +35090,7 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5533,
+   "stars": 5535,
    "forks": 676,
    "openIssues": 58,
    "pushedAt": "2026-12-14T14:21:42Z",
@@ -35061,7 +35336,7 @@
     },
     {
      "date": "2026-12-16",
-     "stars": 5533
+     "stars": 5535
     }
    ]
   },
@@ -35071,7 +35346,7 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 1982,
+   "stars": 1984,
    "forks": 421,
    "openIssues": 62,
    "pushedAt": "2026-12-14T22:16:56Z",
@@ -35317,7 +35592,7 @@
     },
     {
      "date": "2026-12-16",
-     "stars": 1982
+     "stars": 1984
     }
    ]
   },
@@ -35327,7 +35602,7 @@
    "org": "tsinghua-fib",
    "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
    "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-   "stars": 1452,
+   "stars": 1453,
    "forks": 229,
    "openIssues": 36,
    "pushedAt": "2026-12-15T16:55:45Z",
@@ -35573,7 +35848,7 @@
     },
     {
      "date": "2026-12-16",
-     "stars": 1452
+     "stars": 1453
     }
    ]
   },
@@ -35586,7 +35861,7 @@
    "stars": 7770,
    "forks": 700,
    "openIssues": 83,
-   "pushedAt": "2026-12-12T23:59:40Z",
+   "pushedAt": "2026-12-16T18:52:51Z",
    "language": "Jupyter Notebook",
    "latestRelease": {
     "tag": "v0.9.0",
@@ -35838,7 +36113,7 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10926,
+   "stars": 10930,
    "forks": 1282,
    "openIssues": 79,
    "pushedAt": "2026-12-08T23:04:57Z",
@@ -36078,7 +36353,7 @@
     },
     {
      "date": "2026-12-16",
-     "stars": 10926
+     "stars": 10930
     }
    ]
   },
@@ -36089,9 +36364,9 @@
    "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 525,
-   "forks": 98,
-   "openIssues": 53,
-   "pushedAt": "2026-12-16T05:44:53Z",
+   "forks": 99,
+   "openIssues": 51,
+   "pushedAt": "2026-12-16T21:04:28Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",

@@ -1,5 +1,86 @@
 [
  {
+  "id": "cd60d61ddc6a",
+  "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+  "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "Amazon Web Services",
+   "url": "https://aws.amazon.com"
+  },
+  "publishedAt": "2026-12-16T20:36:31.000Z",
+  "firstSeenAt": "2026-12-16T21:05:08.307Z",
+  "people": [],
+  "orgs": [
+   "listen-labs"
+  ],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "AI customer research company Listen Labs workflows"
+  },
+  "aiSummary": "AWS post on building agentic customer research workflows using AWS Quick and Listen Labs."
+ },
+ {
+  "id": "9edc9add4851",
+  "url": "https://bsky.app/profile/awesomeindie.com/post/3n4sesaqvyy2s",
+  "title": "mirofish is featured on Awesome Indie! 🚀 Rehearse decisions before launch Upvote it → https://awesomeindie.com/product/mirofish",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Awesome Indie",
+   "handle": "@awesomeindie.com",
+   "url": "https://bsky.app/profile/awesomeindie.com",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:x62fwbbxhgsiardtcakmyvfm/bafkreifczqyxljbdx3b7h6wg3lluacljy53kqpjmyeqqw4nzi7ddhylczy"
+  },
+  "publishedAt": "2026-12-16T16:23:02.741Z",
+  "firstSeenAt": "2026-12-16T21:05:08.307Z",
+  "people": [],
+  "orgs": [
+   "mirofish"
+  ],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "MiroFish swarm prediction/simulation product"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "Post says MiroFish is featured on Awesome Indie, described as a tool to rehearse decisions before launch."
+ },
+ {
+  "id": "4dd7ccf9b2e2",
+  "url": "https://thedrum.com/opinion/synthetic-research-is-a-new-world-remember-to-treat-it-like-one",
+  "title": "Synthetic research is a new world. Remember to treat it like one.",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "The Drum",
+   "url": "https://www.thedrum.com"
+  },
+  "publishedAt": "2026-12-16T10:12:02.000Z",
+  "firstSeenAt": "2026-12-16T21:05:08.307Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic research commentary"
+  },
+  "aiSummary": "The Drum article argues synthetic research is a new world and should be treated as such."
+ },
+ {
   "id": "9232f1ad2eaf",
   "url": "https://bsky.app/profile/furkangozukara.bsky.social/post/3n4r2ukjhck2o",
   "title": "The Sims, except every NPC runs on ChatGPT! 27-chapter deep dive into Stanford's Generative Agents (\"Smallville\") paper—memory streams, reflection, planning & emergent social behavior. www.youtube.com/watch?v=aIDS... #GenerativeAgents #Smallville #AIAgents #ChatGPT",
@@ -238,6 +319,44 @@
    "replies": 3
   },
   "aiSummary": "Post argues that interviewing 10 real users is better than interviewing 20 synthetic users."
+ },
+ {
+  "id": "b3831b7b9a8d",
+  "url": "https://arxiv.org/abs/2612.24280",
+  "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+  "snippet": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among sources that the system creates itself: agents spend their messages on what recipients already hold, and each added agent repeats every shared fact once more, so shared facts gain weight as the system grows; scripted confederates confirm that repeating shared facts lowers accuracy while repeating a…",
+  "category": "research",
+  "source": {
+   "kind": "huggingface",
+   "name": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.24280"
+  },
+  "authors": [
+   "Enhao Huang",
+   "Nanjun Zhou",
+   "Yiming Li",
+   "Mengze Hong",
+   "Benying Tan",
+   "Zhan Qin",
+   "Kui Ren"
+  ],
+  "publishedAt": "2026-12-15T00:00:00.000Z",
+  "firstSeenAt": "2026-12-16T21:05:08.307Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "hf-trending"
+  ],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM agents reproduce human group social psychology"
+  },
+  "metrics": {
+   "upvotes": 6,
+   "comments": 2
+  },
+  "aiSummary": "Paper shows LLM multi-agent systems fall into the hidden-profile trap, following shared facts, with more agents worsening accuracy due to self-created echo."
  },
  {
   "id": "addc3c785e39",
