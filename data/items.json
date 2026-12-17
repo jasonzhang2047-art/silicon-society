@@ -1,5 +1,104 @@
 [
  {
+  "id": "a697bfc33c15",
+  "url": "https://bsky.app/profile/scholar42.bsky.social/post/3n4utvjetsr2n",
+  "title": "4/ DeepMimic built 20,000 synthetic respondents, meaning simulated people with generated life histories, and predicted Spain's July 2026 CIS consumer survey without its data. Mean error was 0.66 percentage points across 22 variables, the authors report.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "AI in Research",
+   "handle": "@scholar42.bsky.social",
+   "url": "https://bsky.app/profile/scholar42.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:lz4ta2l75t2otr42hwz5v6qe/bafkreib4gtxhjbirtnzwfshvpadpmbe5jq3ojihweigvr2ihjn3x6qsflu"
+  },
+  "publishedAt": "2026-12-17T15:58:36.859Z",
+  "firstSeenAt": "2026-12-17T17:56:17.481Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic respondents predicting survey results"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "DeepMimic built 20,000 synthetic respondents with generated life histories and predicted Spain's July 2026 CIS consumer survey with 0.66 point mean error across 22 variables."
+ },
+ {
+  "id": "fa2b98776193",
+  "url": "https://bsky.app/profile/rmkubinec.bsky.social/post/3n4uswyyc4223",
+  "title": "I think a lot of the silicon sampling problem boils down to Meng's big data paradox, i.e. having access to a large but biased dataset can actually produce more inferential errors than if you had much less data that was also less biased (in a nutshell). projecteuclid.org/journa…",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Robert (Bob) Kubinec",
+   "handle": "@rmkubinec.bsky.social",
+   "url": "https://bsky.app/profile/rmkubinec.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:u57ugmveenw2uu3ns7pbcj4d/bafkreihuo5vx73llehahhjvlfir6ujghqtfx4yiem37ferzf6bqg2sox6y"
+  },
+  "publishedAt": "2026-12-17T15:41:34.761Z",
+  "firstSeenAt": "2026-12-17T17:56:17.481Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Discusses silicon sampling methodology"
+  },
+  "metrics": {
+   "likes": 6,
+   "reposts": 2,
+   "replies": 1
+  },
+  "aiSummary": "Post argues the silicon sampling problem largely reflects Meng's big data paradox, where large biased datasets can produce more inferential errors than smaller less-biased data."
+ },
+ {
+  "id": "0884508ee82d",
+  "url": "https://bsky.app/profile/jamiecummins.bsky.social/post/3n4uqtv2wdc2j",
+  "title": "We offer a formal account of why this happens, and more generally how silicon sampling approaches can be better understood from standard psychometric accounts than through the idea of representing “a sample of participants”. Check out the preprint for more!",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Jamie Cummins",
+   "handle": "@jamiecummins.bsky.social",
+   "url": "https://bsky.app/profile/jamiecummins.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:iukzqhazgtp4mp2lfbitdtuz/bafkreibzcmn6zpzknojnzbso7hkbl5jd7amvlopivgffi5gv26jprsfjh4"
+  },
+  "publishedAt": "2026-12-17T15:04:00.485Z",
+  "firstSeenAt": "2026-12-17T17:56:17.481Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Silicon sampling theory preprint"
+  },
+  "metrics": {
+   "likes": 3,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "Authors promote a preprint giving a formal account of silicon sampling through standard psychometric accounts rather than as representing a sample of participants."
+ },
+ {
   "id": "cd60d61ddc6a",
   "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
