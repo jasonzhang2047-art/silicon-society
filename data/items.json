@@ -21,7 +21,8 @@
    "by": "llm",
    "reason": "AI customer research company Listen Labs workflows"
   },
-  "aiSummary": "AWS post on building agentic customer research workflows using AWS Quick and Listen Labs."
+  "aiSummary": "AWS post on building agentic customer research workflows using AWS Quick and Listen Labs.",
+  "metrics": {}
  },
  {
   "id": "9edc9add4851",
@@ -78,7 +79,8 @@
    "by": "llm",
    "reason": "Synthetic research commentary"
   },
-  "aiSummary": "The Drum article argues synthetic research is a new world and should be treated as such."
+  "aiSummary": "The Drum article argues synthetic research is a new world and should be treated as such.",
+  "metrics": {}
  },
  {
   "id": "9232f1ad2eaf",
@@ -353,8 +355,8 @@
    "reason": "LLM agents reproduce human group social psychology"
   },
   "metrics": {
-   "upvotes": 6,
-   "comments": 2
+   "upvotes": 7,
+   "comments": 4
   },
   "aiSummary": "Paper shows LLM multi-agent systems fall into the hidden-profile trap, following shared facts, with more agents worsening accuracy due to self-created echo."
  },
@@ -1350,6 +1352,38 @@
   },
   "metrics": {},
   "aiSummary": "Study using the DEBATE benchmark compares six prediction conditions to test whether explicit interaction rollout in LLM-agent social simulation adds predictive value for opinion change."
+ },
+ {
+  "id": "53603250d1ed",
+  "url": "https://arxiv.org/abs/2612.25095",
+  "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+  "snippet": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. On Russian claims, both a persona-prompted Gemma-4-31B base model and its low-rank adaptation (LoRA) refuted 59/60 myths but affirmed only 34/60 truths. A tagless checking instruction gave correct spoken stance on 120/120 Russian items for both, and on 119/120 and 120/120 English items for the base and adapter. On the BF16 base, replacing the last prompt position at every layer with the state from the checked version of the same claim yielded correct spoken stance on 120/120 Russian and 118/120…",
+  "category": "research",
+  "source": {
+   "kind": "huggingface",
+   "name": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.25095"
+  },
+  "authors": [
+   "Petr Shipitsin"
+  ],
+  "publishedAt": "2026-12-08T00:00:00.000Z",
+  "firstSeenAt": "2026-12-17T05:54:11.262Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "hf-trending"
+  ],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Studies fidelity failures of LLM persona simulation"
+  },
+  "metrics": {
+   "upvotes": 1,
+   "comments": 1
+  },
+  "aiSummary": "Paper finds skeptical LLM personas refute myths but often fail to affirm true claims, terming this Concession Aversion, and shows a checking instruction restores correct stance."
  },
  {
   "id": "9200a9cfa034",
