@@ -1,31 +1,30 @@
 {
- "lastRunAt": "2026-12-18T05:26:04.947Z",
- "nextRunAt": "2026-12-18T17:26:04.947Z",
- "durationMs": 86712,
+ "lastRunAt": "2026-12-18T17:43:20.788Z",
+ "nextRunAt": "2026-12-19T05:43:20.788Z",
+ "durationMs": 44460,
  "mode": "incremental",
- "since": "2026-12-13T17:56:17.481Z",
+ "since": "2026-12-14T05:26:04.947Z",
  "relevanceGate": "llm",
  "llm": {
   "requests": 1,
-  "inputTokens": 911,
-  "outputTokens": 336,
+  "inputTokens": 405,
+  "outputTokens": 260,
   "refusals": 0,
   "errors": 0,
   "model": "claude-opus-5-5"
  },
  "counts": {
-  "total": 490,
+  "total": 492,
   "added": 2,
-  "updated": 19,
-  "candidates": 417,
-  "rejectedThisRun": 42,
+  "updated": 21,
+  "candidates": 471,
+  "rejectedThisRun": 71,
   "addedByCategory": {
-   "research": 1,
-   "events": 1
+   "voices": 2
   },
   "totalByCategory": {
+   "voices": 125,
    "events": 8,
-   "voices": 123,
    "research": 212,
    "news": 96,
    "discussion": 9,
@@ -38,62 +37,63 @@
    "name": "arXiv",
    "ok": true,
    "fetched": 10,
-   "ms": 21897
+   "ms": 22119
   },
   {
    "name": "Hugging Face Daily Papers",
    "ok": true,
-   "fetched": 194,
-   "ms": 1665
+   "fetched": 234,
+   "ms": 1663
   },
   {
    "name": "Google News",
    "ok": true,
-   "fetched": 63,
-   "ms": 43550
+   "fetched": 69,
+   "ms": 40269
   },
   {
    "name": "GDELT",
-   "ok": true,
+   "ok": false,
    "fetched": 0,
-   "ms": 82230
+   "ms": 26306,
+   "error": "HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=(%22generative%20agents%22%20OR%20%22synthetic%20respondents%22%20OR%20%22synthetic%20users%22%20OR%20%22silicon%20sampling%22)%20sourcel"
   },
   {
    "name": "Hacker News",
    "ok": true,
-   "fetched": 30,
-   "ms": 3612
+   "fetched": 29,
+   "ms": 3886
   },
   {
    "name": "Reddit",
    "ok": false,
    "fetched": 0,
-   "ms": 68,
+   "ms": 206,
    "error": "HTTP 404 for https://www.reddit.com/r/MachineLearning+LocalLLaMA+artificial+singularity+compsci+datascience+agi+ArtificialInteligence+UXResearch+Marketresearch+socialscience+AskSocialScience+AgentBase"
   },
   {
    "name": "GitHub · tracked repos",
    "ok": true,
    "fetched": 0,
-   "ms": 8970
+   "ms": 10004
   },
   {
    "name": "GitHub · discovery",
    "ok": true,
    "fetched": 20,
-   "ms": 3596
+   "ms": 4859
   },
   {
    "name": "Bluesky · tracked accounts",
    "ok": true,
    "fetched": 0,
-   "ms": 4861
+   "ms": 5267
   },
   {
    "name": "Bluesky · search",
    "ok": true,
-   "fetched": 92,
-   "ms": 3785
+   "fetched": 102,
+   "ms": 4483
   },
   {
    "name": "X · tracked accounts & keywords",
@@ -106,19 +106,19 @@
    "name": "Official blogs",
    "ok": true,
    "fetched": 5,
-   "ms": 1004
+   "ms": 2753
   },
   {
    "name": "CoMSES Net events",
    "ok": true,
    "fetched": 2,
-   "ms": 934
+   "ms": 1549
   },
   {
    "name": "WikiCFP",
    "ok": true,
    "fetched": 8,
-   "ms": 1024
+   "ms": 1391
   }
  ]
 }

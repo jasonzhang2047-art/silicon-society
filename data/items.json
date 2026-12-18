@@ -1,5 +1,73 @@
 [
  {
+  "id": "6e3b2a8966c3",
+  "url": "https://bsky.app/profile/kwcollins.bsky.social/post/3n4xa5pp2vl26",
+  "title": "Prediction 2: \"Synthetic respondents will make a major impact on the survey industry in several ways, mostly for the worse but possibly with positive secondary effects.\" Specifically, I said there would be LLM powered fraud. And oh boy was that right: blog.fiftyplusone.news/p/…",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Kevin Collins",
+   "handle": "@kwcollins.bsky.social",
+   "url": "https://bsky.app/profile/kwcollins.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:l7dn34bre6lgyu3q4vkomw32/bafkreigx52q3pow3yeue5ruubjd2lpshjqckj7uiltus7ur7i56yo4jy6a"
+  },
+  "publishedAt": "2026-12-18T14:43:18.023Z",
+  "firstSeenAt": "2026-12-18T17:43:20.788Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic respondents' impact on survey industry"
+  },
+  "metrics": {
+   "likes": 1,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "Post revisits a prediction that synthetic respondents would impact the survey industry mostly negatively, noting LLM-powered survey fraud occurred as predicted."
+ },
+ {
+  "id": "63e2eaf86e32",
+  "url": "https://bsky.app/profile/mesmiettes.bsky.social/post/3n4wtezre322b",
+  "title": "Silicon samples nail the crowd's average, not the individuals in it. Prediction, yes. Representativeness, no. Personas described only by their pet and favorite breakfast predict almost as well #SiliconSampling #SyntheticPersonas www.alphaxiv.org/abs/2612.sil...",
+  "snippet": "Silicon Samples Are a Crowd of Prompts, Not a Sample of People. Large language models are increasingly used to simulate human respondents, with demographically diverse synthetic samples achieving high accuracy in predicting aggregate human behavior. Yet these...",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "mesmiettes.bsky.social",
+   "handle": "@mesmiettes.bsky.social",
+   "url": "https://bsky.app/profile/mesmiettes.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:djbpfcw2stq47e3xzbefyko3/bafkreiaotc3djnkq7rd23m5k33aa2s6frpdv26k4onfv6cldt4zadqb7x4"
+  },
+  "link": "https://www.alphaxiv.org/abs/2612.silicon-crowd",
+  "publishedAt": "2026-12-18T10:54:44.820Z",
+  "firstSeenAt": "2026-12-18T17:43:20.788Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 11,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of silicon sampling and synthetic personas"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post sharing a paper arguing LLM silicon samples predict aggregate human behavior but do not represent individuals, with minimally described personas predicting almost as well."
+ },
+ {
   "id": "10b28594a633",
   "url": "https://wikicfp.com/cfp/servlet/event.showcfp?eventid=204931",
   "title": "MuWeb 2027: Methods for Studying Multimodal Communication on the Web",
@@ -28,7 +96,8 @@
    "end": "2027-05-25",
    "location": "Singapore",
    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204931"
-  }
+  },
+  "metrics": {}
  },
  {
   "id": "a697bfc33c15",
@@ -123,7 +192,7 @@
    "reason": "Silicon sampling theory preprint"
   },
   "metrics": {
-   "likes": 9,
+   "likes": 10,
    "reposts": 0,
    "replies": 1
   },
@@ -159,7 +228,8 @@
    "by": "llm",
    "reason": "Validity of LLM persona behavioral simulation"
   },
-  "aiSummary": "Paper stress-tests an LLM persona simulator of ad click behavior against real Google Ads outcomes under temporal and product shifts, finding robustness under a four-month temporal shift."
+  "aiSummary": "Paper stress-tests an LLM persona simulator of ad click behavior against real Google Ads outcomes under temporal and product shifts, finding robustness under a four-month temporal shift.",
+  "metrics": {}
  },
  {
   "id": "cd60d61ddc6a",
