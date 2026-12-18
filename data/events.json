@@ -201,7 +201,7 @@
   "tags": [
    "cfp"
   ],
-  "upcoming": true
+  "upcoming": false
  },
  {
   "name": "The Silicon Sample Benchmark Results",
@@ -217,7 +217,7 @@
   },
   "verified": false,
   "tags": [],
-  "upcoming": true
+  "upcoming": false
  },
  {
   "name": "Generative Agent-Based Models: Simulating Quasi-Autonomous AI Agents",
@@ -298,6 +298,24 @@
    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
   },
   "verified": true,
+  "upcoming": true
+ },
+ {
+  "name": "MuWeb 2027 — Methods for Studying Multimodal Communication on the Web",
+  "kind": "call for papers",
+  "start": "2027-05-25",
+  "end": "2027-05-25",
+  "location": "Singapore",
+  "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204931",
+  "description": "Call for papers · Singapore",
+  "source": {
+   "name": "WikiCFP",
+   "url": "https://wikicfp.com/cfp/servlet/event.showcfp?eventid=204931"
+  },
+  "verified": false,
+  "tags": [
+   "cfp"
+  ],
   "upcoming": true
  },
  {

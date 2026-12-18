@@ -5,8 +5,8 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 88335,
-  "forks": 13376,
+  "stars": 88352,
+  "forks": 13377,
   "openIssues": 278,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
@@ -256,6 +256,10 @@
    {
     "date": "2026-12-17",
     "stars": 88335
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 88352
    }
   ]
  },
@@ -509,6 +513,10 @@
    },
    {
     "date": "2026-12-17",
+    "stars": 42907
+   },
+   {
+    "date": "2026-12-18",
     "stars": 42907
    }
   ]
@@ -764,6 +772,10 @@
    {
     "date": "2026-12-17",
     "stars": 22490
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 22490
    }
   ]
  },
@@ -773,7 +785,7 @@
   "org": "stanford-hci",
   "description": "",
   "url": "https://github.com/StanfordHCI/genagents",
-  "stars": 647,
+  "stars": 648,
   "forks": 169,
   "openIssues": 12,
   "pushedAt": "2024-11-18T14:36:12Z",
@@ -1018,6 +1030,10 @@
    {
     "date": "2026-12-17",
     "stars": 647
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 648
    }
   ]
  },
@@ -1278,6 +1294,10 @@
    {
     "date": "2026-12-17",
     "stars": 5539
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 5539
    }
   ]
  },
@@ -1287,7 +1307,7 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 1986,
+  "stars": 1987,
   "forks": 422,
   "openIssues": 62,
   "pushedAt": "2026-12-14T22:16:56Z",
@@ -1538,6 +1558,10 @@
    {
     "date": "2026-12-17",
     "stars": 1986
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 1987
    }
   ]
  },
@@ -1547,7 +1571,7 @@
   "org": "tsinghua-fib",
   "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
   "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-  "stars": 1456,
+  "stars": 1457,
   "forks": 230,
   "openIssues": 36,
   "pushedAt": "2026-12-15T16:55:45Z",
@@ -1798,6 +1822,10 @@
    {
     "date": "2026-12-17",
     "stars": 1456
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 1457
    }
   ]
  },
@@ -2058,6 +2086,10 @@
    {
     "date": "2026-12-17",
     "stars": 7776
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 7776
    }
   ]
  },
@@ -2067,7 +2099,7 @@
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
   "stars": 10933,
-  "forks": 1282,
+  "forks": 1283,
   "openIssues": 79,
   "pushedAt": "2026-12-08T23:04:57Z",
   "language": "TypeScript",
@@ -2311,6 +2343,10 @@
    {
     "date": "2026-12-17",
     "stars": 10933
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 10933
    }
   ]
  },
@@ -2322,8 +2358,8 @@
   "url": "https://github.com/expectedparrot/edsl",
   "stars": 526,
   "forks": 100,
-  "openIssues": 50,
-  "pushedAt": "2026-12-17T17:52:08Z",
+  "openIssues": 49,
+  "pushedAt": "2026-12-17T22:00:21Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -2570,6 +2606,10 @@
    },
    {
     "date": "2026-12-17",
+    "stars": 526
+   },
+   {
+    "date": "2026-12-18",
     "stars": 526
    }
   ]
@@ -2831,6 +2871,10 @@
    {
     "date": "2026-12-17",
     "stars": 353
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 353
    }
   ]
  },
@@ -3085,6 +3129,10 @@
    {
     "date": "2026-12-17",
     "stars": 254
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 254
    }
   ]
  },
@@ -3337,6 +3385,10 @@
    },
    {
     "date": "2026-12-17",
+    "stars": 1412
+   },
+   {
+    "date": "2026-12-18",
     "stars": 1412
    }
   ]
@@ -3597,6 +3649,10 @@
    {
     "date": "2026-12-17",
     "stars": 39
+   },
+   {
+    "date": "2026-12-18",
+    "stars": 39
    }
   ]
  },
@@ -3855,6 +3911,10 @@
    },
    {
     "date": "2026-12-17",
+    "stars": 5176
+   },
+   {
+    "date": "2026-12-18",
     "stars": 5176
    }
   ]

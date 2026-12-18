@@ -34560,6 +34560,216 @@
    "at": "2026-12-17T17:56:17.481Z",
    "by": "rules",
    "title": "Ranjun Peng, Xuan Xie, Zhijie Wang: ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems https://ar"
+  },
+  "1892be72d86e": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "AdMuse Video: A Video Agent for End-to-End Advertising Video Production"
+  },
+  "8be3536e6dc1": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents"
+  },
+  "5d8c0d463826": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "The Commercial Future of Large Language Models: Revenue Diversification through Advertising-Based Monetization"
+  },
+  "b53bed4f0644": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks"
+  },
+  "695c5ed7745b": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "PEAR-Go: Learning to Use Robots Efficiently"
+  },
+  "7b14e5a29422": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models"
+  },
+  "fa9133326294": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing"
+  },
+  "3af834264d33": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree"
+  },
+  "55459963f848": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling"
+  },
+  "54d3a5cbbb0e": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "EMCoP: Efficient Multi-Task Cooperative Perception"
+  },
+  "9372f5d1fcca": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards"
+  },
+  "8fe1125f1f95": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation"
+  },
+  "c9fcb2017395": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents"
+  },
+  "3087e8d7ad4e": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation"
+  },
+  "cf707ad56273": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It"
+  },
+  "5e9f88856733": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition"
+  },
+  "4724d75ce05f": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams"
+  },
+  "31f7b5dc0970": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization"
+  },
+  "7cbfbfed4d54": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Magnitude-preserving Discriminators Enable Efficient GANs"
+  },
+  "ba4052e27602": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles"
+  },
+  "917cf8471a21": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "llm",
+   "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design"
+  },
+  "95c5fc9f78b5": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Memory Enables Continual Improvement of Biomedical AI Agents"
+  },
+  "e7cc1fe6a478": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention"
+  },
+  "43798a79cc47": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels"
+  },
+  "faae519db27a": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry"
+  },
+  "eb8ca78e51d1": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "PMM: Physicalizing the Motion Manifold through Supervised Tracking"
+  },
+  "0e2ed01a0070": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Global AI Leaders Summit ’26: Turning Enterprise AI into Business Value"
+  },
+  "7f9ab9243296": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Execution wins enterprise AI: ServiceNow leadership predictions for 2027"
+  },
+  "70c55f48eb6a": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "High Bandwidth Memory (HBM) Market Industry Analysis [2036]"
+  },
+  "dcb0df69b762": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "llm",
+   "title": "Suzuki’s Tiny Jimny Gets an Even Tinier 3.7-MPH Electric Twin"
+  },
+  "1fabe4323691": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR"
+  },
+  "d299350480bd": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Halucination is still golden in SOTA LLMs"
+  },
+  "110baaca8486": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Show HN: Cateno – A minimal chain-reaction puzzle inspired by 2048 and Threes"
+  },
+  "070dbf83c45d": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words"
+  },
+  "222501605bfb": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Show HN: Remember Draw Something? I loved it, so I brought it back"
+  },
+  "bf1101cc505c": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Really?"
+  },
+  "3d058db43ab2": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Anthropic reveals trove of biological targets identified by AI www.axios.com/2026/12/17/a..."
+  },
+  "30144cc29d1f": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "\"Building Intelligent AI Agents with Amazon Bedrock AgentCore\" by Vankayala Saijyotsna #generative-ai #artificial-intell"
+  },
+  "e567db32cb7f": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Generative AI agents are making natural-language programming feel practical—and bringing old computer science questions "
+  },
+  "127b3b391ecc": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Property agents lose lucrative deals when follow-up systems are slow and fragmented. Transitioning from traditional manu"
+  },
+  "8f572c7e03a6": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "Anthropic launched Claude Conjectures on December 17, 2026, pairing an open catalog of 270 AI-identified biology hypothe"
+  },
+  "b5f8a36f55a2": {
+   "at": "2026-12-18T05:26:04.947Z",
+   "by": "rules",
+   "title": "New Post from Thumbtack Design: https://medium.com/thumbtack-design/what-synthetic-users-cant-tell-us-ab86ecf8fdd9?sourc"
   }
  },
  "repos": {
@@ -34569,8 +34779,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88335,
-   "forks": 13376,
+   "stars": 88352,
+   "forks": 13377,
    "openIssues": 278,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -34820,6 +35030,10 @@
     {
      "date": "2026-12-17",
      "stars": 88335
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 88352
     }
    ]
   },
@@ -35073,6 +35287,10 @@
     },
     {
      "date": "2026-12-17",
+     "stars": 42907
+    },
+    {
+     "date": "2026-12-18",
      "stars": 42907
     }
    ]
@@ -35328,6 +35546,10 @@
     {
      "date": "2026-12-17",
      "stars": 22490
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 22490
     }
    ]
   },
@@ -35337,7 +35559,7 @@
    "org": "stanford-hci",
    "description": "",
    "url": "https://github.com/StanfordHCI/genagents",
-   "stars": 647,
+   "stars": 648,
    "forks": 169,
    "openIssues": 12,
    "pushedAt": "2024-11-18T14:36:12Z",
@@ -35582,6 +35804,10 @@
     {
      "date": "2026-12-17",
      "stars": 647
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 648
     }
    ]
   },
@@ -35842,6 +36068,10 @@
     {
      "date": "2026-12-17",
      "stars": 5539
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 5539
     }
    ]
   },
@@ -35851,7 +36081,7 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 1986,
+   "stars": 1987,
    "forks": 422,
    "openIssues": 62,
    "pushedAt": "2026-12-14T22:16:56Z",
@@ -36102,6 +36332,10 @@
     {
      "date": "2026-12-17",
      "stars": 1986
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 1987
     }
    ]
   },
@@ -36111,7 +36345,7 @@
    "org": "tsinghua-fib",
    "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
    "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-   "stars": 1456,
+   "stars": 1457,
    "forks": 230,
    "openIssues": 36,
    "pushedAt": "2026-12-15T16:55:45Z",
@@ -36362,6 +36596,10 @@
     {
      "date": "2026-12-17",
      "stars": 1456
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 1457
     }
    ]
   },
@@ -36622,6 +36860,10 @@
     {
      "date": "2026-12-17",
      "stars": 7776
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 7776
     }
    ]
   },
@@ -36631,7 +36873,7 @@
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
    "stars": 10933,
-   "forks": 1282,
+   "forks": 1283,
    "openIssues": 79,
    "pushedAt": "2026-12-08T23:04:57Z",
    "language": "TypeScript",
@@ -36875,6 +37117,10 @@
     {
      "date": "2026-12-17",
      "stars": 10933
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 10933
     }
    ]
   },
@@ -36886,8 +37132,8 @@
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 526,
    "forks": 100,
-   "openIssues": 50,
-   "pushedAt": "2026-12-17T17:52:08Z",
+   "openIssues": 49,
+   "pushedAt": "2026-12-17T22:00:21Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -37134,6 +37380,10 @@
     },
     {
      "date": "2026-12-17",
+     "stars": 526
+    },
+    {
+     "date": "2026-12-18",
      "stars": 526
     }
    ]
@@ -37395,6 +37645,10 @@
     {
      "date": "2026-12-17",
      "stars": 353
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 353
     }
    ]
   },
@@ -37649,6 +37903,10 @@
     {
      "date": "2026-12-17",
      "stars": 254
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 254
     }
    ]
   },
@@ -37901,6 +38159,10 @@
     },
     {
      "date": "2026-12-17",
+     "stars": 1412
+    },
+    {
+     "date": "2026-12-18",
      "stars": 1412
     }
    ]
@@ -38161,6 +38423,10 @@
     {
      "date": "2026-12-17",
      "stars": 39
+    },
+    {
+     "date": "2026-12-18",
+     "stars": 39
     }
    ]
   },
@@ -38419,6 +38685,10 @@
     },
     {
      "date": "2026-12-17",
+     "stars": 5176
+    },
+    {
+     "date": "2026-12-18",
      "stars": 5176
     }
    ]

@@ -1,5 +1,36 @@
 [
  {
+  "id": "10b28594a633",
+  "url": "https://wikicfp.com/cfp/servlet/event.showcfp?eventid=204931",
+  "title": "MuWeb 2027: Methods for Studying Multimodal Communication on the Web",
+  "snippet": "Call for papers · Singapore",
+  "category": "events",
+  "source": {
+   "kind": "wikicfp",
+   "name": "WikiCFP",
+   "url": "http://www.wikicfp.com"
+  },
+  "publishedAt": "2026-12-18T05:26:04.947Z",
+  "firstSeenAt": "2026-12-18T05:26:04.947Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cfp"
+  ],
+  "score": 0,
+  "verdict": {
+   "by": "trusted",
+   "reason": "Multimodal web communication, not human simulation"
+  },
+  "event": {
+   "name": "MuWeb 2027 — Methods for Studying Multimodal Communication on the Web",
+   "start": "2027-05-25",
+   "end": "2027-05-25",
+   "location": "Singapore",
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204931"
+  }
+ },
+ {
   "id": "a697bfc33c15",
   "url": "https://bsky.app/profile/scholar42.bsky.social/post/3n4utvjetsr2n",
   "title": "4/ DeepMimic built 20,000 synthetic respondents, meaning simulated people with generated life histories, and predicted Spain's July 2026 CIS consumer survey without its data. Mean error was 0.66 percentage points across 22 variables, the authors report.",
@@ -59,7 +90,7 @@
    "reason": "Discusses silicon sampling methodology"
   },
   "metrics": {
-   "likes": 6,
+   "likes": 10,
    "reposts": 2,
    "replies": 1
   },
@@ -92,11 +123,43 @@
    "reason": "Silicon sampling theory preprint"
   },
   "metrics": {
-   "likes": 3,
+   "likes": 9,
    "reposts": 0,
    "replies": 1
   },
   "aiSummary": "Authors promote a preprint giving a formal account of silicon sampling through standard psychometric accounts rather than as representing a sample of participants."
+ },
+ {
+  "id": "a4b1c87ebdc5",
+  "url": "https://arxiv.org/abs/2612.27857",
+  "title": "When Can We Trust LLM Personas? Stress-Testing Behavioral Validity Beyond a Single Scenario",
+  "snippet": "Large language models (LLMs) are increasingly used to simulate persona-conditioned human behavior. However, whether behavioral fidelity observed in a single scenario transfers to new environments remains underexplored. We study this question in cold-start e-commerce advertising, using real Google Ads outcomes as ground truth for segment-level click behavior. Starting from a persona simulator developed on one product, we freeze its configuration and evaluate it under temporal and product shifts. Under a four-month temporal shift on the same product, the simulator remains relatively robust, achieving an MAE of 31.2, 53% lower than the best tested cold-start non-LLM baseline. In contrast, it…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Jiwoo Choi",
+   "In Ik Lee",
+   "Woo Sung Seo",
+   "Minho Lee",
+   "Yun Young Choi"
+  ],
+  "publishedAt": "2026-12-17T03:56:23.000Z",
+  "firstSeenAt": "2026-12-18T05:26:04.947Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.LG"
+  ],
+  "score": 4,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validity of LLM persona behavioral simulation"
+  },
+  "aiSummary": "Paper stress-tests an LLM persona simulator of ad click behavior against real Google Ads outcomes under temporal and product shifts, finding robustness under a four-month temporal shift."
  },
  {
   "id": "cd60d61ddc6a",
@@ -454,7 +517,7 @@
    "reason": "LLM agents reproduce human group social psychology"
   },
   "metrics": {
-   "upvotes": 7,
+   "upvotes": 8,
    "comments": 4
   },
   "aiSummary": "Paper shows LLM multi-agent systems fall into the hidden-profile trap, following shared facts, with more agents worsening accuracy due to self-created echo."
@@ -1480,7 +1543,7 @@
   },
   "metrics": {
    "upvotes": 1,
-   "comments": 1
+   "comments": 2
   },
   "aiSummary": "Paper finds skeptical LLM personas refute myths but often fail to affirm true claims, terming this Concession Aversion, and shows a checking instruction restores correct stance."
  },
