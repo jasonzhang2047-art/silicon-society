@@ -192,7 +192,7 @@
    "reason": "Silicon sampling theory preprint"
   },
   "metrics": {
-   "likes": 10,
+   "likes": 11,
    "reposts": 0,
    "replies": 1
   },
@@ -1613,7 +1613,7 @@
   },
   "metrics": {
    "upvotes": 1,
-   "comments": 2
+   "comments": 3
   },
   "aiSummary": "Paper finds skeptical LLM personas refute myths but often fail to affirm true claims, terming this Concession Aversion, and shows a checking instruction restores correct stance."
  },
