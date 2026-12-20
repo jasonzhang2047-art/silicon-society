@@ -35305,6 +35305,81 @@
    "at": "2026-12-19T17:07:18.592Z",
    "by": "llm",
    "title": "With real or with synthetic respondents?"
+  },
+  "c90a5b550054": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "Australian insight consultancy Kyrosight launches"
+  },
+  "8b08712426ee": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "llm",
+   "title": "Deloitte India Digital Twin Targets ₹100Cr+ AI Factories"
+  },
+  "697ba680cde5": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "Synopsys to Showcase AI-Powered Engineering Advancements at CES 2027"
+  },
+  "5825c1580144": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "AI doctor twins: How digital replicas could reshape pharmaceutical market research worldwide and healthcare"
+  },
+  "73a21a9716c9": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "Preet Sahil Singh - Founder and CEO, imagine.io"
+  },
+  "a0798ab181c6": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "llm",
+   "title": "Senior Sales Enablement Manager - Listen Labs"
+  },
+  "2ef4f8370346": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded"
+  },
+  "6b68b8662e41": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "StanislavV01/pdfctx — Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as Page"
+  },
+  "52d5e7d47a4f": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "llm",
+   "title": "Some stats: 1) at Psych Inquiry I made 250+ decisions the last 2 years; just me editing; 2) at PNAS \"rejection rate\" for"
+  },
+  "0faf2a2f6d48": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "Want to get started with Generative AI and AI Agents? I recently completed a beginner-friendly Microsoft Learn module co"
+  },
+  "64a93f5a07ed": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "(And YEAH, it can interface with AI agents, but it doesn't seem to have generative AI features built in, so it's already"
+  },
+  "641895e8a636": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "\"Bedrock is not one thing — it's four tools sharing one door\" by Satyam Raj #amazon-bedrock #generative-ai #machine-lear"
+  },
+  "ff6d15d3db4e": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "Anthropic reveals trove of biological targets identified by AI It's using Claude agents to show how generative AI could "
+  },
+  "615b40b02761": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "www.axios.com/2026/12/17/a... I'm sure nothing can go wrong with that. I mean the bleach in my soup was great. The cyani"
+  },
+  "dc9ef854ca45": {
+   "at": "2026-12-20T05:03:11.687Z",
+   "by": "rules",
+   "title": "Seven Free AI Courses Turn Agentic Coding and MCP Into a One-Week Security Sprint + Video Introduction: A curated seven-"
   }
  },
  "repos": {
@@ -35314,9 +35389,9 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88435,
-   "forks": 13392,
-   "openIssues": 278,
+   "stars": 88473,
+   "forks": 13404,
+   "openIssues": 279,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
    "latestRelease": {
@@ -35573,6 +35648,10 @@
     {
      "date": "2026-12-19",
      "stars": 88435
+    },
+    {
+     "date": "2026-12-20",
+     "stars": 88473
     }
    ]
   },
@@ -35834,6 +35913,10 @@
     },
     {
      "date": "2026-12-19",
+     "stars": 42903
+    },
+    {
+     "date": "2026-12-20",
      "stars": 42903
     }
    ]
@@ -36097,6 +36180,10 @@
     {
      "date": "2026-12-19",
      "stars": 22496
+    },
+    {
+     "date": "2026-12-20",
+     "stars": 22496
     }
    ]
   },
@@ -36358,6 +36445,10 @@
     },
     {
      "date": "2026-12-19",
+     "stars": 649
+    },
+    {
+     "date": "2026-12-20",
      "stars": 649
     }
    ]
@@ -36627,6 +36718,10 @@
     {
      "date": "2026-12-19",
      "stars": 5543
+    },
+    {
+     "date": "2026-12-20",
+     "stars": 5543
     }
    ]
   },
@@ -36636,9 +36731,9 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 1992,
-   "forks": 427,
-   "openIssues": 71,
+   "stars": 1995,
+   "forks": 429,
+   "openIssues": 72,
    "pushedAt": "2026-12-18T18:31:37Z",
    "language": "Python",
    "latestRelease": {
@@ -36895,6 +36990,10 @@
     {
      "date": "2026-12-19",
      "stars": 1992
+    },
+    {
+     "date": "2026-12-20",
+     "stars": 1995
     }
    ]
   },
@@ -37162,6 +37261,10 @@
     },
     {
      "date": "2026-12-19",
+     "stars": 1460
+    },
+    {
+     "date": "2026-12-20",
      "stars": 1460
     }
    ]
@@ -37431,6 +37534,10 @@
     {
      "date": "2026-12-19",
      "stars": 7781
+    },
+    {
+     "date": "2026-12-20",
+     "stars": 7781
     }
    ]
   },
@@ -37439,9 +37546,9 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10942,
-   "forks": 1283,
-   "openIssues": 80,
+   "stars": 10949,
+   "forks": 1284,
+   "openIssues": 81,
    "pushedAt": "2026-12-08T23:04:57Z",
    "language": "TypeScript",
    "history": [
@@ -37692,6 +37799,10 @@
     {
      "date": "2026-12-19",
      "stars": 10942
+    },
+    {
+     "date": "2026-12-20",
+     "stars": 10949
     }
    ]
   },
@@ -37703,8 +37814,8 @@
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 526,
    "forks": 99,
-   "openIssues": 61,
-   "pushedAt": "2026-12-19T14:07:30Z",
+   "openIssues": 63,
+   "pushedAt": "2026-12-19T22:09:15Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -37959,6 +38070,10 @@
     },
     {
      "date": "2026-12-19",
+     "stars": 526
+    },
+    {
+     "date": "2026-12-20",
      "stars": 526
     }
    ]
@@ -38228,6 +38343,10 @@
     {
      "date": "2026-12-19",
      "stars": 353
+    },
+    {
+     "date": "2026-12-20",
+     "stars": 353
     }
    ]
   },
@@ -38490,6 +38609,10 @@
     {
      "date": "2026-12-19",
      "stars": 254
+    },
+    {
+     "date": "2026-12-20",
+     "stars": 254
     }
    ]
   },
@@ -38499,7 +38622,7 @@
    "description": "",
    "url": "https://github.com/altera-al/project-sid",
    "stars": 1412,
-   "forks": 58,
+   "forks": 57,
    "openIssues": 6,
    "pushedAt": "2024-11-04T16:24:29Z",
    "language": null,
@@ -38750,6 +38873,10 @@
     },
     {
      "date": "2026-12-19",
+     "stars": 1412
+    },
+    {
+     "date": "2026-12-20",
      "stars": 1412
     }
    ]
@@ -39018,6 +39145,10 @@
     {
      "date": "2026-12-19",
      "stars": 39
+    },
+    {
+     "date": "2026-12-20",
+     "stars": 39
     }
    ]
   },
@@ -39026,7 +39157,7 @@
    "label": "Multi-agent simulation framework",
    "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
    "url": "https://github.com/OpenBMB/AgentVerse",
-   "stars": 5177,
+   "stars": 5178,
    "forks": 522,
    "openIssues": 41,
    "pushedAt": "2024-09-09T05:47:44Z",
@@ -39285,6 +39416,10 @@
     {
      "date": "2026-12-19",
      "stars": 5177
+    },
+    {
+     "date": "2026-12-20",
+     "stars": 5178
     }
    ]
   }
