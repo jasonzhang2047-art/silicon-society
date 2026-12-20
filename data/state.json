@@ -35380,6 +35380,66 @@
    "at": "2026-12-20T05:03:11.687Z",
    "by": "rules",
    "title": "Seven Free AI Courses Turn Agentic Coding and MCP Into a One-Week Security Sprint + Video Introduction: A curated seven-"
+  },
+  "3d8e15d45df5": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "rules",
+   "title": "AppLovin submits $1.5bn Criteo offer"
+  },
+  "0486dc6673b1": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "rules",
+   "title": "Teradyne Robotics opens Bengaluru R&D hub, bringing its robotics and AI technology closer to customers and partners in I"
+  },
+  "c1f7ef91c4ae": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "rules",
+   "title": "'Unraveling around the world': How Gen Z is blowing up what it means to belong to a generation"
+  },
+  "edaba2a5f5c2": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "rules",
+   "title": "Show HN: AIShA – plain English to shell commands"
+  },
+  "7a3ecf06e111": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "rules",
+   "title": "There is no way to fix that at this point. Such pretrained knowledge is now baked into every model, closed and open sour"
+  },
+  "0d548e557328": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "rules",
+   "title": "\"Your AI Agent Passed the Test. Why Does It Fail in Production?\" by Hariharan #ai-agents #amazon-bedrock #generative-ai "
+  },
+  "3ed0f822c308": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "rules",
+   "title": "Where using generative AI for offensive security falls into the bad territory is when you run hundreds of agents without"
+  },
+  "8714ae4dfef2": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "rules",
+   "title": "Coming back to their probabilistic nature: Generative AI will occasionally result in very surprising output. Leaving a l"
+  },
+  "7e81d48400c5": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "llm",
+   "title": "Generative agents break production when returning unverified text. Programmatic inference compiles user prompts directly"
+  },
+  "a210bd5cc285": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "rules",
+   "title": "there is also a lack of industry consistency on what constitutes 'generative' vs 'assistive' AI use, not helped by the i"
+  },
+  "e02b0e44e891": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "rules",
+   "title": "✍️ Is Grammarly still worth paying for? 🌐 It works almost everywhere you type: browsers, Office, Google Docs. 🤔 But ch"
+  },
+  "c086cbba787f": {
+   "at": "2026-12-20T17:21:01.440Z",
+   "by": "llm",
+   "title": "If you don’t own your digital twin, you don’t control it. Some platforms claim ownership over anything you create, inclu"
   }
  },
  "repos": {
@@ -35389,9 +35449,9 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88473,
-   "forks": 13404,
-   "openIssues": 279,
+   "stars": 88499,
+   "forks": 13403,
+   "openIssues": 280,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
    "latestRelease": {
@@ -35651,7 +35711,7 @@
     },
     {
      "date": "2026-12-20",
-     "stars": 88473
+     "stars": 88499
     }
    ]
   },
@@ -35661,7 +35721,7 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42903,
+   "stars": 42905,
    "forks": 7655,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
@@ -35917,7 +35977,7 @@
     },
     {
      "date": "2026-12-20",
-     "stars": 42903
+     "stars": 42905
     }
    ]
   },
@@ -35927,7 +35987,7 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22496,
+   "stars": 22497,
    "forks": 3144,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
@@ -36183,7 +36243,7 @@
     },
     {
      "date": "2026-12-20",
-     "stars": 22496
+     "stars": 22497
     }
    ]
   },
@@ -36459,8 +36519,8 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5543,
-   "forks": 678,
+   "stars": 5548,
+   "forks": 679,
    "openIssues": 61,
    "pushedAt": "2026-12-14T14:21:42Z",
    "language": "Python",
@@ -36721,7 +36781,7 @@
     },
     {
      "date": "2026-12-20",
-     "stars": 5543
+     "stars": 5548
     }
    ]
   },
@@ -36731,9 +36791,9 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 1995,
-   "forks": 429,
-   "openIssues": 72,
+   "stars": 1999,
+   "forks": 430,
+   "openIssues": 73,
    "pushedAt": "2026-12-18T18:31:37Z",
    "language": "Python",
    "latestRelease": {
@@ -36993,7 +37053,7 @@
     },
     {
      "date": "2026-12-20",
-     "stars": 1995
+     "stars": 1999
     }
    ]
   },
@@ -37275,7 +37335,7 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7781,
+   "stars": 7784,
    "forks": 700,
    "openIssues": 83,
    "pushedAt": "2026-12-16T18:52:51Z",
@@ -37537,7 +37597,7 @@
     },
     {
      "date": "2026-12-20",
-     "stars": 7781
+     "stars": 7784
     }
    ]
   },
@@ -37546,8 +37606,8 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10949,
-   "forks": 1284,
+   "stars": 10951,
+   "forks": 1285,
    "openIssues": 81,
    "pushedAt": "2026-12-08T23:04:57Z",
    "language": "TypeScript",
@@ -37802,7 +37862,7 @@
     },
     {
      "date": "2026-12-20",
-     "stars": 10949
+     "stars": 10951
     }
    ]
   },
@@ -37814,8 +37874,8 @@
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 526,
    "forks": 99,
-   "openIssues": 63,
-   "pushedAt": "2026-12-19T22:09:15Z",
+   "openIssues": 68,
+   "pushedAt": "2026-12-20T17:20:25Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
