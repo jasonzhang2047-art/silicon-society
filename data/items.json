@@ -1,5 +1,36 @@
 [
  {
+  "id": "775e438f6d68",
+  "url": "https://app.dealroom.co/news/note/brazil-s-galaxies-raises-4-05m-seed-to-test-ads-on-synthetic-consumers",
+  "title": "Brazil's Galaxies raises $4.05M seed to test ads on synthetic consumers",
+  "category": "funding",
+  "source": {
+   "kind": "news",
+   "name": "Dealroom",
+   "url": "https://app.dealroom.co"
+  },
+  "publishedAt": "2026-12-21T13:47:34.000Z",
+  "firstSeenAt": "2026-12-21T21:04:35.892Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Funding for synthetic consumer simulation startup"
+  },
+  "aiSummary": "Brazil's Galaxies raised a $4.05M seed round to test ads on synthetic consumers.",
+  "deal": {
+   "company": "Galaxies",
+   "round": "Seed",
+   "amountText": "$4.05M",
+   "amountUsd": 4050000,
+   "lead": [],
+   "participants": [],
+   "auto": true
+  }
+ },
+ {
   "id": "dcb8d2e30a1a",
   "url": "https://arxiv.org/abs/2612.31127",
   "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
@@ -29,7 +60,8 @@
    "by": "llm",
    "reason": "LLM opinion prediction for social simulation"
   },
-  "aiSummary": "CulturalSynth combines cultural knowledge distillation and preference-guided rationale synthesis to improve LLM prediction of cross-cultural opinion distributions in non-WEIRD countries."
+  "aiSummary": "CulturalSynth combines cultural knowledge distillation and preference-guided rationale synthesis to improve LLM prediction of cross-cultural opinion distributions in non-WEIRD countries.",
+  "metrics": {}
  },
  {
   "id": "6e3b2a8966c3",
@@ -205,7 +237,8 @@
    "by": "llm",
    "reason": "LLM agents simulating individuals in organizations"
   },
-  "aiSummary": "Parallax is a framework using LLM agent simulations of hybrid social settings to study organizational interventions, replaying each intervention across many simulated worlds."
+  "aiSummary": "Parallax is a framework using LLM agent simulations of hybrid social settings to study organizational interventions, replaying each intervention across many simulated worlds.",
+  "metrics": {}
  },
  {
   "id": "10b28594a633",
@@ -268,7 +301,8 @@
    "by": "llm",
    "reason": "Persona induction for LLM user simulation"
   },
-  "aiSummary": "Paper studies inducing personas from users' behavioural history for LLM silicon-sample user simulation, deriving a finite-sample bound on prediction error under an invariance assumption."
+  "aiSummary": "Paper studies inducing personas from users' behavioural history for LLM silicon-sample user simulation, deriving a finite-sample bound on prediction error under an invariance assumption.",
+  "metrics": {}
  },
  {
   "id": "a697bfc33c15",

@@ -1,5 +1,22 @@
 [
  {
+  "company": "Galaxies",
+  "round": "Seed",
+  "amountUsd": 4050000,
+  "amountText": "$4.05M",
+  "lead": [],
+  "participants": [],
+  "date": "2026-12-21",
+  "datePrecision": "day",
+  "source": {
+   "name": "Dealroom",
+   "url": "https://app.dealroom.co/news/note/brazil-s-galaxies-raises-4-05m-seed-to-test-ads-on-synthetic-consumers"
+  },
+  "headline": "Brazil's Galaxies raises $4.05M seed to test ads on synthetic consumers",
+  "verified": false,
+  "coverage": []
+ },
+ {
   "company": "Outset",
   "round": null,
   "amountUsd": 80000000,

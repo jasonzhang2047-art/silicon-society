@@ -1,98 +1,99 @@
 {
- "lastRunAt": "2026-12-21T05:42:36.383Z",
- "nextRunAt": "2026-12-21T17:42:36.383Z",
- "durationMs": 64161,
+ "lastRunAt": "2026-12-21T21:04:35.892Z",
+ "nextRunAt": "2026-12-22T09:04:35.892Z",
+ "durationMs": 47450,
  "mode": "incremental",
- "since": "2026-12-16T17:21:01.440Z",
+ "since": "2026-12-17T05:42:36.383Z",
  "relevanceGate": "llm",
  "llm": {
   "requests": 1,
-  "inputTokens": 1844,
-  "outputTokens": 710,
+  "inputTokens": 1173,
+  "outputTokens": 434,
   "refusals": 0,
   "errors": 0,
   "model": "claude-opus-5-5"
  },
  "counts": {
-  "total": 497,
-  "added": 5,
-  "updated": 10,
-  "candidates": 289,
-  "rejectedThisRun": 21,
+  "total": 498,
+  "added": 1,
+  "updated": 13,
+  "candidates": 327,
+  "rejectedThisRun": 56,
   "addedByCategory": {
-   "research": 5
+   "funding": 1
   },
   "totalByCategory": {
+   "funding": 29,
    "research": 217,
    "voices": 125,
    "events": 8,
    "news": 96,
    "discussion": 9,
-   "code": 14,
-   "funding": 28
+   "code": 14
   }
  },
  "sources": [
   {
    "name": "arXiv",
    "ok": true,
-   "fetched": 11,
-   "ms": 21968
+   "fetched": 9,
+   "ms": 22084
   },
   {
    "name": "Hugging Face Daily Papers",
    "ok": true,
-   "fetched": 113,
-   "ms": 1690
+   "fetched": 139,
+   "ms": 1738
   },
   {
    "name": "Google News",
    "ok": true,
-   "fetched": 32,
-   "ms": 40220
+   "fetched": 44,
+   "ms": 40257
   },
   {
    "name": "GDELT",
-   "ok": true,
+   "ok": false,
    "fetched": 0,
-   "ms": 57318
+   "ms": 24629,
+   "error": "fetch failed"
   },
   {
    "name": "Hacker News",
    "ok": true,
-   "fetched": 25,
-   "ms": 3515
+   "fetched": 26,
+   "ms": 3929
   },
   {
    "name": "Reddit",
    "ok": false,
    "fetched": 0,
-   "ms": 116,
+   "ms": 234,
    "error": "HTTP 404 for https://www.reddit.com/r/MachineLearning+LocalLLaMA+artificial+singularity+compsci+datascience+agi+ArtificialInteligence+UXResearch+Marketresearch+socialscience+AskSocialScience+AgentBase"
   },
   {
    "name": "GitHub · tracked repos",
    "ok": true,
    "fetched": 0,
-   "ms": 9156
+   "ms": 12920
   },
   {
    "name": "GitHub · discovery",
    "ok": true,
    "fetched": 20,
-   "ms": 3282
+   "ms": 5033
   },
   {
    "name": "Bluesky · tracked accounts",
    "ok": true,
    "fetched": 1,
-   "ms": 4858
+   "ms": 5418
   },
   {
    "name": "Bluesky · search",
    "ok": true,
-   "fetched": 81,
-   "ms": 3994
+   "fetched": 83,
+   "ms": 4399
   },
   {
    "name": "X · tracked accounts & keywords",
@@ -104,20 +105,20 @@
   {
    "name": "Official blogs",
    "ok": true,
-   "fetched": 1,
-   "ms": 1460
+   "fetched": 0,
+   "ms": 2189
   },
   {
    "name": "CoMSES Net events",
    "ok": true,
    "fetched": 2,
-   "ms": 1251
+   "ms": 1232
   },
   {
    "name": "WikiCFP",
    "ok": true,
    "fetched": 8,
-   "ms": 914
+   "ms": 1273
   }
  ]
 }
