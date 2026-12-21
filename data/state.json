@@ -35440,6 +35440,111 @@
    "at": "2026-12-20T17:21:01.440Z",
    "by": "llm",
    "title": "If you don’t own your digital twin, you don’t control it. Some platforms claim ownership over anything you create, inclu"
+  },
+  "abe97a93e4b2": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptatio"
+  },
+  "daaf89ce509c": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents"
+  },
+  "1ed914209eeb": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics"
+  },
+  "72ccbe884607": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training"
+  },
+  "891f2f8bfc83": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture"
+  },
+  "447888a22326": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space"
+  },
+  "6e483526f160": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents"
+  },
+  "52f7ec8a281f": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents"
+  },
+  "3e357098fa94": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication"
+  },
+  "64c45c94d519": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "Rede: AI for Strategic Judgment, Launches in Canada"
+  },
+  "b7f85d6e23d0": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "Teradyne Robotics Opens Bengaluru R&D Center for Robotics and AI in India"
+  },
+  "f8d6e5dae974": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "DALPHA Raises KRW 47B Series A, Bringing Total Funding to KRW 60.3B"
+  },
+  "631fd3aec09b": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "The Malware Iran Used to Hack US Water Utilities Was Likely AI-Coded"
+  },
+  "0e34f6c3c447": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "I though AI could build anything and I was happy to be wrong"
+  },
+  "ad5490fa8dbc": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier "
+  },
+  "47a9a5887170": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "5 Email Marketing Shifts in 2026 & Trust in 2027 Email marketing moved faster in 2026 than ever before. As generative AI"
+  },
+  "001ae427b154": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "Uh, since apparently this is NOT clear, at least, not to generative AI agents/bots/Bing's AI search, I need to note that"
+  },
+  "6fa39defbe67": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "www.wired.com/story/here-c..."
+  },
+  "322c20da9b3b": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "llm",
+   "title": "crank opinions: -everyone should pack slippers for hotel rooms -it is fine not to tan on a beach vacation -buying in bul"
+  },
+  "9880db85511e": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "Yes, you figured it out, it’s an em-dash and simile counting machine. If the sum > 1 it is declared 100% AI."
+  },
+  "1c6c9886aff6": {
+   "at": "2026-12-21T05:42:36.383Z",
+   "by": "rules",
+   "title": "Google Research's Model Specializer, an agentic fine-tuning system, improved held-out scores in 76% of 50 benchmark runs"
   }
  },
  "repos": {
@@ -35449,8 +35554,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88499,
-   "forks": 13403,
+   "stars": 88531,
+   "forks": 13408,
    "openIssues": 280,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -35712,6 +35817,10 @@
     {
      "date": "2026-12-20",
      "stars": 88499
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 88531
     }
    ]
   },
@@ -35721,7 +35830,7 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42905,
+   "stars": 42904,
    "forks": 7655,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
@@ -35978,6 +36087,10 @@
     {
      "date": "2026-12-20",
      "stars": 42905
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 42904
     }
    ]
   },
@@ -35987,7 +36100,7 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22497,
+   "stars": 22498,
    "forks": 3144,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
@@ -36244,6 +36357,10 @@
     {
      "date": "2026-12-20",
      "stars": 22497
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 22498
     }
    ]
   },
@@ -36253,7 +36370,7 @@
    "org": "stanford-hci",
    "description": "",
    "url": "https://github.com/StanfordHCI/genagents",
-   "stars": 649,
+   "stars": 650,
    "forks": 169,
    "openIssues": 12,
    "pushedAt": "2024-11-18T14:36:12Z",
@@ -36510,6 +36627,10 @@
     {
      "date": "2026-12-20",
      "stars": 649
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 650
     }
    ]
   },
@@ -36782,6 +36903,10 @@
     {
      "date": "2026-12-20",
      "stars": 5548
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 5548
     }
    ]
   },
@@ -36791,9 +36916,9 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 1999,
+   "stars": 2000,
    "forks": 430,
-   "openIssues": 73,
+   "openIssues": 74,
    "pushedAt": "2026-12-18T18:31:37Z",
    "language": "Python",
    "latestRelease": {
@@ -37054,6 +37179,10 @@
     {
      "date": "2026-12-20",
      "stars": 1999
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 2000
     }
    ]
   },
@@ -37326,6 +37455,10 @@
     {
      "date": "2026-12-20",
      "stars": 1460
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 1460
     }
    ]
   },
@@ -37335,7 +37468,7 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7784,
+   "stars": 7785,
    "forks": 700,
    "openIssues": 83,
    "pushedAt": "2026-12-16T18:52:51Z",
@@ -37598,6 +37731,10 @@
     {
      "date": "2026-12-20",
      "stars": 7784
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 7785
     }
    ]
   },
@@ -37606,7 +37743,7 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10951,
+   "stars": 10955,
    "forks": 1285,
    "openIssues": 81,
    "pushedAt": "2026-12-08T23:04:57Z",
@@ -37863,6 +38000,10 @@
     {
      "date": "2026-12-20",
      "stars": 10951
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 10955
     }
    ]
   },
@@ -37875,7 +38016,7 @@
    "stars": 526,
    "forks": 99,
    "openIssues": 68,
-   "pushedAt": "2026-12-20T17:20:25Z",
+   "pushedAt": "2026-12-21T04:37:57Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -38134,6 +38275,10 @@
     },
     {
      "date": "2026-12-20",
+     "stars": 526
+    },
+    {
+     "date": "2026-12-21",
      "stars": 526
     }
    ]
@@ -38407,6 +38552,10 @@
     {
      "date": "2026-12-20",
      "stars": 353
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 353
     }
    ]
   },
@@ -38673,6 +38822,10 @@
     {
      "date": "2026-12-20",
      "stars": 254
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 254
     }
    ]
   },
@@ -38937,6 +39090,10 @@
     },
     {
      "date": "2026-12-20",
+     "stars": 1412
+    },
+    {
+     "date": "2026-12-21",
      "stars": 1412
     }
    ]
@@ -39209,6 +39366,10 @@
     {
      "date": "2026-12-20",
      "stars": 39
+    },
+    {
+     "date": "2026-12-21",
+     "stars": 39
     }
    ]
   },
@@ -39479,6 +39640,10 @@
     },
     {
      "date": "2026-12-20",
+     "stars": 5178
+    },
+    {
+     "date": "2026-12-21",
      "stars": 5178
     }
    ]

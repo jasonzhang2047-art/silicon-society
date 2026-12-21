@@ -1,5 +1,37 @@
 [
  {
+  "id": "dcb8d2e30a1a",
+  "url": "https://arxiv.org/abs/2612.31127",
+  "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+  "snippet": "As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized, Rich, Democratic) countries because they lack verifiable cultural grounding and coherent rationales that connect context to predictions. We introduce Cultural Synthesis (CulturalSynth), a coupled knowledge--reasoning system that combines structured cultural knowledge distillation with preference-guided rationale synthesis to bridge this gap. CulturalSynth distills external knowledge into eight sociologically grounded…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Haijiang Liu",
+   "Chao Gao",
+   "Muzhi Zhou",
+   "Daniel Hershcovich",
+   "Jinguang Gu"
+  ],
+  "publishedAt": "2026-12-18T16:44:57.000Z",
+  "firstSeenAt": "2026-12-21T05:42:36.383Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM opinion prediction for social simulation"
+  },
+  "aiSummary": "CulturalSynth combines cultural knowledge distillation and preference-guided rationale synthesis to improve LLM prediction of cross-cultural opinion distributions in non-WEIRD countries."
+ },
+ {
   "id": "6e3b2a8966c3",
   "url": "https://bsky.app/profile/kwcollins.bsky.social/post/3n4xa5pp2vl26",
   "title": "Prediction 2: \"Synthetic respondents will make a major impact on the survey industry in several ways, mostly for the worse but possibly with positive secondary effects.\" Specifically, I said there would be LLM powered fraud. And oh boy was that right: blog.fiftyplusone.news/p/…",
@@ -31,6 +63,38 @@
    "replies": 1
   },
   "aiSummary": "Post revisits a prediction that synthetic respondents would impact the survey industry mostly negatively, noting LLM-powered survey fraud occurred as predicted."
+ },
+ {
+  "id": "c9ef534be6bd",
+  "url": "https://arxiv.org/abs/2612.30558",
+  "title": "When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems",
+  "snippet": "Social simulations can help policy practitioners reason about wicked problems involving rare, high-stakes situations difficult to observe directly. Yet informing a concrete setting requires representing consequential context, which may not be fully known in advance. We study how contextualized social simulations can be developed through a 28-month collaboration with emergency preparedness professionals. Our analysis shows provisional simulations made assumptions and behaviors inspectable, helping practitioners identify consequential context and grounding needs; successive revisions exposed further dependencies. We characterize this pattern of iterative development as recursive modeling.…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Yuxuan Li",
+   "Kyzyl Monteiro",
+   "Sauvik Das",
+   "Hirokazu Shirado"
+  ],
+  "publishedAt": "2026-12-18T11:43:04.000Z",
+  "firstSeenAt": "2026-12-21T05:42:36.383Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.HC"
+  ],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Social simulation development for policy"
+  },
+  "metrics": {},
+  "aiSummary": "A 28-month collaboration with emergency preparedness professionals examines developing contextualized social simulations for wicked policy problems, characterizing iterative development as recursive modeling."
  },
  {
   "id": "63e2eaf86e32",
@@ -68,6 +132,82 @@
   "aiSummary": "Post sharing a paper arguing LLM silicon samples predict aggregate human behavior but do not represent individuals, with minimally described personas predicting almost as well."
  },
  {
+  "id": "0bcb5b880175",
+  "url": "https://arxiv.org/abs/2612.30427",
+  "title": "S2Bench: Evaluating Large Language Models for Survey-Grounded Social Simulation",
+  "snippet": "Social simulation driven by large language models (LLMs) enables controlled, repeatable experiments where real-world interventions would be too costly, slow, or unethical. Existing survey-based benchmarks have three limitations: they evaluate static settings with fixed respondents and questions, release static datasets without a unified evaluation protocol, and have limited coverage and scale. We introduce S2Bench, a survey-grounded benchmark that crosses seen and unseen respondents with seen and unseen questions to define four generalization settings. It provides an open dual-track, multi-metric blind evaluation platform with a live leaderboard and a reusable construction pipeline. It…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Yuanzi Li",
+   "Junhao Wang",
+   "Boyi Li",
+   "Minghui Liu",
+   "Bingchen Chen",
+   "Zihang Tian",
+   "Jingyu Zhao",
+   "Yuhan Wang",
+   "Jiarun Fu",
+   "Sida Chen",
+   "Jinchao Wu",
+   "Pei Wang",
+   "Lei Wang",
+   "Ji-Rong Wen",
+   "Xu Chen"
+  ],
+  "publishedAt": "2026-12-18T10:06:11.000Z",
+  "firstSeenAt": "2026-12-21T05:42:36.383Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CY"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "Benchmark for survey-based LLM social simulation"
+  },
+  "metrics": {},
+  "aiSummary": "S2Bench is a survey-grounded benchmark for LLM social simulation with four generalization settings over seen/unseen respondents and questions, plus a blind evaluation platform and leaderboard."
+ },
+ {
+  "id": "03eac1903bf1",
+  "url": "https://arxiv.org/abs/2612.30254",
+  "title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+  "snippet": "When leaders introduce an intervention, such as a new incentive, policy or tool, its effect on behaviour is difficult to predict. Large language model (LLM) agent simulations have been proposed as one way to explore such questions, yet it remains unclear how they can help decision makers design, observe and evaluate interventions and quantify the effects that emerge. We present Parallax, a framework for studying interventions through LLM agent simulations of hybrid social settings, in which a rule-based environment determines the consequences of actions while agents, each taking the role of an individual, act and communicate in natural language. Parallax replays each intervention across…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Ernest Bitkivskij",
+   "Bokang Jia",
+   "Neha Sengupta",
+   "Satheesh Katipomu",
+   "Larry Murray",
+   "Ashish Koshy"
+  ],
+  "publishedAt": "2026-12-18T07:58:29.000Z",
+  "firstSeenAt": "2026-12-21T05:42:36.383Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.MA"
+  ],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM agents simulating individuals in organizations"
+  },
+  "aiSummary": "Parallax is a framework using LLM agent simulations of hybrid social settings to study organizational interventions, replaying each intervention across many simulated worlds."
+ },
+ {
   "id": "10b28594a633",
   "url": "https://wikicfp.com/cfp/servlet/event.showcfp?eventid=204931",
   "title": "MuWeb 2027: Methods for Studying Multimodal Communication on the Web",
@@ -98,6 +238,37 @@
    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204931"
   },
   "metrics": {}
+ },
+ {
+  "id": "893eb9a437b3",
+  "url": "https://arxiv.org/abs/2612.29581",
+  "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+  "snippet": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Keertana Chidambaram",
+   "Myungha Jang",
+   "Adith Swaminathan",
+   "Nathan Kallus"
+  ],
+  "publishedAt": "2026-12-17T19:39:28.000Z",
+  "firstSeenAt": "2026-12-21T05:42:36.383Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Persona induction for LLM user simulation"
+  },
+  "aiSummary": "Paper studies inducing personas from users' behavioural history for LLM silicon-sample user simulation, deriving a finite-sample bound on prediction error under an invariance assumption."
  },
  {
   "id": "a697bfc33c15",
