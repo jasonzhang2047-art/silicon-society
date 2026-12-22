@@ -1,5 +1,40 @@
 [
  {
+  "id": "a65f56e3c200",
+  "url": "https://bsky.app/profile/beenwrekt.bsky.social/post/3n57i2senwc2b",
+  "title": "100% agree. If you haven't seen it yet, you will love this paper. www.alphaxiv.org/abs/2612.sil...",
+  "snippet": "Silicon Samples Are a Crowd of Prompts, Not a Sample of People. Large language models are increasingly used to simulate human respondents, with demographically diverse synthetic samples achieving high accuracy in predicting aggregate human behavior. Yet these...",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Ben Recht",
+   "handle": "@beenwrekt.bsky.social",
+   "url": "https://bsky.app/profile/beenwrekt.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oogxmzmgauh5ug2tfe5vc7wm/bafkreigi5u3fn2porezvfmnxunm7zynzebk43tsrzvzeplciswiazdyqqe"
+  },
+  "link": "https://www.alphaxiv.org/abs/2612.silicon-crowd",
+  "publishedAt": "2026-12-21T21:26:08.006Z",
+  "firstSeenAt": "2026-12-22T06:45:12.787Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 9,
+  "verdict": {
+   "by": "llm",
+   "reason": "Discusses silicon sampling validity research"
+  },
+  "metrics": {
+   "likes": 9,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Bluesky post recommends a paper arguing silicon samples are a crowd of prompts rather than a sample of people, despite high aggregate accuracy."
+ },
+ {
   "id": "775e438f6d68",
   "url": "https://app.dealroom.co/news/note/brazil-s-galaxies-raises-4-05m-seed-to-test-ads-on-synthetic-consumers",
   "title": "Brazil's Galaxies raises $4.05M seed to test ads on synthetic consumers",
@@ -28,7 +63,67 @@
    "lead": [],
    "participants": [],
    "auto": true
-  }
+  },
+  "metrics": {}
+ },
+ {
+  "id": "96bd1b79c293",
+  "url": "https://arxiv.org/abs/2612.33173",
+  "title": "Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing Demand Response",
+  "snippet": "Large language models (LLMs) offer a promising way to simulate occupant behavior, a long-standing challenge in building energy modeling. However, existing LLM occupant agents are grounded in small or hand-authored persona samples and are rarely validated against independently measured behavior and energy. This study validates an LLM occupant agent that separates routine from reasoning. The routine comes from the American Time Use Survey (ATUS), and the LLM decides how the occupant acts on it given a comfort preference and an electricity price. Because the routine is blind to price, any price response comes from the LLM. The routine was tested against annotated activities in 30 smart homes…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Wooyoung Jung"
+  ],
+  "publishedAt": "2026-12-20T11:58:58.000Z",
+  "firstSeenAt": "2026-12-22T06:45:12.787Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.HC"
+  ],
+  "score": 4,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validates LLM agents simulating human occupant behavior"
+  },
+  "metrics": {},
+  "aiSummary": "Study validates an LLM occupant agent combining ATUS routines with LLM decisions against smart-home activity, energy load and dynamic-pricing demand response data."
+ },
+ {
+  "id": "c800dd6891be",
+  "url": "https://arxiv.org/abs/2612.32516",
+  "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
+  "snippet": "Predicting how people respond to a product, offer, or message is attempted with persona prompting, silicon sampling, synthetic populations, interview twins, fine-tuned LLMs, ensembles, and persona embeddings such as PPlug. We unify these paradigms by what the simulator holds about each person at request time and establish four information-theoretic limits: static descriptors pay excess log-loss of at least I(Y; H_t | X, Z) and cannot separate behaviorally distinct segments with matching profiles; plurality voting over independent draws from a uniquely moded distribution asymptotically imposes a fidelity floor bounded below by the minimum mean absolute deviation; time-agnostic pooling and…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Sai Dhruv",
+   "Ankit Das"
+  ],
+  "publishedAt": "2026-12-19T19:09:42.000Z",
+  "firstSeenAt": "2026-12-22T06:45:12.787Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.LG"
+  ],
+  "score": 10,
+  "verdict": {
+   "by": "llm",
+   "reason": "Theory of LLM individual/persona simulation limits"
+  },
+  "metrics": {},
+  "aiSummary": "Paper unifies persona prompting, silicon sampling, synthetic populations, interview twins and persona embeddings like PPlug, establishing four information-theoretic limits on individual behavior simulators."
  },
  {
   "id": "dcb8d2e30a1a",

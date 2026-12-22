@@ -35825,6 +35825,136 @@
    "at": "2026-12-21T21:04:35.892Z",
    "by": "rules",
    "title": "Perché, ai sensi dell’articolo 115h della Legge fondamentale, la legislatura del Bundestag in corso al momento della dic"
+  },
+  "7c2f0aad1c0a": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "llm",
+   "title": "Skill2Env: Reinforcing Agents with Collective Skills"
+  },
+  "7780c7176a6e": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Beyond Corrective Content: Social Hypergraphs for Misinformation Intervention"
+  },
+  "deba1b92f8e8": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Sequential Learning for Adaptive Network Formation with Unobserved Heterogeneity"
+  },
+  "493e03c062df": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery"
+  },
+  "c2d0adf6c726": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "MiaodaBench: Benchmarking End-to-End Application Construction"
+  },
+  "0c31ac91734c": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data"
+  },
+  "4476aa3c0c1e": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Tas"
+  },
+  "1c90fd1d060e": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models"
+  },
+  "4303528325c8": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation"
+  },
+  "b39ba98c1e1e": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "llm",
+   "title": "Waifu2D: We Animate Illustrations For You"
+  },
+  "438d03b6e8cb": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model"
+  },
+  "3b16e45b78dc": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning"
+  },
+  "d8ae8c6f2e33": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"
+  },
+  "5d2f0f539a8e": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators"
+  },
+  "dd112a7cb244": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation"
+  },
+  "acdbe5fc3cbf": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness"
+  },
+  "6c5b17db0c74": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Money Flows Into Social World Models Predicting Human Behavior"
+  },
+  "9acd86ca6670": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Private markets trends: what will drive future growth?"
+  },
+  "52c88ddd9cb0": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Show HN: A token Exchange Rate board for AI models"
+  },
+  "2000b455bbd0": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "Show HN: DeepClause Rules – Prolog-Based Policy Layer for Pi"
+  },
+  "41ab3a822bc2": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "yushu-ing/MacOverseas — 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini /"
+  },
+  "1ca96e54d9fc": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "AI agents Clear goal first, human check last. ✓ How AI agents work ✓ Use them for research and writing ✓ Automate everyd"
+  },
+  "5e35d4ce711d": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "llm",
+   "title": "@sarahedo.bsky.social Are you working on A2UI at all?"
+  },
+  "5d89da60d259": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "How many insiders do we need warning us that the makers of generative AI agents do not understand why their products do "
+  },
+  "da733974a541": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "OpenAI does not understand why its premier generative AI products act they way they do. For this reason alone, the compa"
+  },
+  "231f6bb7a404": {
+   "at": "2026-12-22T06:45:12.787Z",
+   "by": "rules",
+   "title": "This is formulaic: 1) When AI hears something new, it repeats it back using an analogy/simile/metaphor for clarity, base"
   }
  },
  "repos": {
@@ -35834,8 +35964,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88581,
-   "forks": 13417,
+   "stars": 88602,
+   "forks": 13420,
    "openIssues": 279,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -36101,6 +36231,10 @@
     {
      "date": "2026-12-21",
      "stars": 88581
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 88602
     }
    ]
   },
@@ -36111,7 +36245,7 @@
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
    "stars": 42904,
-   "forks": 7654,
+   "forks": 7651,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
    "language": "Python",
@@ -36371,6 +36505,10 @@
     {
      "date": "2026-12-21",
      "stars": 42904
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 42904
     }
    ]
   },
@@ -36380,7 +36518,7 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22498,
+   "stars": 22500,
    "forks": 3143,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
@@ -36641,6 +36779,10 @@
     {
      "date": "2026-12-21",
      "stars": 22498
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 22500
     }
    ]
   },
@@ -36911,6 +37053,10 @@
     {
      "date": "2026-12-21",
      "stars": 650
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 650
     }
    ]
   },
@@ -36920,8 +37066,8 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5551,
-   "forks": 680,
+   "stars": 5553,
+   "forks": 681,
    "openIssues": 61,
    "pushedAt": "2026-12-21T10:09:03Z",
    "language": "Python",
@@ -37187,6 +37333,10 @@
     {
      "date": "2026-12-21",
      "stars": 5551
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 5553
     }
    ]
   },
@@ -37197,9 +37347,9 @@
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
    "stars": 2004,
-   "forks": 432,
-   "openIssues": 72,
-   "pushedAt": "2026-12-21T15:53:10Z",
+   "forks": 434,
+   "openIssues": 73,
+   "pushedAt": "2026-12-21T21:53:31Z",
    "language": "Python",
    "latestRelease": {
     "tag": "v2.4.0",
@@ -37463,6 +37613,10 @@
     {
      "date": "2026-12-21",
      "stars": 2004
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 2004
     }
    ]
   },
@@ -37472,10 +37626,10 @@
    "org": "tsinghua-fib",
    "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
    "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-   "stars": 1462,
+   "stars": 1463,
    "forks": 231,
-   "openIssues": 36,
-   "pushedAt": "2026-12-15T16:55:45Z",
+   "openIssues": 38,
+   "pushedAt": "2026-12-22T05:57:49Z",
    "language": "Python",
    "latestRelease": {
     "tag": "agentsociety2-v2.12.0",
@@ -37739,6 +37893,10 @@
     {
      "date": "2026-12-21",
      "stars": 1462
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 1463
     }
    ]
   },
@@ -37748,7 +37906,7 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7785,
+   "stars": 7786,
    "forks": 701,
    "openIssues": 84,
    "pushedAt": "2026-12-16T18:52:51Z",
@@ -38015,6 +38173,10 @@
     {
      "date": "2026-12-21",
      "stars": 7785
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 7786
     }
    ]
   },
@@ -38284,6 +38446,10 @@
     {
      "date": "2026-12-21",
      "stars": 10961
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 10961
     }
    ]
   },
@@ -38295,8 +38461,8 @@
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 526,
    "forks": 100,
-   "openIssues": 71,
-   "pushedAt": "2026-12-21T20:02:57Z",
+   "openIssues": 70,
+   "pushedAt": "2026-12-22T03:45:01Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -38559,6 +38725,10 @@
     },
     {
      "date": "2026-12-21",
+     "stars": 526
+    },
+    {
+     "date": "2026-12-22",
      "stars": 526
     }
    ]
@@ -38836,6 +39006,10 @@
     {
      "date": "2026-12-21",
      "stars": 354
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 354
     }
    ]
   },
@@ -39106,6 +39280,10 @@
     {
      "date": "2026-12-21",
      "stars": 254
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 254
     }
    ]
   },
@@ -39374,6 +39552,10 @@
     },
     {
      "date": "2026-12-21",
+     "stars": 1412
+    },
+    {
+     "date": "2026-12-22",
      "stars": 1412
     }
    ]
@@ -39650,6 +39832,10 @@
     {
      "date": "2026-12-21",
      "stars": 39
+    },
+    {
+     "date": "2026-12-22",
+     "stars": 39
     }
    ]
   },
@@ -39924,6 +40110,10 @@
     },
     {
      "date": "2026-12-21",
+     "stars": 5180
+    },
+    {
+     "date": "2026-12-22",
      "stars": 5180
     }
    ]
