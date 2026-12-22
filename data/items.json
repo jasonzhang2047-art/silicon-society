@@ -1,5 +1,38 @@
 [
  {
+  "id": "ce91084fc3b5",
+  "url": "https://bsky.app/profile/aitoolstack.bsky.social/post/3n5amhsisxg2d",
+  "title": "Dérive connue : dans « Generative Agents » (Park et al., 2023), 25 agents à mémoire réflexive finissaient par organiser une fête de la Saint-Valentin. L'article dit-il si les agents partageaient une mémoire ou en avaient chacun une ?",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "The AI Toolstack",
+   "handle": "@aitoolstack.bsky.social",
+   "url": "https://bsky.app/profile/aitoolstack.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5zrgrjk3qdq3lrm6xtdazqjg/bafkreiaii7nhgsy2htyvfxhztr36azmv2eo7eziiolyhzsu6xy7o75ymeq"
+  },
+  "publishedAt": "2026-12-22T08:17:38.000Z",
+  "firstSeenAt": "2026-12-22T19:21:02.554Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Discusses foundational generative agents paper"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Bluesky post notes that in Park et al.'s 2023 Generative Agents, 25 agents with reflective memory organized a Valentine's party, asking whether agents shared memory or had individual memories."
+ },
+ {
   "id": "a65f56e3c200",
   "url": "https://bsky.app/profile/beenwrekt.bsky.social/post/3n57i2senwc2b",
   "title": "100% agree. If you haven't seen it yet, you will love this paper. www.alphaxiv.org/abs/2612.sil...",
@@ -28,11 +61,41 @@
    "reason": "Discusses silicon sampling validity research"
   },
   "metrics": {
-   "likes": 9,
+   "likes": 10,
    "reposts": 0,
    "replies": 0
   },
   "aiSummary": "Bluesky post recommends a paper arguing silicon samples are a crowd of prompts rather than a sample of people, despite high aggregate accuracy."
+ },
+ {
+  "id": "12a4ae830f01",
+  "url": "https://arxiv.org/abs/2612.35473",
+  "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+  "snippet": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitive to role construction. Nevertheless, agents' private scratchpads reveal measurable negative…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Yanru Jiang",
+   "Jay Patel"
+  ],
+  "publishedAt": "2026-12-21T18:49:04.000Z",
+  "firstSeenAt": "2026-12-22T19:21:02.554Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.MA"
+  ],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Social biases in LLM agents simulating social interactions"
+  },
+  "metrics": {},
+  "aiSummary": "Study manipulates role framing in multi-agent LLM negotiation with fixed incentives, finding stronger reasoning models adapt strategies to role names while smaller models are more sensitive to role construction."
  },
  {
   "id": "775e438f6d68",
