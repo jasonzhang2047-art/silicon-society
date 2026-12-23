@@ -1,5 +1,172 @@
 [
  {
+  "id": "77c13ce63b52",
+  "url": "https://aifundingtracker.com/galaxies-funding",
+  "title": "Galaxies Funding: BRL 23M Seed Led by Google AI Futures Fund, Monashees and DGF for Synthetic Personas",
+  "category": "funding",
+  "source": {
+   "kind": "news",
+   "name": "AI Funding Tracker",
+   "url": "https://aifundingtracker.com"
+  },
+  "publishedAt": "2026-12-23T10:30:00.000Z",
+  "firstSeenAt": "2026-12-23T19:00:19.002Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Funding for synthetic personas company"
+  },
+  "aiSummary": "Galaxies raised a BRL 23M seed round led by Google AI Futures Fund, Monashees and DGF for synthetic personas.",
+  "deal": {
+   "company": "Galaxies",
+   "round": "Seed",
+   "amountText": "BRL 23M",
+   "amountUsd": 4200000,
+   "lead": [
+    "Google AI Futures Fund",
+    "Monashees",
+    "DGF"
+   ],
+   "participants": [],
+   "auto": true
+  }
+ },
+ {
+  "id": "1b65e86b3692",
+  "url": "https://bsky.app/profile/cshc-bot.bsky.social/post/3n5cxmcqvl42c",
+  "title": "Shogo Arisawa, Satoshi Tanaka: Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese universi... https://arxiv.org/abs/2612.36546 https://arxiv.org/pdf/2612.36546 https://arxiv.or…",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "arXiv cs.HC Human-Computer Interaction",
+   "handle": "@cshc-bot.bsky.social",
+   "url": "https://bsky.app/profile/cshc-bot.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mff4rin6m2amiiy6fsqgy6mj/bafkreig6t57ew7wpytmaz7uvnldxpykt4kfkqh67wvgnevm3xvaorroyl4"
+  },
+  "publishedAt": "2026-12-23T06:42:20.911Z",
+  "firstSeenAt": "2026-12-23T19:00:19.002Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Shares silicon sampling paper"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post shares an arXiv paper by Arisawa and Tanaka comparing three LLMs with Japanese university students in silicon sampling."
+ },
+ {
+  "id": "97572c1cdc8d",
+  "url": "https://arxiv.org/abs/2612.37618",
+  "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+  "snippet": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electoral systems across sociopolitical topics and a diverse set of personalized voter LLM agents. We draw on a rich persona modeling dataset, a range of relevant sociopolitical topics, and prevalent legislative procedure to generate social policy through deliberation. Voting agents then rank their…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Ryan Faulkner",
+   "Stanisław Szufa",
+   "Dan Hoyer",
+   "Terry Jingchen Zhang",
+   "Roland Bouffanais",
+   "Joel Z. Leibo",
+   "Zhijing Jin"
+  ],
+  "publishedAt": "2026-12-22T18:08:57.000Z",
+  "firstSeenAt": "2026-12-23T19:00:19.002Z",
+  "people": [
+   "joel-leibo"
+  ],
+  "orgs": [],
+  "tags": [
+   "cs.CL"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM agent simulation of democratic deliberation"
+  },
+  "metrics": {},
+  "aiSummary": "VoteSim simulates electoral systems with persona-based voter LLM agents deliberating on sociopolitical topics to study representation of pluralistic preferences."
+ },
+ {
+  "id": "7e917938cbdf",
+  "url": "https://arxiv.org/abs/2612.36631",
+  "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+  "snippet": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of doubting comments can snowball from low to high, a rise often started by habitual skeptics (users who doubted in earlier events). Compared with the same real users, LLMs given a profile flatten the doubt gap between habitual skeptics and others, while those reading past comments caricature it. Simulated crowds doubt too early, damping the snowball or overshooting it once official posts enter the stream. HabitusSim learns each user's habitus (a durable tendency to act) from past events, feeds it to an LLM agent as soft tokens and calibrates the agent to observed group…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Zou Li",
+   "Jinzhi Liao",
+   "Hao Guo",
+   "Chengye Wang",
+   "Xiang Zhao"
+  ],
+  "publishedAt": "2026-12-22T09:30:04.000Z",
+  "firstSeenAt": "2026-12-23T19:00:19.002Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CL"
+  ],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM social simulation of online crowds"
+  },
+  "metrics": {},
+  "aiSummary": "HabitusSim grounds LLM social simulator agents in users' learned cross-event habitus to better reproduce crowd doubt dynamics in rumour events."
+ },
+ {
+  "id": "0c62694f9f92",
+  "url": "https://arxiv.org/abs/2612.36546",
+  "title": "Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students",
+  "snippet": "Large language models (LLMs) have been proposed as synthetic survey respondents (silicon sampling). However, their responses shift toward socially desirable answers and show reduced diversity. It is unclear whether prompt-based mitigation of social desirability bias works across models and languages, and whether it restores response diversity. In an anonymous survey, 246 Japanese university students selected the three most important factors that make a woman attractive to the opposite sex from 16 options. Three LLMs (Claude Opus 5.5, GPT-5.6 Sol, and Gemini 3.1 Pro Preview) answered the same question as 1,000 virtual respondents under five prompt conditions. The persona, prompt language…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Shogo Arisawa",
+   "Satoshi Tanaka"
+  ],
+  "publishedAt": "2026-12-22T08:36:04.000Z",
+  "firstSeenAt": "2026-12-23T19:00:19.002Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.HC"
+  ],
+  "score": 11,
+  "verdict": {
+   "by": "llm",
+   "reason": "Silicon sampling validation against human survey"
+  },
+  "aiSummary": "Study compares three LLMs acting as 1,000 virtual respondents with 246 Japanese students, finding socially desirable shifts and reduced diversity in silicon sampling under prompt conditions."
+ },
+ {
   "id": "ce91084fc3b5",
   "url": "https://bsky.app/profile/aitoolstack.bsky.social/post/3n5amhsisxg2d",
   "title": "Dérive connue : dans « Generative Agents » (Park et al., 2023), 25 agents à mémoire réflexive finissaient par organiser une fête de la Saint-Valentin. L'article dit-il si les agents partageaient une mémoire ou en avaient chacun une ?",
@@ -66,6 +233,38 @@
    "replies": 0
   },
   "aiSummary": "Bluesky post recommends a paper arguing silicon samples are a crowd of prompts rather than a sample of people, despite high aggregate accuracy."
+ },
+ {
+  "id": "71a6b9f27d75",
+  "url": "https://arxiv.org/abs/2612.35815",
+  "title": "A Bayesian Framework for Evaluating Large Language Models as Synthetic Participants",
+  "snippet": "A central challenge in using large language models (LLMs) as synthetic participants is determining which inferences their responses can support. We introduce a general measurement framework that combines generative cognitive models, amortized Bayesian inference, and adaptive experimental design. It enables efficient assessment of reliability, human-likeness of inferred preferences, and cross-task consistency. Comparing valuations of risky and delayed rewards in 924 humans and five LLMs, we find that synthetic responses are more predictable, but exhibit markedly lower variance in risk attitudes and much shallower temporal discounting. Profile prompting shifts typical preferences but recovers…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Konstantina Sokratous",
+   "Niels L. Bracher",
+   "Jerry M. Huang",
+   "Peter D. Kvam",
+   "Stefan T. Radev"
+  ],
+  "publishedAt": "2026-12-21T20:33:21.000Z",
+  "firstSeenAt": "2026-12-23T19:00:19.002Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "stat.ML"
+  ],
+  "score": 7,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of LLM synthetic participants"
+  },
+  "aiSummary": "Bayesian measurement framework evaluates LLMs as synthetic participants; compared to 924 humans, LLM responses show lower variance in risk attitudes and shallower temporal discounting."
  },
  {
   "id": "12a4ae830f01",

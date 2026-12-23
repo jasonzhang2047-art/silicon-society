@@ -4,7 +4,11 @@
   "round": "Seed",
   "amountUsd": 4050000,
   "amountText": "$4.05M",
-  "lead": [],
+  "lead": [
+   "Google AI Futures Fund",
+   "Monashees",
+   "DGF"
+  ],
   "participants": [],
   "date": "2026-12-21",
   "datePrecision": "day",
@@ -14,7 +18,13 @@
   },
   "headline": "Brazil's Galaxies raises $4.05M seed to test ads on synthetic consumers",
   "verified": false,
-  "coverage": []
+  "coverage": [
+   {
+    "title": "Galaxies Funding: BRL 23M Seed Led by Google AI Futures Fund, Monashees and DGF for Synthetic Personas",
+    "url": "https://aifundingtracker.com/galaxies-funding",
+    "source": "AI Funding Tracker"
+   }
+  ]
  },
  {
   "company": "Outset",

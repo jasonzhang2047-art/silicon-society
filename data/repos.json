@@ -5,9 +5,9 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 88655,
-  "forks": 13416,
-  "openIssues": 279,
+  "stars": 88692,
+  "forks": 13420,
+  "openIssues": 282,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
   "latestRelease": {
@@ -279,7 +279,7 @@
    },
    {
     "date": "2026-12-23",
-    "stars": 88655
+    "stars": 88692
    }
   ]
  },
@@ -289,8 +289,8 @@
   "org": "mirofish",
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
-  "stars": 42906,
-  "forks": 7651,
+  "stars": 42910,
+  "forks": 7649,
   "openIssues": 5,
   "pushedAt": "2026-12-05T08:59:01Z",
   "language": "Python",
@@ -557,7 +557,7 @@
    },
    {
     "date": "2026-12-23",
-    "stars": 42906
+    "stars": 42910
    }
   ]
  },
@@ -567,8 +567,8 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22500,
-  "forks": 3143,
+  "stars": 22498,
+  "forks": 3142,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
   "language": null,
@@ -835,7 +835,7 @@
    },
    {
     "date": "2026-12-23",
-    "stars": 22500
+    "stars": 22498
    }
   ]
  },
@@ -846,7 +846,7 @@
   "description": "",
   "url": "https://github.com/StanfordHCI/genagents",
   "stars": 651,
-  "forks": 169,
+  "forks": 170,
   "openIssues": 12,
   "pushedAt": "2024-11-18T14:36:12Z",
   "language": "Python",
@@ -1123,7 +1123,7 @@
   "org": "camel-ai",
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
-  "stars": 5557,
+  "stars": 5559,
   "forks": 683,
   "openIssues": 61,
   "pushedAt": "2026-12-21T10:09:03Z",
@@ -1397,7 +1397,7 @@
    },
    {
     "date": "2026-12-23",
-    "stars": 5557
+    "stars": 5559
    }
   ]
  },
@@ -1407,9 +1407,9 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 2010,
-  "forks": 437,
-  "openIssues": 68,
+  "stars": 2011,
+  "forks": 438,
+  "openIssues": 75,
   "pushedAt": "2026-12-22T22:21:47Z",
   "language": "Python",
   "latestRelease": {
@@ -1681,7 +1681,7 @@
    },
    {
     "date": "2026-12-23",
-    "stars": 2010
+    "stars": 2011
    }
   ]
  },
@@ -2538,8 +2538,8 @@
   "url": "https://github.com/expectedparrot/edsl",
   "stars": 526,
   "forks": 100,
-  "openIssues": 67,
-  "pushedAt": "2026-12-23T05:51:11Z",
+  "openIssues": 64,
+  "pushedAt": "2026-12-23T14:48:53Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -3381,7 +3381,7 @@
   "label": "Civilization-scale agent simulation (Minecraft)",
   "description": "",
   "url": "https://github.com/altera-al/project-sid",
-  "stars": 1412,
+  "stars": 1411,
   "forks": 57,
   "openIssues": 6,
   "pushedAt": "2024-11-04T16:24:29Z",
@@ -3649,7 +3649,7 @@
    },
    {
     "date": "2026-12-23",
-    "stars": 1412
+    "stars": 1411
    }
   ]
  },
@@ -3661,7 +3661,7 @@
   "stars": 39,
   "forks": 8,
   "openIssues": 1,
-  "pushedAt": "2026-12-22T15:40:39Z",
+  "pushedAt": "2026-12-23T16:58:58Z",
   "language": "Python",
   "latestRelease": {
    "tag": "v4.1.0",
