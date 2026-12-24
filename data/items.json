@@ -32,7 +32,8 @@
    ],
    "participants": [],
    "auto": true
-  }
+  },
+  "metrics": {}
  },
  {
   "id": "1b65e86b3692",
@@ -164,7 +165,8 @@
    "by": "llm",
    "reason": "Silicon sampling validation against human survey"
   },
-  "aiSummary": "Study compares three LLMs acting as 1,000 virtual respondents with 246 Japanese students, finding socially desirable shifts and reduced diversity in silicon sampling under prompt conditions."
+  "aiSummary": "Study compares three LLMs acting as 1,000 virtual respondents with 246 Japanese students, finding socially desirable shifts and reduced diversity in silicon sampling under prompt conditions.",
+  "metrics": {}
  },
  {
   "id": "ce91084fc3b5",
@@ -264,7 +266,8 @@
    "by": "llm",
    "reason": "Validation of LLM synthetic participants"
   },
-  "aiSummary": "Bayesian measurement framework evaluates LLMs as synthetic participants; compared to 924 humans, LLM responses show lower variance in risk attitudes and shallower temporal discounting."
+  "aiSummary": "Bayesian measurement framework evaluates LLMs as synthetic participants; compared to 924 humans, LLM responses show lower variance in risk attitudes and shallower temporal discounting.",
+  "metrics": {}
  },
  {
   "id": "12a4ae830f01",

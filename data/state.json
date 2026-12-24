@@ -36745,6 +36745,226 @@
    "at": "2026-12-23T19:00:19.002Z",
    "by": "llm",
    "title": "GHOSTS: Free user simulation framework for cyber training and exercise GHOSTS (General Human-Oriented Synthetic Teammate"
+  },
+  "16a783c14d64": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities"
+  },
+  "97e4543fac59": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents"
+  },
+  "32366c815f7c": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence"
+  },
+  "43ab78c2f747": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation"
+  },
+  "80a01b88475d": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation"
+  },
+  "8fc112667859": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS"
+  },
+  "c68a31942991": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization"
+  },
+  "c1ce58fb876d": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow"
+  },
+  "be75ed33e9dd": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction"
+  },
+  "595cc9abe176": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"
+  },
+  "5878bb90b176": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling"
+  },
+  "a8570e82dccf": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Understanding Active Perception in MLLM-Based Robot Policies"
+  },
+  "396fcc2bf2ed": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Gated and Higher-Rank Delta Learning"
+  },
+  "98c422ff14d1": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction"
+  },
+  "abac6ad9e50f": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning"
+  },
+  "0939e335845d": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Parallelizing Flows for One-Pass Action Generation"
+  },
+  "c269274deb73": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "The Geometry of Action-Induced Change in World Models"
+  },
+  "9bc894c1f117": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation"
+  },
+  "9d0101cc62f4": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "ALBUM: Asset Localization By Unified Matching"
+  },
+  "2ee8659eeae3": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Roll-JEPA: Compressing the World Without Losing Control"
+  },
+  "de1482bbdcf2": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"
+  },
+  "4a2710935039": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement"
+  },
+  "c10c36e37cd3": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents"
+  },
+  "9716e1301458": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Efficient Ensemble Attack for Semantic Segmentation"
+  },
+  "bf1113e2a06f": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization"
+  },
+  "907d0a94f1db": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters"
+  },
+  "aa246beaed14": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "HCL Technologies (BSE:532281) - Stock Analysis"
+  },
+  "be92200491b7": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Cartagena to boost AI and cybersecurity for businesses"
+  },
+  "788c67fe6a61": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "llm",
+   "title": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres"
+  },
+  "ee842fb10718": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "ABB Robotics Partners with NVIDIA to Deliver Industrial-Grade Physical AI at Scale"
+  },
+  "562a281898c2": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Manhattan Office's Strong 2026 Started From The Bottom"
+  },
+  "962f3b5a376b": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Prompt driven Cedar authorization model design"
+  },
+  "91d9910d364f": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Show HN: PhantomEnvironments - Training Agents in Fictional Worlds"
+  },
+  "57c82ad5498f": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2"
+  },
+  "706d4e697ecd": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "BASEDBASEDBASEDBASEDBASEDBASEDBASEDBASEDBASEDBASEDBASEDBASEDBASEDBASEDBASEDBASEDBASEDBASED"
+  },
+  "157240cb41af": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Amazing response. Fuck yeah."
+  },
+  "16497b2b6e2e": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "THERE STILL EXIST GOOD EMULATORS OUT THERE, THANK FUCK"
+  },
+  "487aa11488e7": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "📢 New Article Published! How to Test AI and AI Agents? The Ultimate Guide to Testing Generative AI, Large Language Mode"
+  },
+  "2397c29a8c6d": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "🚀 New Remote Job Alert! 💼 Position: Join MEDvidi Product Talent Pool 🏢 Company: MEDvidi 🌍 Location: EU 📁 Category: "
+  },
+  "15c675f0861d": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "5 repos de GitHub para aprender inteligencia artificial gratis, de cero: 1. Generative AI for Beginners 2. LLMs from scr"
+  },
+  "9c393187570c": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Yossi Matias, head of Google Research, has been involved in the tech giant’s work in the machine-learning field for deca"
+  },
+  "1cab39ed7d02": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "llm",
+   "title": "Four Apache-2.0 tools for catching agent failures before users do: LangWatch (tracing, simulations, evals), Evidently AI"
+  },
+  "cc1b025e25a2": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "That’s not what he did. He was using an obviously farcical claim and his inability to tacitly disprove it as a simile fo"
+  },
+  "3ee84548174f": {
+   "at": "2026-12-24T06:07:50.604Z",
+   "by": "rules",
+   "title": "Here you go, Phil's Wristband: www.nature.com/articles/s41..."
   }
  },
  "repos": {
@@ -36754,8 +36974,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88692,
-   "forks": 13420,
+   "stars": 88709,
+   "forks": 13419,
    "openIssues": 282,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -37029,6 +37249,10 @@
     {
      "date": "2026-12-23",
      "stars": 88692
+    },
+    {
+     "date": "2026-12-24",
+     "stars": 88709
     }
    ]
   },
@@ -37039,7 +37263,7 @@
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
    "stars": 42910,
-   "forks": 7649,
+   "forks": 7648,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
    "language": "Python",
@@ -37307,6 +37531,10 @@
     {
      "date": "2026-12-23",
      "stars": 42910
+    },
+    {
+     "date": "2026-12-24",
+     "stars": 42910
     }
    ]
   },
@@ -37316,7 +37544,7 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22498,
+   "stars": 22499,
    "forks": 3142,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
@@ -37585,6 +37813,10 @@
     {
      "date": "2026-12-23",
      "stars": 22498
+    },
+    {
+     "date": "2026-12-24",
+     "stars": 22499
     }
    ]
   },
@@ -37862,6 +38094,10 @@
     },
     {
      "date": "2026-12-23",
+     "stars": 651
+    },
+    {
+     "date": "2026-12-24",
      "stars": 651
     }
    ]
@@ -38147,6 +38383,10 @@
     {
      "date": "2026-12-23",
      "stars": 5559
+    },
+    {
+     "date": "2026-12-24",
+     "stars": 5559
     }
    ]
   },
@@ -38156,9 +38396,9 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 2011,
-   "forks": 438,
-   "openIssues": 75,
+   "stars": 2012,
+   "forks": 439,
+   "openIssues": 77,
    "pushedAt": "2026-12-22T22:21:47Z",
    "language": "Python",
    "latestRelease": {
@@ -38431,6 +38671,10 @@
     {
      "date": "2026-12-23",
      "stars": 2011
+    },
+    {
+     "date": "2026-12-24",
+     "stars": 2012
     }
    ]
   },
@@ -38714,6 +38958,10 @@
     },
     {
      "date": "2026-12-23",
+     "stars": 1465
+    },
+    {
+     "date": "2026-12-24",
      "stars": 1465
     }
    ]
@@ -38999,6 +39247,10 @@
     {
      "date": "2026-12-23",
      "stars": 7787
+    },
+    {
+     "date": "2026-12-24",
+     "stars": 7787
     }
    ]
   },
@@ -39007,7 +39259,7 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10966,
+   "stars": 10970,
    "forks": 1285,
    "openIssues": 81,
    "pushedAt": "2026-12-08T23:04:57Z",
@@ -39276,6 +39528,10 @@
     {
      "date": "2026-12-23",
      "stars": 10966
+    },
+    {
+     "date": "2026-12-24",
+     "stars": 10970
     }
    ]
   },
@@ -39286,9 +39542,9 @@
    "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 526,
-   "forks": 100,
-   "openIssues": 64,
-   "pushedAt": "2026-12-23T14:48:53Z",
+   "forks": 101,
+   "openIssues": 68,
+   "pushedAt": "2026-12-24T05:18:39Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -39559,6 +39815,10 @@
     },
     {
      "date": "2026-12-23",
+     "stars": 526
+    },
+    {
+     "date": "2026-12-24",
      "stars": 526
     }
    ]
@@ -39844,6 +40104,10 @@
     {
      "date": "2026-12-23",
      "stars": 354
+    },
+    {
+     "date": "2026-12-24",
+     "stars": 354
     }
    ]
   },
@@ -39853,7 +40117,7 @@
    "org": "ruc-gsai",
    "description": "",
    "url": "https://github.com/RUC-GSAI/YuLan-OneSim",
-   "stars": 254,
+   "stars": 255,
    "forks": 31,
    "openIssues": 10,
    "pushedAt": "2026-02-02T11:48:06Z",
@@ -40122,6 +40386,10 @@
     {
      "date": "2026-12-23",
      "stars": 254
+    },
+    {
+     "date": "2026-12-24",
+     "stars": 255
     }
    ]
   },
@@ -40398,6 +40666,10 @@
     },
     {
      "date": "2026-12-23",
+     "stars": 1411
+    },
+    {
+     "date": "2026-12-24",
      "stars": 1411
     }
    ]
@@ -40682,6 +40954,10 @@
     {
      "date": "2026-12-23",
      "stars": 39
+    },
+    {
+     "date": "2026-12-24",
+     "stars": 39
     }
    ]
   },
@@ -40964,6 +41240,10 @@
     },
     {
      "date": "2026-12-23",
+     "stars": 5182
+    },
+    {
+     "date": "2026-12-24",
      "stars": 5182
     }
    ]
