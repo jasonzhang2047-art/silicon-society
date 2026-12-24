@@ -1,5 +1,38 @@
 [
  {
+  "id": "c0b10e4ecbbb",
+  "url": "https://bsky.app/profile/kartalio.bsky.social/post/3n5g4ke6xby2z",
+  "title": "2/ Reading is not remembering. MemGPT writes every evicted message to recall storage, but it re-enters the prompt only if the agent issues a search itself. Generative Agents instead ranks records by recency (0.995/hour), importance, and cosine relevance.",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "kartalio.bsky.social",
+   "handle": "@kartalio.bsky.social",
+   "url": "https://bsky.app/profile/kartalio.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7gpuz4vcqmzpoy5q3j4gyful/bafkreiflvfqg6l5pthzivoxyq2lf5sscf3dzsgsqdewzikz5engxc4bfm4"
+  },
+  "publishedAt": "2026-12-24T12:48:42.000Z",
+  "firstSeenAt": "2026-12-24T18:45:20.263Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Discusses Generative Agents memory architecture technically"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "Post contrasts MemGPT's recall storage, which requires agent-issued searches, with Generative Agents' memory retrieval ranking records by recency (0.995/hour decay), importance, and cosine relevance."
+ },
+ {
   "id": "77c13ce63b52",
   "url": "https://aifundingtracker.com/galaxies-funding",
   "title": "Galaxies Funding: BRL 23M Seed Led by Google AI Futures Fund, Monashees and DGF for Synthetic Personas",

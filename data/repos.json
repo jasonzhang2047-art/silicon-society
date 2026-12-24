@@ -5,9 +5,9 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 88709,
-  "forks": 13419,
-  "openIssues": 282,
+  "stars": 88728,
+  "forks": 13422,
+  "openIssues": 281,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
   "latestRelease": {
@@ -283,7 +283,7 @@
    },
    {
     "date": "2026-12-24",
-    "stars": 88709
+    "stars": 88728
    }
   ]
  },
@@ -293,8 +293,8 @@
   "org": "mirofish",
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
-  "stars": 42910,
-  "forks": 7648,
+  "stars": 42915,
+  "forks": 7646,
   "openIssues": 5,
   "pushedAt": "2026-12-05T08:59:01Z",
   "language": "Python",
@@ -565,7 +565,7 @@
    },
    {
     "date": "2026-12-24",
-    "stars": 42910
+    "stars": 42915
    }
   ]
  },
@@ -575,8 +575,8 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22499,
-  "forks": 3142,
+  "stars": 22502,
+  "forks": 3145,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
   "language": null,
@@ -847,7 +847,7 @@
    },
    {
     "date": "2026-12-24",
-    "stars": 22499
+    "stars": 22502
    }
   ]
  },
@@ -1139,8 +1139,8 @@
   "org": "camel-ai",
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
-  "stars": 5559,
-  "forks": 683,
+  "stars": 5562,
+  "forks": 682,
   "openIssues": 61,
   "pushedAt": "2026-12-21T10:09:03Z",
   "language": "Python",
@@ -1417,7 +1417,7 @@
    },
    {
     "date": "2026-12-24",
-    "stars": 5559
+    "stars": 5562
    }
   ]
  },
@@ -1427,9 +1427,9 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 2012,
+  "stars": 2015,
   "forks": 439,
-  "openIssues": 77,
+  "openIssues": 86,
   "pushedAt": "2026-12-22T22:21:47Z",
   "language": "Python",
   "latestRelease": {
@@ -1705,7 +1705,7 @@
    },
    {
     "date": "2026-12-24",
-    "stars": 2012
+    "stars": 2015
    }
   ]
  },
@@ -2004,7 +2004,7 @@
   "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
   "url": "https://github.com/microsoft/TinyTroupe",
   "stars": 7787,
-  "forks": 701,
+  "forks": 700,
   "openIssues": 84,
   "pushedAt": "2026-12-16T18:52:51Z",
   "language": "Jupyter Notebook",
@@ -2290,8 +2290,8 @@
   "label": "Deployable generative-agent town",
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
-  "stars": 10970,
-  "forks": 1285,
+  "stars": 10971,
+  "forks": 1287,
   "openIssues": 81,
   "pushedAt": "2026-12-08T23:04:57Z",
   "language": "TypeScript",
@@ -2562,7 +2562,7 @@
    },
    {
     "date": "2026-12-24",
-    "stars": 10970
+    "stars": 10971
    }
   ]
  },
@@ -2575,7 +2575,7 @@
   "stars": 526,
   "forks": 101,
   "openIssues": 68,
-  "pushedAt": "2026-12-24T05:18:39Z",
+  "pushedAt": "2026-12-24T18:40:26Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -3713,7 +3713,7 @@
   "stars": 39,
   "forks": 8,
   "openIssues": 1,
-  "pushedAt": "2026-12-23T16:58:58Z",
+  "pushedAt": "2026-12-24T08:13:55Z",
   "language": "Python",
   "latestRelease": {
    "tag": "v4.1.0",
@@ -3997,7 +3997,7 @@
   "label": "Multi-agent simulation framework",
   "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
   "url": "https://github.com/OpenBMB/AgentVerse",
-  "stars": 5182,
+  "stars": 5183,
   "forks": 522,
   "openIssues": 41,
   "pushedAt": "2024-09-09T05:47:44Z",
@@ -4275,7 +4275,7 @@
    },
    {
     "date": "2026-12-24",
-    "stars": 5182
+    "stars": 5183
    }
   ]
  }
