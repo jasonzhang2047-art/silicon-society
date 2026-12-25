@@ -1,5 +1,44 @@
 [
  {
+  "id": "96b25153a090",
+  "url": "https://arxiv.org/abs/2612.41259",
+  "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+  "snippet": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates individual actions into group and population counts. During top-down inference, collective forecasts guide selective reasoning about who acts. We build TRACE-TREE from public social media records, linking…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Yuqi Chen",
+   "Sixuan Li",
+   "Qinglin He",
+   "Xueai Li",
+   "Henry Hengyuan Zhao",
+   "Arden Sun",
+   "Sijie Hu",
+   "Zhan Lin",
+   "Yunfeng Cai",
+   "Bin Zhu",
+   "Zhiwu Chen",
+   "Ying Li"
+  ],
+  "publishedAt": "2026-12-24T17:04:17.000Z",
+  "firstSeenAt": "2026-12-25T06:02:03.772Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CL"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM-based social simulation research"
+  },
+  "aiSummary": "SocietyFold trains a unified social world model with Cross-Scale Social Reasoning to simulate societies by aggregating individual actions into group and population forecasts, using a TRACE-TREE dataset built from social media."
+ },
+ {
   "id": "c0b10e4ecbbb",
   "url": "https://bsky.app/profile/kartalio.bsky.social/post/3n5g4ke6xby2z",
   "title": "2/ Reading is not remembering. MemGPT writes every evicted message to recall storage, but it re-enters the prompt only if the agent issues a search itself. Generative Agents instead ranks records by recency (0.995/hour), importance, and cosine relevance.",

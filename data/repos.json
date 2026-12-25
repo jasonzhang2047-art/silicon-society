@@ -5,9 +5,9 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 88728,
-  "forks": 13422,
-  "openIssues": 281,
+  "stars": 88743,
+  "forks": 13424,
+  "openIssues": 282,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
   "latestRelease": {
@@ -284,6 +284,10 @@
    {
     "date": "2026-12-24",
     "stars": 88728
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 88743
    }
   ]
  },
@@ -293,7 +297,7 @@
   "org": "mirofish",
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
-  "stars": 42915,
+  "stars": 42918,
   "forks": 7646,
   "openIssues": 5,
   "pushedAt": "2026-12-05T08:59:01Z",
@@ -566,6 +570,10 @@
    {
     "date": "2026-12-24",
     "stars": 42915
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 42918
    }
   ]
  },
@@ -575,7 +583,7 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22502,
+  "stars": 22505,
   "forks": 3145,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
@@ -848,6 +856,10 @@
    {
     "date": "2026-12-24",
     "stars": 22502
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 22505
    }
   ]
  },
@@ -858,7 +870,7 @@
   "description": "",
   "url": "https://github.com/StanfordHCI/genagents",
   "stars": 651,
-  "forks": 170,
+  "forks": 171,
   "openIssues": 12,
   "pushedAt": "2024-11-18T14:36:12Z",
   "language": "Python",
@@ -1130,6 +1142,10 @@
    {
     "date": "2026-12-24",
     "stars": 651
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 651
    }
   ]
  },
@@ -1139,7 +1155,7 @@
   "org": "camel-ai",
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
-  "stars": 5562,
+  "stars": 5563,
   "forks": 682,
   "openIssues": 61,
   "pushedAt": "2026-12-21T10:09:03Z",
@@ -1418,6 +1434,10 @@
    {
     "date": "2026-12-24",
     "stars": 5562
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 5563
    }
   ]
  },
@@ -1427,8 +1447,8 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 2015,
-  "forks": 439,
+  "stars": 2017,
+  "forks": 440,
   "openIssues": 86,
   "pushedAt": "2026-12-22T22:21:47Z",
   "language": "Python",
@@ -1706,6 +1726,10 @@
    {
     "date": "2026-12-24",
     "stars": 2015
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 2017
    }
   ]
  },
@@ -1993,6 +2017,10 @@
    },
    {
     "date": "2026-12-24",
+    "stars": 1465
+   },
+   {
+    "date": "2026-12-25",
     "stars": 1465
    }
   ]
@@ -2282,6 +2310,10 @@
    {
     "date": "2026-12-24",
     "stars": 7787
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 7787
    }
   ]
  },
@@ -2290,7 +2322,7 @@
   "label": "Deployable generative-agent town",
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
-  "stars": 10971,
+  "stars": 10972,
   "forks": 1287,
   "openIssues": 81,
   "pushedAt": "2026-12-08T23:04:57Z",
@@ -2563,6 +2595,10 @@
    {
     "date": "2026-12-24",
     "stars": 10971
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 10972
    }
   ]
  },
@@ -2574,8 +2610,8 @@
   "url": "https://github.com/expectedparrot/edsl",
   "stars": 526,
   "forks": 101,
-  "openIssues": 68,
-  "pushedAt": "2026-12-24T18:40:26Z",
+  "openIssues": 65,
+  "pushedAt": "2026-12-25T04:47:15Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -2850,6 +2886,10 @@
    },
    {
     "date": "2026-12-24",
+    "stars": 526
+   },
+   {
+    "date": "2026-12-25",
     "stars": 526
    }
   ]
@@ -3139,6 +3179,10 @@
    {
     "date": "2026-12-24",
     "stars": 354
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 354
    }
   ]
  },
@@ -3421,6 +3465,10 @@
    {
     "date": "2026-12-24",
     "stars": 255
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 255
    }
   ]
  },
@@ -3701,6 +3749,10 @@
    },
    {
     "date": "2026-12-24",
+    "stars": 1411
+   },
+   {
+    "date": "2026-12-25",
     "stars": 1411
    }
   ]
@@ -3989,6 +4041,10 @@
    {
     "date": "2026-12-24",
     "stars": 39
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 39
    }
   ]
  },
@@ -3997,7 +4053,7 @@
   "label": "Multi-agent simulation framework",
   "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
   "url": "https://github.com/OpenBMB/AgentVerse",
-  "stars": 5183,
+  "stars": 5184,
   "forks": 522,
   "openIssues": 41,
   "pushedAt": "2024-09-09T05:47:44Z",
@@ -4276,6 +4332,10 @@
    {
     "date": "2026-12-24",
     "stars": 5183
+   },
+   {
+    "date": "2026-12-25",
+    "stars": 5184
    }
   ]
  }
