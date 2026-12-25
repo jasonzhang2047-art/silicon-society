@@ -1,5 +1,40 @@
 [
  {
+  "id": "75d488c65816",
+  "url": "https://bsky.app/profile/soc-net-bot.bsky.social/post/3n5iepfmp252i",
+  "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model https://arxiv.org/abs/2612.41259 Yuqi Chen et al. Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can im…",
+  "snippet": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model. Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not…",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "ArXiv Paper Poster (cs.SI & ph-soc)",
+   "handle": "@soc-net-bot.bsky.social",
+   "url": "https://bsky.app/profile/soc-net-bot.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:sv5gqyzhyklsu57n64ytnabq/bafkreigonvui3xs5wmzxb56ukinhfa3qdmk2yrmnwmwpibd6i6ci77ut7y"
+  },
+  "link": "https://arxiv.org/abs/2612.41259",
+  "publishedAt": "2026-12-25T10:20:01.820Z",
+  "firstSeenAt": "2026-12-25T18:43:54.557Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM-based social simulation research paper"
+  },
+  "metrics": {
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Bluesky post shares the arXiv paper SocietyFold, which asks whether an LLM must reason about every individual to simulate a society, finding that predicting individual actions can improve collective forecasts."
+ },
+ {
   "id": "96b25153a090",
   "url": "https://arxiv.org/abs/2612.41259",
   "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
@@ -36,7 +71,8 @@
    "by": "llm",
    "reason": "LLM-based social simulation research"
   },
-  "aiSummary": "SocietyFold trains a unified social world model with Cross-Scale Social Reasoning to simulate societies by aggregating individual actions into group and population forecasts, using a TRACE-TREE dataset built from social media."
+  "aiSummary": "SocietyFold trains a unified social world model with Cross-Scale Social Reasoning to simulate societies by aggregating individual actions into group and population forecasts, using a TRACE-TREE dataset built from social media.",
+  "metrics": {}
  },
  {
   "id": "c0b10e4ecbbb",
