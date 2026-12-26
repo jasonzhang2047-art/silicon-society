@@ -37475,6 +37475,91 @@
    "at": "2026-12-25T18:43:54.557Z",
    "by": "rules",
    "title": "CollectWise (YC F24) Is Hiring | Discussion"
+  },
+  "525dae385101": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online"
+  },
+  "14a78e1d05e3": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "llm",
+   "title": "Biomedical Digital Twins Could Transform Personalized Medicine"
+  },
+  "48cc313791f2": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "Doctors are getting $500/hour to build digital clones of themselves"
+  },
+  "1a8499ba7a84": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "I made a simple word processor that proves you didn't use AI to write your novel"
+  },
+  "0a8307fe0d24": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "Show HN: Atlas: on-device Wikipedia and on-device AI"
+  },
+  "7aa48a4107c0": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux"
+  },
+  "3462c9f267f7": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "clipy-recorder/video-to-markdown — Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a tim"
+  },
+  "ec014445572d": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "🆕 AI Engineer Intern, Generative AI and Agents at Samsung Electronics · Paris https://www.topgenaijobs.com/jobs/ai-engi"
+  },
+  "8f2e131225e8": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "\"Why I Stopped Letting the LLM Make the Final Call\" by jayanthi KS #amazon-bedrock #agentic-ai #generative-ai #strands-a"
+  },
+  "9f0258625db3": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "A newly released model framework for corporate artificial intelligence governance is shifting away from blanket bans on "
+  },
+  "c91bf78a3cb6": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "LumiLearn (edtech) was founded, funded and sold entirely by AI agents. Acquired at a modest premium after finding a stea"
+  },
+  "2084f4063a65": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "Shout out to Seek who sent emails at 4pm on Christmas Day advising of updates to their Privacy Police around training AI"
+  },
+  "cf83707c70f2": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "\"Give AI agents current web knowledge with Amazon Bedrock and AgentCore\" by Mohammed Nasreddin #ai #amazon-bedrock-agent"
+  },
+  "3bd486518e3c": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "\"Build one metadata hub for people and AI agents with AWS Glue Data Catalog\" by Mohammed Nasreddin #aws-glue #aws-glue-d"
+  },
+  "c344fd532ee5": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "\"Building Cross-Platform Agents From YAML: A Four-Agent Strands Loop on Bedrock AgentCore\" by xbill9 #strands-agents #am"
+  },
+  "d67ae6b8108d": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "Japan’s National Institute of Informatics released LLM-jp-Live. Developers can test a model that listens while answering"
+  },
+  "0532bd2f0aa3": {
+   "at": "2026-12-26T05:55:23.424Z",
+   "by": "rules",
+   "title": "Amazon Bedrock AgentCore adds custom decision-model evaluators (e.g., Jev, Strands Decider 2B) via code-based Lambda che"
   }
  },
  "repos": {
@@ -37484,8 +37569,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88775,
-   "forks": 13423,
+   "stars": 88803,
+   "forks": 13426,
    "openIssues": 282,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -37767,6 +37852,10 @@
     {
      "date": "2026-12-25",
      "stars": 88775
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 88803
     }
    ]
   },
@@ -38053,6 +38142,10 @@
     {
      "date": "2026-12-25",
      "stars": 42919
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 42919
     }
    ]
   },
@@ -38062,8 +38155,8 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22507,
-   "forks": 3145,
+   "stars": 22508,
+   "forks": 3144,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
    "language": null,
@@ -38339,6 +38432,10 @@
     {
      "date": "2026-12-25",
      "stars": 22507
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 22508
     }
    ]
   },
@@ -38348,7 +38445,7 @@
    "org": "stanford-hci",
    "description": "",
    "url": "https://github.com/StanfordHCI/genagents",
-   "stars": 651,
+   "stars": 652,
    "forks": 171,
    "openIssues": 12,
    "pushedAt": "2024-11-18T14:36:12Z",
@@ -38625,6 +38722,10 @@
     {
      "date": "2026-12-25",
      "stars": 651
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 652
     }
    ]
   },
@@ -38634,7 +38735,7 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5564,
+   "stars": 5565,
    "forks": 683,
    "openIssues": 61,
    "pushedAt": "2026-12-21T10:09:03Z",
@@ -38917,6 +39018,10 @@
     {
      "date": "2026-12-25",
      "stars": 5564
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 5565
     }
    ]
   },
@@ -38926,7 +39031,7 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 2019,
+   "stars": 2022,
    "forks": 440,
    "openIssues": 86,
    "pushedAt": "2026-12-22T22:21:47Z",
@@ -39209,6 +39314,10 @@
     {
      "date": "2026-12-25",
      "stars": 2019
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 2022
     }
    ]
   },
@@ -39501,6 +39610,10 @@
     {
      "date": "2026-12-25",
      "stars": 1465
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 1465
     }
    ]
   },
@@ -39510,7 +39623,7 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7788,
+   "stars": 7791,
    "forks": 700,
    "openIssues": 84,
    "pushedAt": "2026-12-16T18:52:51Z",
@@ -39793,6 +39906,10 @@
     {
      "date": "2026-12-25",
      "stars": 7788
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 7791
     }
    ]
   },
@@ -39801,8 +39918,8 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10976,
-   "forks": 1289,
+   "stars": 10977,
+   "forks": 1291,
    "openIssues": 81,
    "pushedAt": "2026-12-08T23:04:57Z",
    "language": "TypeScript",
@@ -40078,6 +40195,10 @@
     {
      "date": "2026-12-25",
      "stars": 10976
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 10977
     }
    ]
   },
@@ -40087,10 +40208,10 @@
    "org": "expected-parrot",
    "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
    "url": "https://github.com/expectedparrot/edsl",
-   "stars": 526,
+   "stars": 528,
    "forks": 101,
-   "openIssues": 65,
-   "pushedAt": "2026-12-25T18:01:30Z",
+   "openIssues": 66,
+   "pushedAt": "2026-12-26T03:29:00Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -40370,6 +40491,10 @@
     {
      "date": "2026-12-25",
      "stars": 526
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 528
     }
    ]
   },
@@ -40662,6 +40787,10 @@
     {
      "date": "2026-12-25",
      "stars": 354
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 354
     }
    ]
   },
@@ -40948,6 +41077,10 @@
     {
      "date": "2026-12-25",
      "stars": 255
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 255
     }
    ]
   },
@@ -41232,6 +41365,10 @@
     },
     {
      "date": "2026-12-25",
+     "stars": 1411
+    },
+    {
+     "date": "2026-12-26",
      "stars": 1411
     }
    ]
@@ -41524,6 +41661,10 @@
     {
      "date": "2026-12-25",
      "stars": 39
+    },
+    {
+     "date": "2026-12-26",
+     "stars": 39
     }
    ]
   },
@@ -41814,6 +41955,10 @@
     },
     {
      "date": "2026-12-25",
+     "stars": 5184
+    },
+    {
+     "date": "2026-12-26",
      "stars": 5184
     }
    ]
