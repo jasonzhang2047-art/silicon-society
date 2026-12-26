@@ -1,5 +1,40 @@
 [
  {
+  "id": "d57b37693760",
+  "url": "https://bsky.app/profile/throwable.bsky.social/post/3n5lfgf42wl2w",
+  "title": "📦 clauxel/mirofish-stance-flows v1.0.0 Compare agent stances across simulation rounds and separate changes of opinion from membership changes. 🔗 https://github.com/clauxel/my_mirofish_php",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "call_user_func",
+   "handle": "@throwable.bsky.social",
+   "url": "https://bsky.app/profile/throwable.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hzebgrkbc42iyxsrmwsdjnej/bafkreih22yudolg5o47s3dmgrg4wot7cyrghse2e6nfg3o54p3oi2isuzi"
+  },
+  "publishedAt": "2026-12-26T15:10:52.000Z",
+  "firstSeenAt": "2026-12-26T17:41:03.488Z",
+  "people": [],
+  "orgs": [
+   "mirofish"
+  ],
+  "tags": [],
+  "score": 7,
+  "verdict": {
+   "by": "llm",
+   "reason": "Tool for MiroFish social simulation agent stances"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Release v1.0.0 of clauxel/mirofish-stance-flows, a tool comparing agent stances across simulation rounds to separate opinion changes from membership changes."
+ },
+ {
   "id": "75d488c65816",
   "url": "https://bsky.app/profile/soc-net-bot.bsky.social/post/3n5iepfmp252i",
   "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model https://arxiv.org/abs/2612.41259 Yuqi Chen et al. Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can im…",

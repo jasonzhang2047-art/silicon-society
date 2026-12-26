@@ -5,9 +5,9 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 88803,
-  "forks": 13426,
-  "openIssues": 282,
+  "stars": 88838,
+  "forks": 13431,
+  "openIssues": 283,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
   "latestRelease": {
@@ -291,7 +291,7 @@
    },
    {
     "date": "2026-12-26",
-    "stars": 88803
+    "stars": 88838
    }
   ]
  },
@@ -301,8 +301,8 @@
   "org": "mirofish",
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
-  "stars": 42919,
-  "forks": 7651,
+  "stars": 42921,
+  "forks": 7653,
   "openIssues": 5,
   "pushedAt": "2026-12-05T08:59:01Z",
   "language": "Python",
@@ -581,7 +581,7 @@
    },
    {
     "date": "2026-12-26",
-    "stars": 42919
+    "stars": 42921
    }
   ]
  },
@@ -591,8 +591,8 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22508,
-  "forks": 3144,
+  "stars": 22510,
+  "forks": 3146,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
   "language": null,
@@ -871,7 +871,7 @@
    },
    {
     "date": "2026-12-26",
-    "stars": 22508
+    "stars": 22510
    }
   ]
  },
@@ -882,7 +882,7 @@
   "description": "",
   "url": "https://github.com/StanfordHCI/genagents",
   "stars": 652,
-  "forks": 171,
+  "forks": 172,
   "openIssues": 12,
   "pushedAt": "2024-11-18T14:36:12Z",
   "language": "Python",
@@ -1171,7 +1171,7 @@
   "org": "camel-ai",
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
-  "stars": 5565,
+  "stars": 5566,
   "forks": 683,
   "openIssues": 61,
   "pushedAt": "2026-12-21T10:09:03Z",
@@ -1457,7 +1457,7 @@
    },
    {
     "date": "2026-12-26",
-    "stars": 5565
+    "stars": 5566
    }
   ]
  },
@@ -1468,8 +1468,8 @@
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
   "stars": 2022,
-  "forks": 440,
-  "openIssues": 86,
+  "forks": 441,
+  "openIssues": 88,
   "pushedAt": "2026-12-22T22:21:47Z",
   "language": "Python",
   "latestRelease": {
@@ -1763,7 +1763,7 @@
   "org": "tsinghua-fib",
   "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
   "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-  "stars": 1465,
+  "stars": 1466,
   "forks": 231,
   "openIssues": 38,
   "pushedAt": "2026-12-22T05:57:49Z",
@@ -2049,7 +2049,7 @@
    },
    {
     "date": "2026-12-26",
-    "stars": 1465
+    "stars": 1466
    }
   ]
  },
@@ -2354,7 +2354,7 @@
   "label": "Deployable generative-agent town",
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
-  "stars": 10977,
+  "stars": 10979,
   "forks": 1291,
   "openIssues": 81,
   "pushedAt": "2026-12-08T23:04:57Z",
@@ -2634,7 +2634,7 @@
    },
    {
     "date": "2026-12-26",
-    "stars": 10977
+    "stars": 10979
    }
   ]
  },
@@ -2646,8 +2646,8 @@
   "url": "https://github.com/expectedparrot/edsl",
   "stars": 528,
   "forks": 101,
-  "openIssues": 66,
-  "pushedAt": "2026-12-26T03:29:00Z",
+  "openIssues": 65,
+  "pushedAt": "2026-12-26T17:01:55Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -3525,7 +3525,7 @@
   "label": "Civilization-scale agent simulation (Minecraft)",
   "description": "",
   "url": "https://github.com/altera-al/project-sid",
-  "stars": 1411,
+  "stars": 1412,
   "forks": 57,
   "openIssues": 6,
   "pushedAt": "2024-11-04T16:24:29Z",
@@ -3805,7 +3805,7 @@
    },
    {
     "date": "2026-12-26",
-    "stars": 1411
+    "stars": 1412
    }
   ]
  },
@@ -3817,7 +3817,7 @@
   "stars": 39,
   "forks": 8,
   "openIssues": 1,
-  "pushedAt": "2026-12-24T08:13:55Z",
+  "pushedAt": "2026-12-26T13:43:56Z",
   "language": "Python",
   "latestRelease": {
    "tag": "v4.1.0",
