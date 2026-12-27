@@ -1,5 +1,35 @@
 [
  {
+  "id": "d4921deda4c3",
+  "url": "https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0",
+  "title": "tsinghua-fib-lab/AgentSociety agentsociety2-v2.13.0 — AgentSociety2 2.13.0",
+  "snippet": "[2.13.0] 2026 12 27 agentsociety2 2.13.0 · extension 1.11.0 · 标签 agentsociety2 v2.13.0 Added 研究工作区可跨会话保留研究决定和阶段进度。技能管理页支持按用途浏览，按需加载市场源。 文献服务可独立保存配置。文献库支持双栏阅读和按篇操作，研究助手可通过 LiteLLM 调用八项文献阅读工具。 插件提供「用量与预算」命令和配置首页入口，可按应用、日期、供应商和模型筛选，查看用量构成、趋势及计划请求费用。 可为 Claude 与 Codex 合计费用设置日预算或月预算。插件在达到 80% 和 100% 时提醒，并显示计划调用预计超出的金额。 插件实验树展示重复批次、登记的请求温度、各随机种子及历次尝试，可从对应尝试打开回放。…",
+  "category": "code",
+  "source": {
+   "kind": "github",
+   "name": "GitHub",
+   "url": "https://github.com/tsinghua-fib-lab/AgentSociety"
+  },
+  "publishedAt": "2026-12-27T15:34:39Z",
+  "firstSeenAt": "2026-12-27T18:04:49.346Z",
+  "people": [],
+  "orgs": [
+   "tsinghua-fib"
+  ],
+  "tags": [
+   "release"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "trusted",
+   "reason": "Release of LLM-driven society simulation platform"
+  },
+  "metrics": {
+   "stars": 1469
+  },
+  "aiSummary": "AgentSociety2 v2.13.0 adds persistent research workspace progress, a literature library with reading tools, usage and budget tracking for Claude and Codex, and an experiment tree showing seeds and replays."
+ },
+ {
   "id": "d57b37693760",
   "url": "https://bsky.app/profile/throwable.bsky.social/post/3n5lfgf42wl2w",
   "title": "📦 clauxel/mirofish-stance-flows v1.0.0 Compare agent stances across simulation rounds and separate changes of opinion from membership changes. 🔗 https://github.com/clauxel/my_mirofish_php",
