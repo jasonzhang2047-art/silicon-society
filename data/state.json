@@ -37855,6 +37855,176 @@
    "at": "2026-12-28T06:39:05.347Z",
    "by": "rules",
    "title": "George Orwell foresaw exactly why AI writing would suck:"
+  },
+  "b1cd6fe254df": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech"
+  },
+  "9df5920a954c": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training"
+  },
+  "8afa1e4af9ba": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences"
+  },
+  "e19e966b7589": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests"
+  },
+  "985a0b65351d": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Motion World Models for Robot Control"
+  },
+  "6fbe8fec43cd": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs"
+  },
+  "4dea7abd0075": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONU"
+  },
+  "f455d3b4ddc6": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"
+  },
+  "87c764ee223f": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages"
+  },
+  "ee558365a178": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos"
+  },
+  "9f1129dc52e3": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Shopify's AI Ambitions Extend Well Beyond the Shopping Cart"
+  },
+  "34c48d550727": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Harper vs. Grammarly on Windows: Free Offline Proofreading in Obsidian, Browsers and VS Code"
+  },
+  "27ec264e7fb4": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Teradyne Robotics Opens New R&D and Customer Centre in Bengaluru"
+  },
+  "d5c0faab7579": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Redefining the competencies of textile and garment engineers in the age of artificial intelligence: The urgent need to i"
+  },
+  "fc733d386895": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Weekly Recap: Salesforce's Q4 guidance draws negative reaction and its Rune acquisition closes"
+  },
+  "7101162c1f28": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Show HN: An HTTP back end with no app code in the request path"
+  },
+  "ee408640d096": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems"
+  },
+  "5abf8a953526": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Show HN: Turnkey self hosted Muse/Grokbot"
+  },
+  "91db0b069016": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Show HN: Do you feel free using AI?"
+  },
+  "a89a06d4a1fc": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "KrisWuli006/k-graph-saas — GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, "
+  },
+  "8ca43f3488bb": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Agentic Marketing Under Siege: Securing AI Growth Pipelines, Brand Citations, and Data Integrity in 2026 + Video Introdu"
+  },
+  "e3767ab48108": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Search finds you, Answer quotes you, Generative recommends you. One client question can test all three. Dustin Randall O"
+  },
+  "e97be5355f2c": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "The dependency miss shows up in budgets too. I've watched a firm approve money for \"agents\" and cut \"generative AI\" in t"
+  },
+  "f1bc11f5c9de": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "The chart puts technologies, policies, practices and a goal (AGI) on the curve, as if they all mature the same way (they"
+  },
+  "7fea646cf730": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Top 10 Most Innovative AI-Powered Insider Risk & Data Protection Companies of 2026 As artificial intelligence transforms"
+  },
+  "d86c87e5cb59": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "probably the best worded take on the topic we've seen from a developer we might soon have to accept that most software w"
+  },
+  "3cc370c2b5ab": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Top 10 AI Development Companies in India for 2027 Are you looking for a top AI development company in India to build int"
+  },
+  "96d740a04e6e": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "🚀 #NewBatch Starts Soon – #AgenticAI Online Training! 🎯 𝗧𝗿𝗮𝗶𝗻𝗶𝗻𝗴 𝗛𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁𝘀 ✅ Learn Generative AI, L"
+  },
+  "39d9af90281e": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "I ran it on a synthetic Postgres schema. One user went, and 910 rows changed in four other tables. CASCADE deleted 900 o"
+  },
+  "b2622d6bd967": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "llm",
+   "title": "2/5 🎙️ We kicked off the year with… 🍔 Jessica Hall - CPO life at Just Eat Takeaway 🤖 Hugo Alves - Synthetic users 💻 "
+  },
+  "dfb0482f11d7": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Era dai tempi di zoolander che non vedevo una cosa simile, quando ben stiller viene programmato per uccidere il primo mi"
+  },
+  "4fb51898b98d": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Quando andrà in produzione un meccanismo simile, si salvaguarderanno i vecchi dischi L' #AI riproduce un vinile senza gi"
+  },
+  "5b1aa939a5d5": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "Personalmente non andrei neanche pagato in un paese simile. Ma figurati se ai turisti \"gnamme, se famo su spaghi\" import"
+  },
+  "3e39d1a61be6": {
+   "at": "2026-12-28T22:29:53.882Z",
+   "by": "rules",
+   "title": "A Nov 18 SkillCFI preprint found a tool allowlist let all 80 tested workflow violations execute. An evidence-aware gate "
   }
  },
  "repos": {
@@ -37864,8 +38034,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88930,
-   "forks": 13443,
+   "stars": 88968,
+   "forks": 13450,
    "openIssues": 283,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -38158,7 +38328,7 @@
     },
     {
      "date": "2026-12-28",
-     "stars": 88930
+     "stars": 88968
     }
    ]
   },
@@ -38169,7 +38339,7 @@
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
    "stars": 42929,
-   "forks": 7651,
+   "forks": 7646,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
    "language": "Python",
@@ -38466,8 +38636,8 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22512,
-   "forks": 3147,
+   "stars": 22514,
+   "forks": 3148,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
    "language": null,
@@ -38754,7 +38924,7 @@
     },
     {
      "date": "2026-12-28",
-     "stars": 22512
+     "stars": 22514
     }
    ]
   },
@@ -39062,8 +39232,8 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5569,
-   "forks": 683,
+   "stars": 5572,
+   "forks": 682,
    "openIssues": 61,
    "pushedAt": "2026-12-21T10:09:03Z",
    "language": "Python",
@@ -39356,7 +39526,7 @@
     },
     {
      "date": "2026-12-28",
-     "stars": 5569
+     "stars": 5572
     }
    ]
   },
@@ -39366,9 +39536,9 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 2031,
+   "stars": 2035,
    "forks": 445,
-   "openIssues": 93,
+   "openIssues": 95,
    "pushedAt": "2026-12-22T22:21:47Z",
    "language": "Python",
    "latestRelease": {
@@ -39660,7 +39830,7 @@
     },
     {
      "date": "2026-12-28",
-     "stars": 2031
+     "stars": 2035
     }
    ]
   },
@@ -39672,7 +39842,7 @@
    "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
    "stars": 1469,
    "forks": 231,
-   "openIssues": 27,
+   "openIssues": 28,
    "pushedAt": "2026-12-27T15:34:59Z",
    "language": "Python",
    "latestRelease": {
@@ -39975,8 +40145,8 @@
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
    "stars": 7796,
-   "forks": 700,
-   "openIssues": 84,
+   "forks": 699,
+   "openIssues": 83,
    "pushedAt": "2026-12-16T18:52:51Z",
    "language": "Jupyter Notebook",
    "latestRelease": {
@@ -40277,7 +40447,7 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10988,
+   "stars": 10992,
    "forks": 1291,
    "openIssues": 81,
    "pushedAt": "2026-12-08T23:04:57Z",
@@ -40565,7 +40735,7 @@
     },
     {
      "date": "2026-12-28",
-     "stars": 10988
+     "stars": 10992
     }
    ]
   },
@@ -40577,8 +40747,8 @@
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 528,
    "forks": 102,
-   "openIssues": 58,
-   "pushedAt": "2026-12-28T02:12:09Z",
+   "openIssues": 62,
+   "pushedAt": "2026-12-28T21:14:09Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -42080,7 +42250,7 @@
    "label": "Multi-agent simulation framework",
    "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
    "url": "https://github.com/OpenBMB/AgentVerse",
-   "stars": 5184,
+   "stars": 5185,
    "forks": 522,
    "openIssues": 41,
    "pushedAt": "2024-09-09T05:47:44Z",
@@ -42374,7 +42544,7 @@
     },
     {
      "date": "2026-12-28",
-     "stars": 5184
+     "stars": 5185
     }
    ]
   }

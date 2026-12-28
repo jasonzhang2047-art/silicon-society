@@ -5,8 +5,8 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 88930,
-  "forks": 13443,
+  "stars": 88968,
+  "forks": 13450,
   "openIssues": 283,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
@@ -299,7 +299,7 @@
    },
    {
     "date": "2026-12-28",
-    "stars": 88930
+    "stars": 88968
    }
   ]
  },
@@ -310,7 +310,7 @@
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
   "stars": 42929,
-  "forks": 7651,
+  "forks": 7646,
   "openIssues": 5,
   "pushedAt": "2026-12-05T08:59:01Z",
   "language": "Python",
@@ -607,8 +607,8 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22512,
-  "forks": 3147,
+  "stars": 22514,
+  "forks": 3148,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
   "language": null,
@@ -895,7 +895,7 @@
    },
    {
     "date": "2026-12-28",
-    "stars": 22512
+    "stars": 22514
    }
   ]
  },
@@ -1203,8 +1203,8 @@
   "org": "camel-ai",
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
-  "stars": 5569,
-  "forks": 683,
+  "stars": 5572,
+  "forks": 682,
   "openIssues": 61,
   "pushedAt": "2026-12-21T10:09:03Z",
   "language": "Python",
@@ -1497,7 +1497,7 @@
    },
    {
     "date": "2026-12-28",
-    "stars": 5569
+    "stars": 5572
    }
   ]
  },
@@ -1507,9 +1507,9 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 2031,
+  "stars": 2035,
   "forks": 445,
-  "openIssues": 93,
+  "openIssues": 95,
   "pushedAt": "2026-12-22T22:21:47Z",
   "language": "Python",
   "latestRelease": {
@@ -1801,7 +1801,7 @@
    },
    {
     "date": "2026-12-28",
-    "stars": 2031
+    "stars": 2035
    }
   ]
  },
@@ -1813,7 +1813,7 @@
   "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
   "stars": 1469,
   "forks": 231,
-  "openIssues": 27,
+  "openIssues": 28,
   "pushedAt": "2026-12-27T15:34:59Z",
   "language": "Python",
   "latestRelease": {
@@ -2116,8 +2116,8 @@
   "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
   "url": "https://github.com/microsoft/TinyTroupe",
   "stars": 7796,
-  "forks": 700,
-  "openIssues": 84,
+  "forks": 699,
+  "openIssues": 83,
   "pushedAt": "2026-12-16T18:52:51Z",
   "language": "Jupyter Notebook",
   "latestRelease": {
@@ -2418,7 +2418,7 @@
   "label": "Deployable generative-agent town",
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
-  "stars": 10988,
+  "stars": 10992,
   "forks": 1291,
   "openIssues": 81,
   "pushedAt": "2026-12-08T23:04:57Z",
@@ -2706,7 +2706,7 @@
    },
    {
     "date": "2026-12-28",
-    "stars": 10988
+    "stars": 10992
    }
   ]
  },
@@ -2718,8 +2718,8 @@
   "url": "https://github.com/expectedparrot/edsl",
   "stars": 528,
   "forks": 102,
-  "openIssues": 58,
-  "pushedAt": "2026-12-28T02:12:09Z",
+  "openIssues": 62,
+  "pushedAt": "2026-12-28T21:14:09Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -4221,7 +4221,7 @@
   "label": "Multi-agent simulation framework",
   "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
   "url": "https://github.com/OpenBMB/AgentVerse",
-  "stars": 5184,
+  "stars": 5185,
   "forks": 522,
   "openIssues": 41,
   "pushedAt": "2024-09-09T05:47:44Z",
@@ -4515,7 +4515,7 @@
    },
    {
     "date": "2026-12-28",
-    "stars": 5184
+    "stars": 5185
    }
   ]
  }
