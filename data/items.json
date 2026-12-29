@@ -1,5 +1,102 @@
 [
  {
+  "id": "55d66fc9efde",
+  "url": "https://bsky.app/profile/nitishagar.bsky.social/post/3n5sumi3n5r2h",
+  "title": "120 synthetic respondents and 604 humans reached the same headline. But 84% of synthetic answers used UX terminology vs about 70% of humans, and far fewer distinct answers survived. Simulated users get the average right and lose the tail. #AI #UserResearch #UX",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Nitish Agarwal",
+   "handle": "@nitishagar.bsky.social",
+   "url": "https://bsky.app/profile/nitishagar.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xzf2ya5sju25dxpeve5jpgku/bafkreie22kphsp62mphoknexni2xyvcb4ux4e7hquvwftp2o2ubqjugjna"
+  },
+  "publishedAt": "2026-12-29T14:31:21.015Z",
+  "firstSeenAt": "2026-12-29T19:58:52.840Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 6,
+  "verdict": {
+   "by": "llm",
+   "reason": "Synthetic respondents validation against humans"
+  },
+  "metrics": {
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post compares 120 synthetic respondents with 604 humans: same headline finding, but synthetic answers used more UX terminology and had fewer distinct answers."
+ },
+ {
+  "id": "c8c2d20206dd",
+  "url": "https://bsky.app/profile/nitishagar.bsky.social/post/3n5sswqtp3c2j",
+  "title": "A July 2026 Nature study of 70 preregistered experiments found GPT-4 predictions strongly correlated with real treatment effects. The model systematically overestimated effect sizes. Synthetic users tell you which option wins, never by how much. #AI #UserResearch #LLMs",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Nitish Agarwal",
+   "handle": "@nitishagar.bsky.social",
+   "url": "https://bsky.app/profile/nitishagar.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xzf2ya5sju25dxpeve5jpgku/bafkreie22kphsp62mphoknexni2xyvcb4ux4e7hquvwftp2o2ubqjugjna"
+  },
+  "publishedAt": "2026-12-29T14:01:18.248Z",
+  "firstSeenAt": "2026-12-29T19:58:52.840Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of LLM-predicted human experiment results"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post cites a July 2026 Nature study of 70 preregistered experiments where GPT-4 predictions correlated with real treatment effects but overestimated effect sizes."
+ },
+ {
+  "id": "6d2f3ad4ca72",
+  "url": "https://arxiv.org/abs/2612.44975",
+  "title": "Aligning LLMs with Human Response Distributions via Energy Score Post-Training",
+  "snippet": "Large language models (LLMs) are increasingly used as synthetic stand-ins for human populations in market research, survey simulation, and social experiments. However, these LLM-based digital twins cannot reproduce the variation seen in human responses when the same prompt is repeated; instead their responses are concentrated on a few answers. We propose Energy Score POst-Training (ESPOT) to fine-tune LLMs to match the distribution of human responses to open-ended questions. The energy score balances the fidelity to human responses with diversity of responses so that LLM responses don't collapse into a narrow range. Moreover, the energy score uses only human reviews and LLM-generated…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Yu-Shiou Willy Lin",
+   "Kaizheng Wang",
+   "Yaqi Duan",
+   "Garud Iyengar"
+  ],
+  "publishedAt": "2026-12-28T15:02:17.000Z",
+  "firstSeenAt": "2026-12-29T19:58:52.840Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CL"
+  ],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Improving LLM synthetic respondents' distributional fidelity"
+  },
+  "aiSummary": "ESPOT fine-tunes LLMs with an energy score so LLM digital twins match the distribution and diversity of human responses to open-ended questions."
+ },
+ {
   "id": "d4921deda4c3",
   "url": "https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0",
   "title": "tsinghua-fib-lab/AgentSociety agentsociety2-v2.13.0 — AgentSociety2 2.13.0",
@@ -25,7 +122,7 @@
    "reason": "Release of LLM-driven society simulation platform"
   },
   "metrics": {
-   "stars": 1470
+   "stars": 1471
   },
   "aiSummary": "AgentSociety2 v2.13.0 adds persistent research workspace progress, a literature library with reading tools, usage and budget tracking for Claude and Codex, and an experiment tree showing seeds and replays."
  },
@@ -63,6 +160,72 @@
    "replies": 0
   },
   "aiSummary": "Release v1.0.0 of clauxel/mirofish-stance-flows, a tool comparing agent stances across simulation rounds to separate opinion changes from membership changes."
+ },
+ {
+  "id": "2493c55488e1",
+  "url": "https://arxiv.org/abs/2612.42560",
+  "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+  "snippet": "Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or extreme compute remains a fundamental challenge. Existing societal simulators force an unfavorable trade-off: large language model (LLM) agent swarms drift toward polite consensus or alarmist persona echoes while requiring multi-GPU clusters, whereas classical differential equations average away local contact networks, income disparities, and sudden tipping points. We present AInur, a dual-layer differentiable agent-based simulator so agencies can rehearse high-stakes policy interventions before real communities bear the consequences. Rather…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Sanjay Das",
+   "Ethan Seefried",
+   "Tirthankar Ghosal"
+  ],
+  "publishedAt": "2026-12-26T06:11:10.000Z",
+  "firstSeenAt": "2026-12-29T19:58:52.840Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.MA"
+  ],
+  "score": 7,
+  "verdict": {
+   "by": "llm",
+   "reason": "Societal simulation alternative to LLM agent swarms"
+  },
+  "metrics": {},
+  "aiSummary": "AInur is a dual-layer differentiable agent-based simulator for population-scale crisis and policy rehearsal that avoids per-agent LLMs, addressing consensus drift and compute costs of LLM swarms."
+ },
+ {
+  "id": "54438da67b50",
+  "url": "https://arxiv.org/abs/2612.42537",
+  "title": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
+  "snippet": "Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is influenced by incentives in the game, their understanding of the rules, and the identities of the players they represent. In this work we use Claude agents to study a game where five middle powers including a regulatory market bloc (e.g., the European Union) invest in frontier AI oversight research, while the United States and China respond. We consider 7,776 total policy profiles and estimate payoffs for each. We identify three pure-strategy Nash equilibrium, including a coordination trap in which all five middle powers invest in their own…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Yosra Kazemi",
+   "Linh Le",
+   "Rishika Bansal",
+   "Melanie Bui",
+   "Mohsena Akter Drishty",
+   "My Chiffon Nguyen",
+   "Zachary Schlosser",
+   "David Williams-King"
+  ],
+  "publishedAt": "2026-12-26T04:48:24.000Z",
+  "firstSeenAt": "2026-12-29T19:58:52.840Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CY"
+  ],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM agents simulating national actors' behavior"
+  },
+  "aiSummary": "Paper uses Claude agents in a social simulation game where middle powers invest in AI oversight research, analyzing 7,776 policy profiles and three pure-strategy Nash equilibria."
  },
  {
   "id": "75d488c65816",

@@ -38075,6 +38075,241 @@
    "at": "2026-12-29T07:10:28.907Z",
    "by": "rules",
    "title": "Australian Authorities Warn of Dangerous 'Happy Water' Drug Cocktail Linked to Overdoses and Assaults 🤖 IA: It's not cl"
+  },
+  "527dadd40d9d": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning"
+  },
+  "f8cff58a8db1": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "WorldClaw 2.0: Agentic Generation of Interactive 3D Worlds"
+  },
+  "fbec74cdd52d": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "AdMuse Playable: An Agent for Automated Interactive Ad Production"
+  },
+  "69235b7438f7": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "SUPACODER: A Biren GPU Kernel Agent with Execution-Feedback Reinforcement Learning"
+  },
+  "bf31382df968": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex"
+  },
+  "904d6f332bce": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
+  },
+  "5f1cd447426d": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Real-Time Computer Use Agents with Asymmetric Self-Play"
+  },
+  "c68cdb69797a": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "FileMem: Remembering Personal Files at the Right Level of Detail"
+  },
+  "8fff155adf62": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference"
+  },
+  "80352e973e73": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration"
+  },
+  "64e97408fd30": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation"
+  },
+  "f0356aadc3e7": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs"
+  },
+  "1245383c2f13": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Decision Assistants"
+  },
+  "b6d47b6ee709": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "llm",
+   "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation"
+  },
+  "1e4ba0e1ce91": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models"
+  },
+  "a7e922ea68cd": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation"
+  },
+  "d96550efe798": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome"
+  },
+  "e8ed8f19a08b": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction"
+  },
+  "e275c55f0961": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers"
+  },
+  "aebd8bf44824": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "OMNIVIA Technical Report"
+  },
+  "c65b17ff0e30": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader"
+  },
+  "12944bb77134": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents"
+  },
+  "64ae4c276233": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose"
+  },
+  "7b87bae9217d": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines"
+  },
+  "fdb7d1cc01c0": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "llm",
+   "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs"
+  },
+  "8c2f48b7b397": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Social Robots and Loneliness: A Meta-Analysis"
+  },
+  "0a28fe6287c0": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation"
+  },
+  "2392aa2faec2": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents"
+  },
+  "a20819dde19c": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "llm",
+   "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback"
+  },
+  "004dd497edac": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction"
+  },
+  "cb642c41c4bb": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Contextual Person Search with Extended Identity"
+  },
+  "9e7be695ed6d": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Artificial Intelligence: Rethinking Human-Centric Benchmarks and Cognition"
+  },
+  "dc34b55818e0": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Teradyne Robotics opens Bengaluru R&D centre to accelerate Indian manufacturer automation"
+  },
+  "e1522aeed84c": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "2026 spotlight #3: Year of the pivot"
+  },
+  "d6fde7a1483f": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "India physical AI market projected to reach $8.8 bn by 2030"
+  },
+  "f2741cad422d": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "📣 San Francisco Sales & Marketing Roles With Multiple High-OTE Openings"
+  },
+  "a9ea35fe448f": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Key facts: Salesforce revenue rises 13%; closes or announces more than a dozen deals"
+  },
+  "de06e1a9c0ca": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Ask HN: Would you rent out your local AI model?"
+  },
+  "cf82776580e9": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Show HN: Couldn't buy a Christmas Tree so I vibe-coded one"
+  },
+  "c6f70b496a8c": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps"
+  },
+  "533f5b29c9c5": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Show HN: Nimblechonk-Mistral 5 Nano, lossless 150/3k TPS d/p, 5070 Ti, 32GB RAM"
+  },
+  "eba0db2bc9c7": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "\"Testing graph databases for concurrency bugs: how 50 successful writes became 3\" by Surya Prasanth #open-source #databa"
+  },
+  "2de70765673c": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "\"Beyond Pass Rates: 120 Kiro CLI Runs, an Impossible Task and Two Sentences of Steering\" by Mohd Tariq #kiro #ai-agents "
+  },
+  "44d14efb082e": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "\"Building Secure and Reliable AI Agents on AWS\" by Vankayala Veera Naga Vara Prasad #artificial-intelligence #generative"
+  },
+  "2091f6aa9949": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "What Is AI? A Guide to Machine Learning, Generative AI and Agents Artificial intelligence is no longer just a research c"
+  },
+  "8081646ef128": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "\"Agent Harnesses and Evals on AWS: A Practical Guide\" by Ayush Suryawanshi #amazon-bedrock-agentcore #ai-agents #testing"
+  },
+  "d12944e9e405": {
+   "at": "2026-12-29T19:58:52.840Z",
+   "by": "rules",
+   "title": "Erba Gatta: il segreto della pianta che fa impazzire i gatti con effetti incredibili #ErbaGatta #Catnip #GattiFelici"
   }
  },
  "repos": {
@@ -38084,7 +38319,7 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 88983,
+   "stars": 89014,
    "forks": 13449,
    "openIssues": 283,
    "pushedAt": "2026-10-16T03:32:19Z",
@@ -38382,7 +38617,7 @@
     },
     {
      "date": "2026-12-29",
-     "stars": 88983
+     "stars": 89014
     }
    ]
   },
@@ -38392,8 +38627,8 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42928,
-   "forks": 7645,
+   "stars": 42925,
+   "forks": 7644,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
    "language": "Python",
@@ -38684,7 +38919,7 @@
     },
     {
      "date": "2026-12-29",
-     "stars": 42928
+     "stars": 42925
     }
    ]
   },
@@ -39298,7 +39533,7 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5573,
+   "stars": 5575,
    "forks": 682,
    "openIssues": 61,
    "pushedAt": "2026-12-21T10:09:03Z",
@@ -39596,7 +39831,7 @@
     },
     {
      "date": "2026-12-29",
-     "stars": 5573
+     "stars": 5575
     }
    ]
   },
@@ -39606,9 +39841,9 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 2035,
-   "forks": 446,
-   "openIssues": 96,
+   "stars": 2036,
+   "forks": 448,
+   "openIssues": 99,
    "pushedAt": "2026-12-22T22:21:47Z",
    "language": "Python",
    "latestRelease": {
@@ -39904,7 +40139,7 @@
     },
     {
      "date": "2026-12-29",
-     "stars": 2035
+     "stars": 2036
     }
    ]
   },
@@ -39914,10 +40149,10 @@
    "org": "tsinghua-fib",
    "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
    "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-   "stars": 1470,
+   "stars": 1471,
    "forks": 231,
-   "openIssues": 28,
-   "pushedAt": "2026-12-27T15:34:59Z",
+   "openIssues": 33,
+   "pushedAt": "2026-12-29T16:55:36Z",
    "language": "Python",
    "latestRelease": {
     "tag": "agentsociety2-v2.13.0",
@@ -40212,7 +40447,7 @@
     },
     {
      "date": "2026-12-29",
-     "stars": 1470
+     "stars": 1471
     }
    ]
   },
@@ -40222,7 +40457,7 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7796,
+   "stars": 7799,
    "forks": 699,
    "openIssues": 83,
    "pushedAt": "2026-12-16T18:52:51Z",
@@ -40520,7 +40755,7 @@
     },
     {
      "date": "2026-12-29",
-     "stars": 7796
+     "stars": 7799
     }
    ]
   },
@@ -40529,7 +40764,7 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10992,
+   "stars": 10994,
    "forks": 1293,
    "openIssues": 81,
    "pushedAt": "2026-12-08T23:04:57Z",
@@ -40821,7 +41056,7 @@
     },
     {
      "date": "2026-12-29",
-     "stars": 10992
+     "stars": 10994
     }
    ]
   },
@@ -40832,9 +41067,9 @@
    "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 528,
-   "forks": 102,
+   "forks": 103,
    "openIssues": 60,
-   "pushedAt": "2026-12-28T22:58:51Z",
+   "pushedAt": "2026-12-29T10:44:25Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
