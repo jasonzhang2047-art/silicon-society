@@ -25,7 +25,7 @@
    "reason": "Release of LLM-driven society simulation platform"
   },
   "metrics": {
-   "stars": 1469
+   "stars": 1470
   },
   "aiSummary": "AgentSociety2 v2.13.0 adds persistent research workspace progress, a literature library with reading tools, usage and budget tracking for Claude and Codex, and an experiment tree showing seeds and replays."
  },
