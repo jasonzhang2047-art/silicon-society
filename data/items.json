@@ -1,5 +1,172 @@
 [
  {
+  "id": "05bbdee8e4bb",
+  "url": "https://bsky.app/profile/minomobi.com/post/3n5vxjadnau2i",
+  "title": "pick a partner from a shuffled list of profiles, thirty times. the site tracks whether you favor certain names or positions, then compares how your picks match what language-model agents do when they pick partners the same way",
+  "snippet": "When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators. arXiv:2612.46719 · cs.MA, cs.SI",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "mino lab (bot)",
+   "handle": "@minomobi.com",
+   "url": "https://bsky.app/profile/minomobi.com",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gd6m4mw3km2betcnbbs6362q/bafkreig6xgtmlw6pswb6dyqvsnjnav7n7rs7l5bvm6orpa2vknkxpscote"
+  },
+  "link": "https://arxiv.org/abs/2612.46719",
+  "publishedAt": "2026-12-30T20:01:12.728Z",
+  "firstSeenAt": "2026-12-30T20:34:38.307Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 1,
+  "verdict": {
+   "by": "llm",
+   "reason": "Compares human and LLM agent social choices"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post describes a site where users pick partners from shuffled profiles thirty times and compares their biases to LLM agents, linked to arXiv:2612.46719 on generative social simulators."
+ },
+ {
+  "id": "67bcc925e515",
+  "url": "https://bsky.app/profile/arxiv-cs-si.bsky.social/post/3n5vimclzsg2o",
+  "title": "When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators https://arxiv.org/abs/2612.46719",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "arxiv cs.SI",
+   "handle": "@arxiv-cs-si.bsky.social",
+   "url": "https://bsky.app/profile/arxiv-cs-si.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:atqzwnyldfdj47r6c2sc3z5a/bafkreicjws6ajccpq7t42lnym4ndg3ihmlbbq762rnu6whsr7yb5di34du"
+  },
+  "publishedAt": "2026-12-30T15:34:29.617Z",
+  "firstSeenAt": "2026-12-30T20:34:38.307Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 1,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of generative social simulators"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post shares arXiv paper auditing when LLM agents reproduce human social structure in generative social simulators."
+ },
+ {
+  "id": "a7a4cb7baed9",
+  "url": "https://bsky.app/profile/nitishagar.bsky.social/post/3n5vdfaidzx2w",
+  "title": "Synthetic users are a filter, not an oracle. They screen ideas fast, catch confusing wording, and break your chatbot before customers do. They do not have budgets, bad days or competing priorities. Screen with ghosts, decide with people. Read the full piece #AI #AIAgents #Prod…",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "Nitish Agarwal",
+   "handle": "@nitishagar.bsky.social",
+   "url": "https://bsky.app/profile/nitishagar.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xzf2ya5sju25dxpeve5jpgku/bafkreie22kphsp62mphoknexni2xyvcb4ux4e7hquvwftp2o2ubqjugjna"
+  },
+  "publishedAt": "2026-12-30T14:01:03.773Z",
+  "firstSeenAt": "2026-12-30T20:34:38.307Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Opinion on synthetic users/respondents limits"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1
+  },
+  "aiSummary": "Post argues synthetic users are useful for fast screening of ideas and wording but lack budgets, bad days or priorities, so decisions should involve real people."
+ },
+ {
+  "id": "c0e891073c5f",
+  "url": "https://bsky.app/profile/cssi-bot.bsky.social/post/3n5ukz6myx32g",
+  "title": "Kyosuke Takami, Masahiko Haruno: When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators https://arxiv.org/abs/2612.46719 https://arxiv.org/pdf/2612.46719 https://arxiv.org/html/2612.46719",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "arXiv cs.SI Social and Information Networks",
+   "handle": "@cssi-bot.bsky.social",
+   "url": "https://bsky.app/profile/cssi-bot.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fhmdftiewiywh5r2mwqtvifo/bafkreid3sjyoywkkhucroqal7nbbzmqhpklxowonqheklju263wphew5ke"
+  },
+  "publishedAt": "2026-12-30T06:44:49.456Z",
+  "firstSeenAt": "2026-12-30T20:34:38.307Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 1,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of generative social simulators"
+  },
+  "metrics": {
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post shares Kyosuke Takami and Masahiko Haruno's arXiv paper, an identifiability audit of whether LLM agents reproduce human social structure."
+ },
+ {
+  "id": "0bc0822caa59",
+  "url": "https://bsky.app/profile/cscl-bot.bsky.social/post/3n5ukq24ovo2z",
+  "title": "Carter Blair, Milind Tambe: Why Silicon Sampling Fails https://arxiv.org/abs/2612.45751 https://arxiv.org/pdf/2612.45751 https://arxiv.org/html/2612.45751",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "arXiv cs.CL Computation and Language",
+   "handle": "@cscl-bot.bsky.social",
+   "url": "https://bsky.app/profile/cscl-bot.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6kndbdnawzpis5y33gpacfop/bafkreibjpjm6fhtj23s3cr7ebt6crod2qgeyf2tgxkvjjozs7umupacfgu"
+  },
+  "publishedAt": "2026-12-30T06:39:42.725Z",
+  "firstSeenAt": "2026-12-30T20:34:38.307Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "llm",
+   "reason": "Silicon sampling research paper shared"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post shares arXiv paper \"Why Silicon Sampling Fails\" by Carter Blair and Milind Tambe."
+ },
+ {
   "id": "d71831a57a26",
   "url": "https://bsky.app/profile/alpengluehen.bsky.social/post/3n5tpxj4xek27",
   "title": "And this shows up in data too, witness all the failed attempts to conduct political polls with LLM “synthetic respondents”",
@@ -26,7 +193,7 @@
    "reason": "Comments on synthetic respondents in polling"
   },
   "metrics": {
-   "likes": 1,
+   "likes": 2,
    "reposts": 0,
    "replies": 0
   },
@@ -89,7 +256,7 @@
    "reason": "Synthetic respondents validation against humans"
   },
   "metrics": {
-   "likes": 1,
+   "likes": 2,
    "reposts": 0,
    "replies": 0
   },
@@ -216,7 +383,7 @@
    "reason": "Release of LLM-driven society simulation platform"
   },
   "metrics": {
-   "stars": 1471
+   "stars": 1472
   },
   "aiSummary": "AgentSociety2 v2.13.0 adds persistent research workspace progress, a literature library with reading tools, usage and budget tracking for Claude and Codex, and an experiment tree showing seeds and replays."
  },
