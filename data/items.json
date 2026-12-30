@@ -1,5 +1,68 @@
 [
  {
+  "id": "d71831a57a26",
+  "url": "https://bsky.app/profile/alpengluehen.bsky.social/post/3n5tpxj4xek27",
+  "title": "And this shows up in data too, witness all the failed attempts to conduct political polls with LLM “synthetic respondents”",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "wanderer among peaks of light 🏳️‍⚧️",
+   "handle": "@alpengluehen.bsky.social",
+   "url": "https://bsky.app/profile/alpengluehen.bsky.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:m5dmd4sskypor2cv3x3cg6lv/bafkreifzphqityzitghu6c4o3vdtxrzr5n7qnj3qdny3t7x5npizhau724"
+  },
+  "publishedAt": "2026-12-29T22:40:42.353Z",
+  "firstSeenAt": "2026-12-30T06:32:05.253Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Comments on synthetic respondents in polling"
+  },
+  "metrics": {
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "A Bluesky post points to failed attempts to conduct political polls with LLM synthetic respondents as evidence of a broader point."
+ },
+ {
+  "id": "62f51e049a31",
+  "url": "https://arxiv.org/abs/2612.46719",
+  "title": "When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators",
+  "snippet": "Social simulators based on large language models (LLMs) are often evaluated by their ability to reproduce real social structures. However, realistic-looking structure does not necessarily imply realistic agent behavior: it may arise from simulator architecture or superficial prompt features. We introduce the Simulator Identifiability Audit, a framework for testing whether emergent social structure is attributable to an LLM agent policy. The audit compares each simulator with an architecture-matched random twin that replaces LLM choices by chance while holding the rest of the simulator fixed, evaluates both at matched edge counts, and permutes labels to separate effects of simulated…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Kyosuke Takami",
+   "Masahiko Haruno"
+  ],
+  "publishedAt": "2026-12-29T14:43:26.000Z",
+  "firstSeenAt": "2026-12-30T06:32:05.253Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.SI"
+  ],
+  "score": 2,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of LLM-based social simulators"
+  },
+  "metrics": {},
+  "aiSummary": "The paper introduces the Simulator Identifiability Audit, comparing LLM social simulators with architecture-matched random twins to test whether emergent social structure stems from the LLM agent policy."
+ },
+ {
   "id": "55d66fc9efde",
   "url": "https://bsky.app/profile/nitishagar.bsky.social/post/3n5sumi3n5r2h",
   "title": "120 synthetic respondents and 604 humans reached the same headline. But 84% of synthetic answers used UX terminology vs about 70% of humans, and far fewer distinct answers survived. Simulated users get the average right and lose the tail. #AI #UserResearch #UX",
@@ -66,6 +129,36 @@
   "aiSummary": "Post cites a July 2026 Nature study of 70 preregistered experiments where GPT-4 predictions correlated with real treatment effects but overestimated effect sizes."
  },
  {
+  "id": "fc6a74530060",
+  "url": "https://arxiv.org/abs/2612.45751",
+  "title": "Why Silicon Sampling Fails",
+  "snippet": "In silicon sampling, a language model answers a survey hundreds of times, each time as a different simulated person, or persona. We show that personas fail to capture how a person's answers go together, for example, whether residents who expect a flood are more likely to evacuate. Across ten surveys and six language models, regression effects estimated from personas are less accurate than simply assuming that every effect is zero. Yet when asked for the effects directly, the same models are about as accurate as a sample of 200 real respondents. Why, then, do personas perform so poorly? Personas give their demographic group's most common answer far more often than real respondents do. We…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Carter Blair",
+   "Milind Tambe"
+  ],
+  "publishedAt": "2026-12-29T01:35:24.000Z",
+  "firstSeenAt": "2026-12-30T06:32:05.253Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.CL"
+  ],
+  "score": 8,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation study of silicon sampling personas"
+  },
+  "metrics": {},
+  "aiSummary": "Across ten surveys and six language models, persona-based silicon sampling estimates regression effects less accurately than assuming zero effects, partly because personas overgive their group's most common answer."
+ },
+ {
   "id": "6d2f3ad4ca72",
   "url": "https://arxiv.org/abs/2612.44975",
   "title": "Aligning LLMs with Human Response Distributions via Energy Score Post-Training",
@@ -94,7 +187,8 @@
    "by": "llm",
    "reason": "Improving LLM synthetic respondents' distributional fidelity"
   },
-  "aiSummary": "ESPOT fine-tunes LLMs with an energy score so LLM digital twins match the distribution and diversity of human responses to open-ended questions."
+  "aiSummary": "ESPOT fine-tunes LLMs with an energy score so LLM digital twins match the distribution and diversity of human responses to open-ended questions.",
+  "metrics": {}
  },
  {
   "id": "d4921deda4c3",
@@ -225,7 +319,8 @@
    "by": "llm",
    "reason": "LLM agents simulating national actors' behavior"
   },
-  "aiSummary": "Paper uses Claude agents in a social simulation game where middle powers invest in AI oversight research, analyzing 7,776 policy profiles and three pure-strategy Nash equilibria."
+  "aiSummary": "Paper uses Claude agents in a social simulation game where middle powers invest in AI oversight research, analyzing 7,776 policy profiles and three pure-strategy Nash equilibria.",
+  "metrics": {}
  },
  {
   "id": "75d488c65816",

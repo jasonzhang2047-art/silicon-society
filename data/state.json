@@ -38310,6 +38310,176 @@
    "at": "2026-12-29T19:58:52.840Z",
    "by": "rules",
    "title": "Erba Gatta: il segreto della pianta che fa impazzire i gatti con effetti incredibili #ErbaGatta #Catnip #GattiFelici"
+  },
+  "e27102beeeca": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Code-Guided Policy Learning"
+  },
+  "5c4eef926698": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Keepace.ai 1.5: Better Workout Design by Internalizing Domain Expertise"
+  },
+  "d3c10e6e4cfc": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermedi"
+  },
+  "0dcc0d3d604a": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "When Agents Can Rewrite Model Weights"
+  },
+  "037b52eb9a86": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+  },
+  "adfd2db599be": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors"
+  },
+  "8dd095b9509e": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement"
+  },
+  "d1e87d4ba6d8": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering"
+  },
+  "25c6062a5796": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis"
+  },
+  "266731ba633e": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "llm",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming"
+  },
+  "de126e387041": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers"
+  },
+  "397838f231dd": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning"
+  },
+  "2612772ccf9b": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models"
+  },
+  "aec28c290f4d": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "ChangeJEPA: Learning and Planning in the Space of Changes"
+  },
+  "04e2405cb6fa": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models"
+  },
+  "0b7d174be13c": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices"
+  },
+  "cafe6f271739": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search"
+  },
+  "9dad09749b0f": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Human-Centered Reinforcement Learning"
+  },
+  "ebeca87cef0f": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation"
+  },
+  "a457ed371ad3": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents"
+  },
+  "b6c560829af1": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction w"
+  },
+  "eed5968ead55": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation"
+  },
+  "65cfe18d1552": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction"
+  },
+  "ca957500b405": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US"
+  },
+  "e3ca722b00f4": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising"
+  },
+  "8da7a4954a89": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Beijing Tianyao Hongtu Technology"
+  },
+  "d3b57fceb663": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "AI Data Quality Startup Pebblous Raises USD 2.2M Bridge Round Led by Bluepoint Partners"
+  },
+  "13c7206447f0": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Show HN: Lemon-pi, the fastest inference plugin for pi agent to run local models"
+  },
+  "36e2318df6d3": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Because yes, jackass, it turns out DOLPHIN knows about nintendo's lawyers! And they thus have an extremely strict AI pol"
+  },
+  "f11a1db3a9a4": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Beta 11 is published. check it out at: culm.dev #agent-native #agentic-ai #ai #ai-agents #ai-coding #animations #develop"
+  },
+  "8c55e6246844": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "\"What Happens When AI Agents Get Access to Your Cloud Infrastructure?\" by Malaika Adnan #ai-agents #cloud-security #iam "
+  },
+  "4cfb8b532560": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "AI-generated text could be pleasant to read in small doses, but I think there are some hallmarks of AI writing that woul"
+  },
+  "14d87e5c81de": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "Le ideologie non solo non sono morte, ma rispuntano fuori come zombie dalle tombe... Senza alcun bisogno di esserci anda"
+  },
+  "a4a2a2d670f3": {
+   "at": "2026-12-30T06:32:05.253Z",
+   "by": "rules",
+   "title": "A Nov 18 SkillCFI preprint found a tool allowlist let all 80 tested workflow violations execute. An evidence-aware gate "
   }
  },
  "repos": {
@@ -38319,7 +38489,7 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 89014,
+   "stars": 89029,
    "forks": 13449,
    "openIssues": 283,
    "pushedAt": "2026-10-16T03:32:19Z",
@@ -38618,6 +38788,10 @@
     {
      "date": "2026-12-29",
      "stars": 89014
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 89029
     }
    ]
   },
@@ -38627,8 +38801,8 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42925,
-   "forks": 7644,
+   "stars": 42926,
+   "forks": 7645,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
    "language": "Python",
@@ -38920,6 +39094,10 @@
     {
      "date": "2026-12-29",
      "stars": 42925
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 42926
     }
    ]
   },
@@ -38929,7 +39107,7 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22515,
+   "stars": 22517,
    "forks": 3148,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
@@ -39222,6 +39400,10 @@
     {
      "date": "2026-12-29",
      "stars": 22515
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 22517
     }
    ]
   },
@@ -39524,6 +39706,10 @@
     {
      "date": "2026-12-29",
      "stars": 653
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 653
     }
    ]
   },
@@ -39533,8 +39719,8 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5575,
-   "forks": 682,
+   "stars": 5576,
+   "forks": 683,
    "openIssues": 61,
    "pushedAt": "2026-12-21T10:09:03Z",
    "language": "Python",
@@ -39832,6 +40018,10 @@
     {
      "date": "2026-12-29",
      "stars": 5575
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 5576
     }
    ]
   },
@@ -39841,10 +40031,10 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 2036,
-   "forks": 448,
+   "stars": 2038,
+   "forks": 451,
    "openIssues": 99,
-   "pushedAt": "2026-12-22T22:21:47Z",
+   "pushedAt": "2026-12-29T20:17:58Z",
    "language": "Python",
    "latestRelease": {
     "tag": "v2.4.0",
@@ -40140,6 +40330,10 @@
     {
      "date": "2026-12-29",
      "stars": 2036
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 2038
     }
    ]
   },
@@ -40448,6 +40642,10 @@
     {
      "date": "2026-12-29",
      "stars": 1471
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 1471
     }
    ]
   },
@@ -40457,7 +40655,7 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7799,
+   "stars": 7800,
    "forks": 699,
    "openIssues": 83,
    "pushedAt": "2026-12-16T18:52:51Z",
@@ -40756,6 +40954,10 @@
     {
      "date": "2026-12-29",
      "stars": 7799
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 7800
     }
    ]
   },
@@ -40764,9 +40966,9 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10994,
+   "stars": 10995,
    "forks": 1293,
-   "openIssues": 81,
+   "openIssues": 82,
    "pushedAt": "2026-12-08T23:04:57Z",
    "language": "TypeScript",
    "history": [
@@ -41057,6 +41259,10 @@
     {
      "date": "2026-12-29",
      "stars": 10994
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 10995
     }
    ]
   },
@@ -41067,9 +41273,9 @@
    "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 528,
-   "forks": 103,
+   "forks": 105,
    "openIssues": 60,
-   "pushedAt": "2026-12-29T10:44:25Z",
+   "pushedAt": "2026-12-30T03:00:59Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -41364,6 +41570,10 @@
     },
     {
      "date": "2026-12-29",
+     "stars": 528
+    },
+    {
+     "date": "2026-12-30",
      "stars": 528
     }
    ]
@@ -41673,6 +41883,10 @@
     {
      "date": "2026-12-29",
      "stars": 354
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 354
     }
    ]
   },
@@ -41975,6 +42189,10 @@
     {
      "date": "2026-12-29",
      "stars": 255
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 255
     }
    ]
   },
@@ -42275,6 +42493,10 @@
     },
     {
      "date": "2026-12-29",
+     "stars": 1412
+    },
+    {
+     "date": "2026-12-30",
      "stars": 1412
     }
    ]
@@ -42583,6 +42805,10 @@
     {
      "date": "2026-12-29",
      "stars": 39
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 39
     }
    ]
   },
@@ -42591,9 +42817,9 @@
    "label": "Multi-agent simulation framework",
    "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
    "url": "https://github.com/OpenBMB/AgentVerse",
-   "stars": 5185,
-   "forks": 522,
-   "openIssues": 41,
+   "stars": 5186,
+   "forks": 523,
+   "openIssues": 42,
    "pushedAt": "2024-09-09T05:47:44Z",
    "language": "JavaScript",
    "latestRelease": {
@@ -42890,6 +43116,10 @@
     {
      "date": "2026-12-29",
      "stars": 5185
+    },
+    {
+     "date": "2026-12-30",
+     "stars": 5186
     }
    ]
   }
