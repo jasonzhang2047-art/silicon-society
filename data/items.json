@@ -1,5 +1,39 @@
 [
  {
+  "id": "7b4769920b19",
+  "url": "https://bsky.app/profile/ai-firehose.column.social/post/3n5xpvyju4i2k",
+  "title": "A study shows AI personas in surveys can distort answers, yielding less reliable insights than assuming no relationships. By directly asking models for statistics, researchers can achieve accuracy close to real respondents, transforming survey methods. https://arxiv.org/abs/26…",
+  "snippet": "Why Silicon Sampling Fails. ArXiv link for Why Silicon Sampling Fails",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "AI Firehose",
+   "handle": "@ai-firehose.column.social",
+   "url": "https://bsky.app/profile/ai-firehose.column.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreicxojulisujqhiyrcaik4kdas7o4qaz4ludj2l3ove7kimyz5hysi"
+  },
+  "link": "https://arxiv.org/abs/2612.45751",
+  "publishedAt": "2026-12-31T12:50:30.201Z",
+  "firstSeenAt": "2026-12-31T19:52:32.094Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "rules",
+   "reason": "silicon sampling, personas"
+  },
+  "metrics": {
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0
+  }
+ },
+ {
   "id": "cfc6d15f9d4a",
   "url": "https://bsky.app/profile/ai-firehose.column.social/post/3n5wgkuseih2j",
   "title": "New research indicates that silicon sampling with AI personas fails to accurately capture relationships between answers, often performing worse than no-relationship assumptions. Direct requests for statistical insights yield results comparable to real respondents. https://arxi…",
@@ -163,7 +197,8 @@
    "by": "llm",
    "reason": "LLM-driven multi-agent social simulation framework"
   },
-  "aiSummary": "SoulStage is a multi-agent social simulation framework supporting ongoing human participation with autonomous AI companions, using dual message loops and a persistent memory hierarchy."
+  "aiSummary": "SoulStage is a multi-agent social simulation framework supporting ongoing human participation with autonomous AI companions, using dual message loops and a persistent memory hierarchy.",
+  "metrics": {}
  },
  {
   "id": "c0e891073c5f",
@@ -230,6 +265,40 @@
    "replies": 0
   },
   "aiSummary": "Post shares arXiv paper \"Why Silicon Sampling Fails\" by Carter Blair and Milind Tambe."
+ },
+ {
+  "id": "93b51873036a",
+  "url": "https://arxiv.org/abs/2612.49042",
+  "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+  "snippet": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based…",
+  "category": "research",
+  "source": {
+   "kind": "huggingface",
+   "name": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.49042"
+  },
+  "authors": [
+   "Zihan Chen",
+   "Di Zhu",
+   "Zixuan Li",
+   "Lei Nico Zheng"
+  ],
+  "publishedAt": "2026-12-30T00:00:00.000Z",
+  "firstSeenAt": "2026-12-31T19:52:32.094Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "hf-trending"
+  ],
+  "score": 4,
+  "verdict": {
+   "by": "rules",
+   "reason": "simulated users"
+  },
+  "metrics": {
+   "upvotes": 0,
+   "comments": 1
+  }
  },
  {
   "id": "d71831a57a26",

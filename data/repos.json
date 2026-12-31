@@ -5,7 +5,7 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 89058,
+  "stars": 89085,
   "forks": 13453,
   "openIssues": 284,
   "pushedAt": "2026-10-16T03:32:19Z",
@@ -311,7 +311,7 @@
    },
    {
     "date": "2026-12-31",
-    "stars": 89058
+    "stars": 89085
    }
   ]
  },
@@ -321,7 +321,7 @@
   "org": "mirofish",
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
-  "stars": 42924,
+  "stars": 42923,
   "forks": 7641,
   "openIssues": 5,
   "pushedAt": "2026-12-05T08:59:01Z",
@@ -621,7 +621,7 @@
    },
    {
     "date": "2026-12-31",
-    "stars": 42924
+    "stars": 42923
    }
   ]
  },
@@ -631,7 +631,7 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22520,
+  "stars": 22521,
   "forks": 3147,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
@@ -931,7 +931,7 @@
    },
    {
     "date": "2026-12-31",
-    "stars": 22520
+    "stars": 22521
    }
   ]
  },
@@ -1251,7 +1251,7 @@
   "org": "camel-ai",
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
-  "stars": 5582,
+  "stars": 5583,
   "forks": 682,
   "openIssues": 61,
   "pushedAt": "2026-12-21T10:09:03Z",
@@ -1557,7 +1557,7 @@
    },
    {
     "date": "2026-12-31",
-    "stars": 5582
+    "stars": 5583
    }
   ]
  },
@@ -1567,9 +1567,9 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 2042,
+  "stars": 2048,
   "forks": 454,
-  "openIssues": 107,
+  "openIssues": 109,
   "pushedAt": "2026-12-29T20:17:58Z",
   "language": "Python",
   "latestRelease": {
@@ -1873,7 +1873,7 @@
    },
    {
     "date": "2026-12-31",
-    "stars": 2042
+    "stars": 2048
    }
   ]
  },
@@ -1885,7 +1885,7 @@
   "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
   "stars": 1473,
   "forks": 231,
-  "openIssues": 33,
+  "openIssues": 35,
   "pushedAt": "2026-12-29T16:55:36Z",
   "language": "Python",
   "latestRelease": {
@@ -2199,9 +2199,9 @@
   "org": "microsoft-research",
   "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
   "url": "https://github.com/microsoft/TinyTroupe",
-  "stars": 7804,
-  "forks": 700,
-  "openIssues": 83,
+  "stars": 7806,
+  "forks": 699,
+  "openIssues": 82,
   "pushedAt": "2026-12-16T18:52:51Z",
   "language": "Jupyter Notebook",
   "latestRelease": {
@@ -2505,7 +2505,7 @@
    },
    {
     "date": "2026-12-31",
-    "stars": 7804
+    "stars": 7806
    }
   ]
  },
@@ -2514,7 +2514,7 @@
   "label": "Deployable generative-agent town",
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
-  "stars": 10996,
+  "stars": 10998,
   "forks": 1294,
   "openIssues": 82,
   "pushedAt": "2026-12-08T23:04:57Z",
@@ -2814,7 +2814,7 @@
    },
    {
     "date": "2026-12-31",
-    "stars": 10996
+    "stars": 10998
    }
   ]
  },
@@ -2824,10 +2824,10 @@
   "org": "expected-parrot",
   "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
   "url": "https://github.com/expectedparrot/edsl",
-  "stars": 528,
+  "stars": 529,
   "forks": 106,
-  "openIssues": 62,
-  "pushedAt": "2026-12-31T04:46:30Z",
+  "openIssues": 61,
+  "pushedAt": "2026-12-31T16:35:31Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -3130,7 +3130,7 @@
    },
    {
     "date": "2026-12-31",
-    "stars": 528
+    "stars": 529
    }
   ]
  },
