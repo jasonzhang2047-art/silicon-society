@@ -1,5 +1,40 @@
 [
  {
+  "id": "cfc6d15f9d4a",
+  "url": "https://bsky.app/profile/ai-firehose.column.social/post/3n5wgkuseih2j",
+  "title": "New research indicates that silicon sampling with AI personas fails to accurately capture relationships between answers, often performing worse than no-relationship assumptions. Direct requests for statistical insights yield results comparable to real respondents. https://arxi…",
+  "snippet": "Why Silicon Sampling Fails. ArXiv link for Why Silicon Sampling Fails",
+  "category": "voices",
+  "source": {
+   "kind": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app"
+  },
+  "author": {
+   "name": "AI Firehose",
+   "handle": "@ai-firehose.column.social",
+   "url": "https://bsky.app/profile/ai-firehose.column.social",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreicxojulisujqhiyrcaik4kdas7o4qaz4ludj2l3ove7kimyz5hysi"
+  },
+  "link": "https://arxiv.org/abs/2612.45751",
+  "publishedAt": "2026-12-31T00:30:33.879Z",
+  "firstSeenAt": "2026-12-31T06:25:05.356Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 5,
+  "verdict": {
+   "by": "llm",
+   "reason": "Validation of silicon sampling synthetic respondents"
+  },
+  "metrics": {
+   "likes": 3,
+   "reposts": 0,
+   "replies": 0
+  },
+  "aiSummary": "Post shares research finding silicon sampling with AI personas fails to capture relationships between answers, while direct requests for statistical insights match real respondents."
+ },
+ {
   "id": "05bbdee8e4bb",
   "url": "https://bsky.app/profile/minomobi.com/post/3n5vxjadnau2i",
   "title": "pick a partner from a shuffled list of profiles, thirty times. the site tracks whether you favor certain names or positions, then compares how your picks match what language-model agents do when they pick partners the same way",
@@ -101,6 +136,36 @@
   "aiSummary": "Post argues synthetic users are useful for fast screening of ideas and wording but lack budgets, bad days or priorities, so decisions should involve real people."
  },
  {
+  "id": "99bac2bf7da9",
+  "url": "https://arxiv.org/abs/2612.47907",
+  "title": "SoulStage: Interactive AI Companions in a Simulated Society",
+  "snippet": "Advances in large language models have made it possible to build AI companions that sustain conversations with users and act autonomously in virtual environments. To simulate human social interaction more closely, we examine how participants influence one another at different time scales. We present SoulStage, a framework for multi-agent social simulation that supports ongoing human participation alongside autonomous AI companions. Its dual message loops allow agents to provide nonverbal feedback before formulating a complete response and to adjust their actions during deliberation as users provide new input and the shared environment changes. A persistent memory hierarchy retrieves…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Zhaoqi Wang",
+   "Zijian Zhang",
+   "Jiamou Liu"
+  ],
+  "publishedAt": "2026-12-30T07:20:11.000Z",
+  "firstSeenAt": "2026-12-31T06:25:05.356Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 12,
+  "verdict": {
+   "by": "llm",
+   "reason": "LLM-driven multi-agent social simulation framework"
+  },
+  "aiSummary": "SoulStage is a multi-agent social simulation framework supporting ongoing human participation with autonomous AI companions, using dual message loops and a persistent memory hierarchy."
+ },
+ {
   "id": "c0e891073c5f",
   "url": "https://bsky.app/profile/cssi-bot.bsky.social/post/3n5ukz6myx32g",
   "title": "Kyosuke Takami, Masahiko Haruno: When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators https://arxiv.org/abs/2612.46719 https://arxiv.org/pdf/2612.46719 https://arxiv.org/html/2612.46719",
@@ -193,7 +258,7 @@
    "reason": "Comments on synthetic respondents in polling"
   },
   "metrics": {
-   "likes": 2,
+   "likes": 3,
    "reposts": 0,
    "replies": 0
   },
@@ -383,7 +448,7 @@
    "reason": "Release of LLM-driven society simulation platform"
   },
   "metrics": {
-   "stars": 1472
+   "stars": 1473
   },
   "aiSummary": "AgentSociety2 v2.13.0 adds persistent research workspace progress, a literature library with reading tools, usage and budget tracking for Claude and Codex, and an experiment tree showing seeds and replays."
  },
