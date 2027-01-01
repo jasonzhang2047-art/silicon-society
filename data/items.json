@@ -1,5 +1,26 @@
 [
  {
+  "id": "951fe2ca4818",
+  "url": "https://spa.gov.sa/en/N2769396",
+  "title": "Security Oasis at 11th King Abdulaziz Camel Festival Showcases Digital Solutions, AI Applications",
+  "category": "news",
+  "source": {
+   "kind": "news",
+   "name": "وكالة الأنباء السعودية",
+   "url": "https://www.spa.gov.sa"
+  },
+  "publishedAt": "2026-12-31T18:43:36.000Z",
+  "firstSeenAt": "2027-01-01T06:57:14.211Z",
+  "people": [],
+  "orgs": [],
+  "tags": [],
+  "score": 3,
+  "verdict": {
+   "by": "rules",
+   "reason": "oasis at 11th king abdulaziz camel"
+  }
+ },
+ {
   "id": "7b4769920b19",
   "url": "https://bsky.app/profile/ai-firehose.column.social/post/3n5xpvyju4i2k",
   "title": "A study shows AI personas in surveys can distort answers, yielding less reliable insights than assuming no relationships. By directly asking models for statistics, researchers can achieve accuracy close to real respondents, transforming survey methods. https://arxiv.org/abs/26…",
@@ -32,6 +53,38 @@
    "reposts": 0,
    "replies": 0
   }
+ },
+ {
+  "id": "65581a48e690",
+  "url": "https://arxiv.org/abs/2612.50055",
+  "title": "Language model personas express traits despite attenuated person-situation dynamics",
+  "snippet": "Large language models are increasingly used as synthetic participants and human proxies in behavioural and social research, but whether prompted personas reproduce stable person-specific responses across situations remains unclear. Here we compare 600 identity-based personas for each of 11 model variants spanning seven language model families with 622 human participants across 62 matched situations. Prompted personas express recognisable trait differences, yet their personality states occupy a narrower and descriptively more socially desirable region of state space, show more trait-modular situation-state organisation in most models, and exhibit attenuated person-specific situational…",
+  "category": "research",
+  "source": {
+   "kind": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org"
+  },
+  "authors": [
+   "Qingyue Cai",
+   "Xixian Yong",
+   "Jianxun Lian",
+   "Liming Jiang",
+   "Xiao Zhou"
+  ],
+  "publishedAt": "2026-12-31T08:36:12.000Z",
+  "firstSeenAt": "2027-01-01T06:57:14.211Z",
+  "people": [],
+  "orgs": [],
+  "tags": [
+   "cs.AI"
+  ],
+  "score": 7,
+  "verdict": {
+   "by": "rules",
+   "reason": "synthetic participants, personas"
+  },
+  "metrics": {}
  },
  {
   "id": "cfc6d15f9d4a",
@@ -297,7 +350,7 @@
   },
   "metrics": {
    "upvotes": 0,
-   "comments": 1
+   "comments": 2
   }
  },
  {

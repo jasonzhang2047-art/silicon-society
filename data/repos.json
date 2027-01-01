@@ -5,8 +5,8 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 89085,
-  "forks": 13453,
+  "stars": 89098,
+  "forks": 13455,
   "openIssues": 284,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
@@ -312,6 +312,10 @@
    {
     "date": "2026-12-31",
     "stars": 89085
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 89098
    }
   ]
  },
@@ -321,7 +325,7 @@
   "org": "mirofish",
   "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
   "url": "https://github.com/666ghj/BettaFish",
-  "stars": 42923,
+  "stars": 42919,
   "forks": 7641,
   "openIssues": 5,
   "pushedAt": "2026-12-05T08:59:01Z",
@@ -622,6 +626,10 @@
    {
     "date": "2026-12-31",
     "stars": 42923
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 42919
    }
   ]
  },
@@ -631,7 +639,7 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22521,
+  "stars": 22518,
   "forks": 3147,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
@@ -932,6 +940,10 @@
    {
     "date": "2026-12-31",
     "stars": 22521
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 22518
    }
   ]
  },
@@ -1242,6 +1254,10 @@
    {
     "date": "2026-12-31",
     "stars": 653
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 653
    }
   ]
  },
@@ -1251,7 +1267,7 @@
   "org": "camel-ai",
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
-  "stars": 5583,
+  "stars": 5584,
   "forks": 682,
   "openIssues": 61,
   "pushedAt": "2026-12-21T10:09:03Z",
@@ -1558,6 +1574,10 @@
    {
     "date": "2026-12-31",
     "stars": 5583
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 5584
    }
   ]
  },
@@ -1874,6 +1894,10 @@
    {
     "date": "2026-12-31",
     "stars": 2048
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 2048
    }
   ]
  },
@@ -1883,7 +1907,7 @@
   "org": "tsinghua-fib",
   "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
   "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-  "stars": 1473,
+  "stars": 1474,
   "forks": 231,
   "openIssues": 35,
   "pushedAt": "2026-12-29T16:55:36Z",
@@ -2190,6 +2214,10 @@
    {
     "date": "2026-12-31",
     "stars": 1473
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 1474
    }
   ]
  },
@@ -2199,7 +2227,7 @@
   "org": "microsoft-research",
   "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
   "url": "https://github.com/microsoft/TinyTroupe",
-  "stars": 7806,
+  "stars": 7805,
   "forks": 699,
   "openIssues": 82,
   "pushedAt": "2026-12-16T18:52:51Z",
@@ -2506,6 +2534,10 @@
    {
     "date": "2026-12-31",
     "stars": 7806
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 7805
    }
   ]
  },
@@ -2815,6 +2847,10 @@
    {
     "date": "2026-12-31",
     "stars": 10998
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 10998
    }
   ]
  },
@@ -2826,8 +2862,8 @@
   "url": "https://github.com/expectedparrot/edsl",
   "stars": 529,
   "forks": 106,
-  "openIssues": 61,
-  "pushedAt": "2026-12-31T16:35:31Z",
+  "openIssues": 62,
+  "pushedAt": "2027-01-01T01:32:45Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",
@@ -3130,6 +3166,10 @@
    },
    {
     "date": "2026-12-31",
+    "stars": 529
+   },
+   {
+    "date": "2027-01-01",
     "stars": 529
    }
   ]
@@ -3447,6 +3487,10 @@
    {
     "date": "2026-12-31",
     "stars": 355
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 355
    }
   ]
  },
@@ -3757,6 +3801,10 @@
    {
     "date": "2026-12-31",
     "stars": 255
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 255
    }
   ]
  },
@@ -4065,6 +4113,10 @@
    },
    {
     "date": "2026-12-31",
+    "stars": 1414
+   },
+   {
+    "date": "2027-01-01",
     "stars": 1414
    }
   ]
@@ -4381,6 +4433,10 @@
    {
     "date": "2026-12-31",
     "stars": 39
+   },
+   {
+    "date": "2027-01-01",
+    "stars": 39
    }
   ]
  },
@@ -4695,6 +4751,10 @@
    },
    {
     "date": "2026-12-31",
+    "stars": 5186
+   },
+   {
+    "date": "2027-01-01",
     "stars": 5186
    }
   ]

@@ -32720,6 +32720,126 @@
    "at": "2026-12-31T19:52:32.094Z",
    "by": "rules",
    "title": "Semantic-Agent is an open-source framework enabling language model agents to work with ontologies across engineering tas"
+  },
+  "70713702f8ac": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair"
+  },
+  "5a6fba942223": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System"
+  },
+  "cc7e8e18758b": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models"
+  },
+  "9e04491996df": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?"
+  },
+  "9ba5edb74cea": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies"
+  },
+  "d26ceae4d849": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation"
+  },
+  "427557b51577": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Compiling Omni-Modality via Unified Programmatic Representation"
+  },
+  "1ba851c9a470": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "In Search of Lost Consistency in Dataset Distillation"
+  },
+  "b8c183f32fcf": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery"
+  },
+  "9b934aa0a7ac": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents"
+  },
+  "e4ccc9bd366d": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo"
+  },
+  "4eea38d6b42b": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration"
+  },
+  "ce1994ec811f": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Show HN: WireOS – An X11 Homage in 2027"
+  },
+  "04ced9ca9b23": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Ask HN: What AI agent infrastructure are you using in 2026?"
+  },
+  "153663740993": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube"
+  },
+  "daf35714f07f": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)"
+  },
+  "549234cc30a9": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Want AI to Recommend Your Business? an AEO Expert Shared 3 T…"
+  },
+  "075ba8047ce7": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "MYiNXR by MIAOYIN DIGITAL TECHNOLOGY CO LIMITED Free AI disclosure: “Multiple digital avatars in this game are powered b"
+  },
+  "f38c2f378ae8": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "happy 2027"
+  },
+  "a1d2f87d7279": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Agentic AI in Production: Hardening Multi-Agent Decision Pipelines, Tool Boundaries, and Auditability + Video Introducti"
+  },
+  "87e31f8dbd1a": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "\"Detecting and Investigating AI Agent Threats on AWS\" by Zekeriyye #security #amazon-guardduty #security-hub #generative"
+  },
+  "1c2a5cca1ccf": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Challenges and countermeasures for local processing models utilizing AI agents and generative AI ▼Read More https://tech"
+  },
+  "79b3f6b1a283": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Trying to get back into creative coding / generative art (by hand; no agents) again after a few years and it’s nice to s"
+  },
+  "310f988d8c4d": {
+   "at": "2027-01-01T06:57:14.211Z",
+   "by": "rules",
+   "title": "Your uptime dashboard was all green while 30% of users couldn't log in. Ping checks won't catch a partial outage. https:"
   }
  },
  "repos": {
@@ -32729,8 +32849,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 89085,
-   "forks": 13453,
+   "stars": 89098,
+   "forks": 13455,
    "openIssues": 284,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -33036,6 +33156,10 @@
     {
      "date": "2026-12-31",
      "stars": 89085
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 89098
     }
    ]
   },
@@ -33045,7 +33169,7 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42923,
+   "stars": 42919,
    "forks": 7641,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
@@ -33346,6 +33470,10 @@
     {
      "date": "2026-12-31",
      "stars": 42923
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 42919
     }
    ]
   },
@@ -33355,7 +33483,7 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22521,
+   "stars": 22518,
    "forks": 3147,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
@@ -33656,6 +33784,10 @@
     {
      "date": "2026-12-31",
      "stars": 22521
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 22518
     }
    ]
   },
@@ -33966,6 +34098,10 @@
     {
      "date": "2026-12-31",
      "stars": 653
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 653
     }
    ]
   },
@@ -33975,7 +34111,7 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5583,
+   "stars": 5584,
    "forks": 682,
    "openIssues": 61,
    "pushedAt": "2026-12-21T10:09:03Z",
@@ -34282,6 +34418,10 @@
     {
      "date": "2026-12-31",
      "stars": 5583
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 5584
     }
    ]
   },
@@ -34598,6 +34738,10 @@
     {
      "date": "2026-12-31",
      "stars": 2048
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 2048
     }
    ]
   },
@@ -34607,7 +34751,7 @@
    "org": "tsinghua-fib",
    "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
    "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-   "stars": 1473,
+   "stars": 1474,
    "forks": 231,
    "openIssues": 35,
    "pushedAt": "2026-12-29T16:55:36Z",
@@ -34914,6 +35058,10 @@
     {
      "date": "2026-12-31",
      "stars": 1473
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 1474
     }
    ]
   },
@@ -34923,7 +35071,7 @@
    "org": "microsoft-research",
    "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
    "url": "https://github.com/microsoft/TinyTroupe",
-   "stars": 7806,
+   "stars": 7805,
    "forks": 699,
    "openIssues": 82,
    "pushedAt": "2026-12-16T18:52:51Z",
@@ -35230,6 +35378,10 @@
     {
      "date": "2026-12-31",
      "stars": 7806
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 7805
     }
    ]
   },
@@ -35539,6 +35691,10 @@
     {
      "date": "2026-12-31",
      "stars": 10998
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 10998
     }
    ]
   },
@@ -35550,8 +35706,8 @@
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 529,
    "forks": 106,
-   "openIssues": 61,
-   "pushedAt": "2026-12-31T16:35:31Z",
+   "openIssues": 62,
+   "pushedAt": "2027-01-01T01:32:45Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -35854,6 +36010,10 @@
     },
     {
      "date": "2026-12-31",
+     "stars": 529
+    },
+    {
+     "date": "2027-01-01",
      "stars": 529
     }
    ]
@@ -36171,6 +36331,10 @@
     {
      "date": "2026-12-31",
      "stars": 355
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 355
     }
    ]
   },
@@ -36481,6 +36645,10 @@
     {
      "date": "2026-12-31",
      "stars": 255
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 255
     }
    ]
   },
@@ -36789,6 +36957,10 @@
     },
     {
      "date": "2026-12-31",
+     "stars": 1414
+    },
+    {
+     "date": "2027-01-01",
      "stars": 1414
     }
    ]
@@ -37105,6 +37277,10 @@
     {
      "date": "2026-12-31",
      "stars": 39
+    },
+    {
+     "date": "2027-01-01",
+     "stars": 39
     }
    ]
   },
@@ -37419,6 +37595,10 @@
     },
     {
      "date": "2026-12-31",
+     "stars": 5186
+    },
+    {
+     "date": "2027-01-01",
      "stars": 5186
     }
    ]
