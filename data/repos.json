@@ -5,8 +5,8 @@
   "org": "mirofish",
   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
   "url": "https://github.com/666ghj/MiroFish",
-  "stars": 89098,
-  "forks": 13455,
+  "stars": 89124,
+  "forks": 13457,
   "openIssues": 284,
   "pushedAt": "2026-10-16T03:32:19Z",
   "language": "Python",
@@ -315,7 +315,7 @@
    },
    {
     "date": "2027-01-01",
-    "stars": 89098
+    "stars": 89124
    }
   ]
  },
@@ -639,7 +639,7 @@
   "org": "stanford-hci",
   "description": "Generative Agents: Interactive Simulacra of Human Behavior",
   "url": "https://github.com/joonspk-research/generative_agents",
-  "stars": 22518,
+  "stars": 22520,
   "forks": 3147,
   "openIssues": 148,
   "pushedAt": "2024-08-05T21:38:56Z",
@@ -943,7 +943,7 @@
    },
    {
     "date": "2027-01-01",
-    "stars": 22518
+    "stars": 22520
    }
   ]
  },
@@ -953,7 +953,7 @@
   "org": "stanford-hci",
   "description": "",
   "url": "https://github.com/StanfordHCI/genagents",
-  "stars": 653,
+  "stars": 654,
   "forks": 172,
   "openIssues": 12,
   "pushedAt": "2024-11-18T14:36:12Z",
@@ -1257,7 +1257,7 @@
    },
    {
     "date": "2027-01-01",
-    "stars": 653
+    "stars": 654
    }
   ]
  },
@@ -1267,7 +1267,7 @@
   "org": "camel-ai",
   "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
   "url": "https://github.com/camel-ai/oasis",
-  "stars": 5584,
+  "stars": 5587,
   "forks": 682,
   "openIssues": 61,
   "pushedAt": "2026-12-21T10:09:03Z",
@@ -1577,7 +1577,7 @@
    },
    {
     "date": "2027-01-01",
-    "stars": 5584
+    "stars": 5587
    }
   ]
  },
@@ -1587,10 +1587,10 @@
   "org": "google-deepmind",
   "description": "A library for generative social simulation",
   "url": "https://github.com/google-deepmind/concordia",
-  "stars": 2048,
-  "forks": 454,
-  "openIssues": 109,
-  "pushedAt": "2026-12-29T20:17:58Z",
+  "stars": 2050,
+  "forks": 456,
+  "openIssues": 112,
+  "pushedAt": "2027-01-01T09:21:48Z",
   "language": "Python",
   "latestRelease": {
    "tag": "v2.4.0",
@@ -1897,7 +1897,7 @@
    },
    {
     "date": "2027-01-01",
-    "stars": 2048
+    "stars": 2050
    }
   ]
  },
@@ -1910,13 +1910,13 @@
   "stars": 1474,
   "forks": 231,
   "openIssues": 35,
-  "pushedAt": "2026-12-29T16:55:36Z",
+  "pushedAt": "2027-01-01T13:45:11Z",
   "language": "Python",
   "latestRelease": {
-   "tag": "agentsociety2-v2.13.0",
-   "name": "AgentSociety2 2.13.0",
-   "url": "https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0",
-   "publishedAt": "2026-12-27T15:34:39Z"
+   "tag": "agentsociety2-v2.13.1",
+   "name": "AgentSociety2 2.13.1",
+   "url": "https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.1",
+   "publishedAt": "2027-01-01T13:52:42Z"
   },
   "history": [
    {
@@ -2546,7 +2546,7 @@
   "label": "Deployable generative-agent town",
   "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
   "url": "https://github.com/a16z-infra/ai-town",
-  "stars": 10998,
+  "stars": 11001,
   "forks": 1294,
   "openIssues": 82,
   "pushedAt": "2026-12-08T23:04:57Z",
@@ -2850,7 +2850,7 @@
    },
    {
     "date": "2027-01-01",
-    "stars": 10998
+    "stars": 11001
    }
   ]
  },
@@ -2861,9 +2861,9 @@
   "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
   "url": "https://github.com/expectedparrot/edsl",
   "stars": 529,
-  "forks": 106,
-  "openIssues": 62,
-  "pushedAt": "2027-01-01T01:32:45Z",
+  "forks": 107,
+  "openIssues": 57,
+  "pushedAt": "2027-01-01T16:27:17Z",
   "language": "Python",
   "latestRelease": {
    "tag": "wasm-wheel",

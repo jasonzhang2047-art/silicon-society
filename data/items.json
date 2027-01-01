@@ -1,5 +1,33 @@
 [
  {
+  "id": "dee0279d6975",
+  "url": "https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.1",
+  "title": "tsinghua-fib-lab/AgentSociety agentsociety2-v2.13.1 — AgentSociety2 2.13.1",
+  "snippet": "[2.13.1] 2027 01 01 迎新年，换新颜 agentsociety2 2.13.1 · extension 1.12.0 · 标签 agentsociety2 v2.13.1 Added Agent 网关按助手和接入方式分组，支持搜索供应商、套餐和域名。新增 OpenRouter、Vercel AI Gateway、硅基流动、Magpie 和 LiteLLM 等预设。 Claude Code 和 Codex 可分别设置备用线路及切换顺序。官方订阅可直接使用，切换到需要协议转换的接口时自动开启代理，关闭代理可恢复原配置。 余额、密钥额度和订阅限额可分别查询。用量统计支持补录 Codex 直连会话，自动记录从插件启动的 Antigravity 会话。 Changed 在快速入门中选择要用的助手，网关和对话入口同步更新。Claude Code、Codex 和…",
+  "category": "code",
+  "source": {
+   "kind": "github",
+   "name": "GitHub",
+   "url": "https://github.com/tsinghua-fib-lab/AgentSociety"
+  },
+  "publishedAt": "2027-01-01T13:52:42Z",
+  "firstSeenAt": "2027-01-01T19:53:14.033Z",
+  "people": [],
+  "orgs": [
+   "tsinghua-fib"
+  ],
+  "tags": [
+   "release"
+  ],
+  "score": 6,
+  "verdict": {
+   "by": "trusted"
+  },
+  "metrics": {
+   "stars": 1474
+  }
+ },
+ {
   "id": "951fe2ca4818",
   "url": "https://spa.gov.sa/en/N2769396",
   "title": "Security Oasis at 11th King Abdulaziz Camel Festival Showcases Digital Solutions, AI Applications",
@@ -18,7 +46,8 @@
   "verdict": {
    "by": "rules",
    "reason": "oasis at 11th king abdulaziz camel"
-  }
+  },
+  "metrics": {}
  },
  {
   "id": "7b4769920b19",
@@ -349,8 +378,8 @@
    "reason": "simulated users"
   },
   "metrics": {
-   "upvotes": 0,
-   "comments": 2
+   "upvotes": 1,
+   "comments": 3
   }
  },
  {

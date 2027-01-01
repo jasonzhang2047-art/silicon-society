@@ -32840,6 +32840,121 @@
    "at": "2027-01-01T06:57:14.211Z",
    "by": "rules",
    "title": "Your uptime dashboard was all green while 30% of users couldn't log in. Ping checks won't catch a partial outage. https:"
+  },
+  "f411e45ff2fc": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers"
+  },
+  "3f98d3d569d6": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks"
+  },
+  "1adeac1958bd": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models"
+  },
+  "bbf430463280": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era"
+  },
+  "69c03528c8c8": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning"
+  },
+  "8e33acc41564": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction"
+  },
+  "f442d9aaa07a": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning"
+  },
+  "e3fd55438249": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter"
+  },
+  "5f77f4bece38": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "The Rigor Of Synthetic Data, Is Validation Good Enough? 12/09/2026"
+  },
+  "2be2f20b76d4": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "Enhancing Particle Accelerators for Discovery"
+  },
+  "e034b608f420": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "MBSE Tools Market Set for Digital Eng. Upgrade: Global Size…"
+  },
+  "30d538d4bb3b": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield"
+  },
+  "4d5f58c5dad9": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "Sablefell Raises $7 Million Pre-Seed to Build AI Cyber Defenses in Europe"
+  },
+  "ed3daba08c37": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "Hallucinagent: Forcing an agent‐tuned model to *generate* tool responses"
+  },
+  "9f12f9d8a1b4": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "\"What Happens When an AI Agent Forgets That It Has Already Done Something?\" by Prisha Agarwal #ai-agents #generative-ai "
+  },
+  "54266ff51faa": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "\"generative\" is a useless term that means nothing nowadays (unless you use it by its actual meaning in which case your q"
+  },
+  "284f5c55ea7f": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "Une commission californienne a reçu 1 169 plaintes en un an, contre 707 l'année précédente. Elle attribue une large part"
+  },
+  "f5263c9e4b99": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "Free AI Badges vs Proctored Credentials in 2027: Auditing Claude Academy, OpenAI Academy, and Enterprise Skill Traps + V"
+  },
+  "f68c5b673182": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "\"Who Watches the AI Agents? Building Trust in Autonomous AI Systems with AWS\" by Pragatishvar A #agentic-ai #amazon-bedr"
+  },
+  "6d10e2f8416c": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "\"Como dar acesso aos dados da empresa para um agente de IA sem vazar o que não deve?\" by Flavio Fox #generative-ai #amaz"
+  },
+  "f35ac57eda20": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "arXiv📈🤖 Capping Untrusted Evidence: Optimal Scoring When Some Agents Manipulate Freely By Lam"
+  },
+  "ddc1d1fc41e9": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "The \"cawed like a squeaky door that still works fine\" simile... Meaningless. And in the first two lines, too! It'd be in"
+  },
+  "48c6cc295d1b": {
+   "at": "2027-01-01T19:53:14.033Z",
+   "by": "rules",
+   "title": "Is anyone accusing an author’s work of being AI because “there’s too much metaphor and heavy use of simile”?"
   }
  },
  "repos": {
@@ -32849,8 +32964,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 89098,
-   "forks": 13455,
+   "stars": 89124,
+   "forks": 13457,
    "openIssues": 284,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -33159,7 +33274,7 @@
     },
     {
      "date": "2027-01-01",
-     "stars": 89098
+     "stars": 89124
     }
    ]
   },
@@ -33483,7 +33598,7 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22518,
+   "stars": 22520,
    "forks": 3147,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
@@ -33787,7 +33902,7 @@
     },
     {
      "date": "2027-01-01",
-     "stars": 22518
+     "stars": 22520
     }
    ]
   },
@@ -33797,7 +33912,7 @@
    "org": "stanford-hci",
    "description": "",
    "url": "https://github.com/StanfordHCI/genagents",
-   "stars": 653,
+   "stars": 654,
    "forks": 172,
    "openIssues": 12,
    "pushedAt": "2024-11-18T14:36:12Z",
@@ -34101,7 +34216,7 @@
     },
     {
      "date": "2027-01-01",
-     "stars": 653
+     "stars": 654
     }
    ]
   },
@@ -34111,7 +34226,7 @@
    "org": "camel-ai",
    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.",
    "url": "https://github.com/camel-ai/oasis",
-   "stars": 5584,
+   "stars": 5587,
    "forks": 682,
    "openIssues": 61,
    "pushedAt": "2026-12-21T10:09:03Z",
@@ -34421,7 +34536,7 @@
     },
     {
      "date": "2027-01-01",
-     "stars": 5584
+     "stars": 5587
     }
    ]
   },
@@ -34431,10 +34546,10 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 2048,
-   "forks": 454,
-   "openIssues": 109,
-   "pushedAt": "2026-12-29T20:17:58Z",
+   "stars": 2050,
+   "forks": 456,
+   "openIssues": 112,
+   "pushedAt": "2027-01-01T09:21:48Z",
    "language": "Python",
    "latestRelease": {
     "tag": "v2.4.0",
@@ -34741,7 +34856,7 @@
     },
     {
      "date": "2027-01-01",
-     "stars": 2048
+     "stars": 2050
     }
    ]
   },
@@ -34754,13 +34869,13 @@
    "stars": 1474,
    "forks": 231,
    "openIssues": 35,
-   "pushedAt": "2026-12-29T16:55:36Z",
+   "pushedAt": "2027-01-01T13:45:11Z",
    "language": "Python",
    "latestRelease": {
-    "tag": "agentsociety2-v2.13.0",
-    "name": "AgentSociety2 2.13.0",
-    "url": "https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0",
-    "publishedAt": "2026-12-27T15:34:39Z"
+    "tag": "agentsociety2-v2.13.1",
+    "name": "AgentSociety2 2.13.1",
+    "url": "https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.1",
+    "publishedAt": "2027-01-01T13:52:42Z"
    },
    "history": [
     {
@@ -35390,7 +35505,7 @@
    "label": "Deployable generative-agent town",
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
-   "stars": 10998,
+   "stars": 11001,
    "forks": 1294,
    "openIssues": 82,
    "pushedAt": "2026-12-08T23:04:57Z",
@@ -35694,7 +35809,7 @@
     },
     {
      "date": "2027-01-01",
-     "stars": 10998
+     "stars": 11001
     }
    ]
   },
@@ -35705,9 +35820,9 @@
    "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 529,
-   "forks": 106,
-   "openIssues": 62,
-   "pushedAt": "2027-01-01T01:32:45Z",
+   "forks": 107,
+   "openIssues": 57,
+   "pushedAt": "2027-01-01T16:27:17Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
