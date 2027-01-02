@@ -32955,6 +32955,86 @@
    "at": "2027-01-01T19:53:14.033Z",
    "by": "rules",
    "title": "Is anyone accusing an author’s work of being AI because “there’s too much metaphor and heavy use of simile”?"
+  },
+  "4d7ecfdfd7ee": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "MetaEnv: Learning to Build an Agent-Native World"
+  },
+  "1ac516e63489": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design"
+  },
+  "e74e14737e50": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models"
+  },
+  "6928529b7996": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"
+  },
+  "bc4e69c9317f": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations"
+  },
+  "b9ba13c7d0db": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting"
+  },
+  "17c8fbaa2926": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "maslansky + partners"
+  },
+  "614626c31f31": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "Michael Maslansky"
+  },
+  "24b52b2214c7": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "Litmus launches open-source factory simulator for AI testing"
+  },
+  "ec8bed02e311": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "Vicențiu Corbu - Founder and CEO, KIM 4 Industry"
+  },
+  "6d0ca2e5e240": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "PowerGEM - Power Grid Simulation Software"
+  },
+  "1c4f8afe8724": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "Brands and political groups turn to AI to predict consumer sentiment"
+  },
+  "5f1007af9666": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust"
+  },
+  "62dcfc0a4361": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "xzx34/PaperDraw — PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such "
+  },
+  "56b5d26adeba": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "\"Building Your First Autonomous Cloud Agent with Strands Agents SDK, MCP, and Amazon Bedrock\" by Tarun Lakhani #agentic-"
+  },
+  "b1bcea578e70": {
+   "at": "2027-01-02T06:20:25.445Z",
+   "by": "rules",
+   "title": "arXiv📈🤖 Capping Untrusted Evidence: Optimal Scoring When Some Agents Manipulate Freely By Lam"
   }
  },
  "repos": {
@@ -32964,8 +33044,8 @@
    "org": "mirofish",
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
    "url": "https://github.com/666ghj/MiroFish",
-   "stars": 89124,
-   "forks": 13457,
+   "stars": 89143,
+   "forks": 13461,
    "openIssues": 284,
    "pushedAt": "2026-10-16T03:32:19Z",
    "language": "Python",
@@ -33275,6 +33355,10 @@
     {
      "date": "2027-01-01",
      "stars": 89124
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 89143
     }
    ]
   },
@@ -33284,8 +33368,8 @@
    "org": "mirofish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "url": "https://github.com/666ghj/BettaFish",
-   "stars": 42919,
-   "forks": 7641,
+   "stars": 42920,
+   "forks": 7643,
    "openIssues": 5,
    "pushedAt": "2026-12-05T08:59:01Z",
    "language": "Python",
@@ -33589,6 +33673,10 @@
     {
      "date": "2027-01-01",
      "stars": 42919
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 42920
     }
    ]
   },
@@ -33598,7 +33686,7 @@
    "org": "stanford-hci",
    "description": "Generative Agents: Interactive Simulacra of Human Behavior",
    "url": "https://github.com/joonspk-research/generative_agents",
-   "stars": 22520,
+   "stars": 22518,
    "forks": 3147,
    "openIssues": 148,
    "pushedAt": "2024-08-05T21:38:56Z",
@@ -33903,6 +33991,10 @@
     {
      "date": "2027-01-01",
      "stars": 22520
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 22518
     }
    ]
   },
@@ -33912,7 +34004,7 @@
    "org": "stanford-hci",
    "description": "",
    "url": "https://github.com/StanfordHCI/genagents",
-   "stars": 654,
+   "stars": 655,
    "forks": 172,
    "openIssues": 12,
    "pushedAt": "2024-11-18T14:36:12Z",
@@ -34217,6 +34309,10 @@
     {
      "date": "2027-01-01",
      "stars": 654
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 655
     }
    ]
   },
@@ -34537,6 +34633,10 @@
     {
      "date": "2027-01-01",
      "stars": 5587
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 5587
     }
    ]
   },
@@ -34546,9 +34646,9 @@
    "org": "google-deepmind",
    "description": "A library for generative social simulation",
    "url": "https://github.com/google-deepmind/concordia",
-   "stars": 2050,
+   "stars": 2055,
    "forks": 456,
-   "openIssues": 112,
+   "openIssues": 115,
    "pushedAt": "2027-01-01T09:21:48Z",
    "language": "Python",
    "latestRelease": {
@@ -34857,6 +34957,10 @@
     {
      "date": "2027-01-01",
      "stars": 2050
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 2055
     }
    ]
   },
@@ -34866,8 +34970,8 @@
    "org": "tsinghua-fib",
    "description": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for creating and managing intelligent…",
    "url": "https://github.com/tsinghua-fib-lab/AgentSociety",
-   "stars": 1474,
-   "forks": 231,
+   "stars": 1475,
+   "forks": 232,
    "openIssues": 35,
    "pushedAt": "2027-01-01T13:45:11Z",
    "language": "Python",
@@ -35177,6 +35281,10 @@
     {
      "date": "2027-01-01",
      "stars": 1474
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 1475
     }
    ]
   },
@@ -35497,6 +35605,10 @@
     {
      "date": "2027-01-01",
      "stars": 7805
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 7805
     }
    ]
   },
@@ -35506,8 +35618,8 @@
    "description": "A MIT-licensed, deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize.",
    "url": "https://github.com/a16z-infra/ai-town",
    "stars": 11001,
-   "forks": 1294,
-   "openIssues": 82,
+   "forks": 1295,
+   "openIssues": 83,
    "pushedAt": "2026-12-08T23:04:57Z",
    "language": "TypeScript",
    "history": [
@@ -35810,6 +35922,10 @@
     {
      "date": "2027-01-01",
      "stars": 11001
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 11001
     }
    ]
   },
@@ -35820,9 +35936,9 @@
    "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
    "url": "https://github.com/expectedparrot/edsl",
    "stars": 529,
-   "forks": 107,
-   "openIssues": 57,
-   "pushedAt": "2027-01-01T16:27:17Z",
+   "forks": 108,
+   "openIssues": 58,
+   "pushedAt": "2027-01-02T01:37:15Z",
    "language": "Python",
    "latestRelease": {
     "tag": "wasm-wheel",
@@ -36129,6 +36245,10 @@
     },
     {
      "date": "2027-01-01",
+     "stars": 529
+    },
+    {
+     "date": "2027-01-02",
      "stars": 529
     }
    ]
@@ -36450,6 +36570,10 @@
     {
      "date": "2027-01-01",
      "stars": 355
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 355
     }
    ]
   },
@@ -36764,6 +36888,10 @@
     {
      "date": "2027-01-01",
      "stars": 255
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 255
     }
    ]
   },
@@ -37076,6 +37204,10 @@
     },
     {
      "date": "2027-01-01",
+     "stars": 1414
+    },
+    {
+     "date": "2027-01-02",
      "stars": 1414
     }
    ]
@@ -37396,6 +37528,10 @@
     {
      "date": "2027-01-01",
      "stars": 39
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 39
     }
    ]
   },
@@ -37404,7 +37540,7 @@
    "label": "Multi-agent simulation framework",
    "description": "🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation",
    "url": "https://github.com/OpenBMB/AgentVerse",
-   "stars": 5186,
+   "stars": 5187,
    "forks": 523,
    "openIssues": 42,
    "pushedAt": "2024-09-09T05:47:44Z",
@@ -37715,6 +37851,10 @@
     {
      "date": "2027-01-01",
      "stars": 5186
+    },
+    {
+     "date": "2027-01-02",
+     "stars": 5187
     }
    ]
   }

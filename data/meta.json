@@ -1,9 +1,9 @@
 {
- "lastRunAt": "2027-01-01T19:53:14.033Z",
- "nextRunAt": "2027-01-02T07:53:14.033Z",
- "durationMs": 68640,
+ "lastRunAt": "2027-01-02T06:20:25.445Z",
+ "nextRunAt": "2027-01-02T18:20:25.445Z",
+ "durationMs": 64705,
  "mode": "incremental",
- "since": "2026-12-28T06:57:14.211Z",
+ "since": "2026-12-28T19:53:14.033Z",
  "relevanceGate": "llm",
  "llm": {
   "requests": 0,
@@ -15,13 +15,11 @@
  },
  "counts": {
   "total": 534,
-  "added": 1,
+  "added": 0,
   "updated": 20,
-  "candidates": 341,
-  "rejectedThisRun": 27,
-  "addedByCategory": {
-   "code": 1
-  },
+  "candidates": 324,
+  "rejectedThisRun": 22,
+  "addedByCategory": {},
   "totalByCategory": {
    "code": 16,
    "news": 97,
@@ -36,63 +34,64 @@
   {
    "name": "arXiv",
    "ok": true,
-   "fetched": 19,
-   "ms": 22101
+   "fetched": 17,
+   "ms": 22362
   },
   {
    "name": "Hugging Face Daily Papers",
    "ok": true,
-   "fetched": 165,
-   "ms": 1671
+   "fetched": 150,
+   "ms": 1676
   },
   {
    "name": "Google News",
    "ok": true,
-   "fetched": 20,
-   "ms": 40220
+   "fetched": 25,
+   "ms": 43575
   },
   {
    "name": "GDELT",
-   "ok": true,
+   "ok": false,
    "fetched": 0,
-   "ms": 68437
+   "ms": 23875,
+   "error": "fetch failed"
   },
   {
    "name": "Hacker News",
    "ok": true,
-   "fetched": 19,
-   "ms": 3816
+   "fetched": 21,
+   "ms": 64481
   },
   {
    "name": "Reddit",
    "ok": false,
    "fetched": 0,
-   "ms": 159,
+   "ms": 227,
    "error": "HTTP 404 for https://www.reddit.com/r/MachineLearning+LocalLLaMA+artificial+singularity+compsci+datascience+agi+ArtificialInteligence+UXResearch+Marketresearch+socialscience+AskSocialScience+AgentBase"
   },
   {
    "name": "GitHub · tracked repos",
    "ok": true,
    "fetched": 1,
-   "ms": 8575
+   "ms": 9369
   },
   {
    "name": "GitHub · discovery",
    "ok": true,
    "fetched": 20,
-   "ms": 3491
+   "ms": 3414
   },
   {
    "name": "Bluesky · tracked accounts",
    "ok": true,
    "fetched": 0,
-   "ms": 5283
+   "ms": 5201
   },
   {
    "name": "Bluesky · search",
    "ok": true,
-   "fetched": 94,
-   "ms": 4006
+   "fetched": 89,
+   "ms": 4420
   },
   {
    "name": "X · tracked accounts & keywords",
@@ -105,19 +104,19 @@
    "name": "Official blogs",
    "ok": true,
    "fetched": 0,
-   "ms": 1598
+   "ms": 2363
   },
   {
    "name": "CoMSES Net events",
    "ok": true,
    "fetched": 2,
-   "ms": 1290
+   "ms": 1449
   },
   {
    "name": "WikiCFP",
    "ok": true,
    "fetched": 9,
-   "ms": 987
+   "ms": 1235
   }
  ]
 }
